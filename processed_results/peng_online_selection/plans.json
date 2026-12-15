@@ -1,0 +1,82 @@
+{
+  "HUST": {
+    "config": {
+      "expert": "median",
+      "region": "all",
+      "share": 0.25
+    },
+    "method": "peng_conditional_blend"
+  },
+  "MIT": {
+    "config": {
+      "block": 12,
+      "gate": "disagreement",
+      "strength": 1.0
+    },
+    "method": "peng_innovation_filter"
+  },
+  "TJU-1": {
+    "config": {
+      "expert": "tabpfn_raw",
+      "region": "above",
+      "share": 0.75
+    },
+    "method": "peng_conditional_blend"
+  },
+  "TJU-2": {
+    "config": {
+      "expert": "tabpfn_history",
+      "region": "above",
+      "share": 0.25
+    },
+    "method": "peng_conditional_blend"
+  },
+  "TJU-3": {
+    "config": {
+      "expert": "median",
+      "region": "all",
+      "share": 0.5
+    },
+    "method": "peng_conditional_blend"
+  },
+  "XJTU-2C": {
+    "config": {},
+    "method": "current"
+  },
+  "XJTU-3C": {
+    "config": {},
+    "method": "current"
+  },
+  "XJTU-R2.5": {
+    "config": {
+      "expert": "tabpfn_history",
+      "region": "above",
+      "share": 0.5
+    },
+    "method": "peng_conditional_blend"
+  },
+  "XJTU-R3": {
+    "config": {
+      "block": 4,
+      "gate": "disagreement",
+      "strength": 1.0
+    },
+    "method": "peng_innovation_filter"
+  },
+  "XJTU-RW": {
+    "config": {
+      "expert": "median",
+      "region": "all",
+      "share": 0.75
+    },
+    "method": "peng_conditional_blend"
+  },
+  "XJTU-satellite": {
+    "config": {
+      "block": 32,
+      "gate": "uniform",
+      "strength": 0.5
+    },
+    "method": "peng_innovation_filter"
+  }
+}

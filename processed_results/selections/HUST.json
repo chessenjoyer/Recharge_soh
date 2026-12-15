@@ -1,0 +1,184 @@
+{
+  "label": "HUST",
+  "development_cells": [
+    "HUST data/1-1.csv",
+    "HUST data/1-2.csv",
+    "HUST data/1-3.csv",
+    "HUST data/1-5.csv",
+    "HUST data/1-6.csv",
+    "HUST data/1-7.csv",
+    "HUST data/10-1.csv",
+    "HUST data/10-2.csv",
+    "HUST data/10-3.csv",
+    "HUST data/10-5.csv",
+    "HUST data/10-6.csv",
+    "HUST data/10-7.csv",
+    "HUST data/2-2.csv",
+    "HUST data/2-3.csv",
+    "HUST data/2-5.csv",
+    "HUST data/2-6.csv",
+    "HUST data/2-7.csv",
+    "HUST data/3-1.csv",
+    "HUST data/3-2.csv",
+    "HUST data/3-3.csv",
+    "HUST data/3-5.csv",
+    "HUST data/3-6.csv",
+    "HUST data/3-7.csv",
+    "HUST data/4-1.csv",
+    "HUST data/4-2.csv",
+    "HUST data/4-3.csv",
+    "HUST data/4-5.csv",
+    "HUST data/4-6.csv",
+    "HUST data/4-7.csv",
+    "HUST data/5-1.csv",
+    "HUST data/5-2.csv",
+    "HUST data/5-3.csv",
+    "HUST data/5-5.csv",
+    "HUST data/5-6.csv",
+    "HUST data/6-1.csv",
+    "HUST data/6-2.csv",
+    "HUST data/6-3.csv",
+    "HUST data/6-5.csv",
+    "HUST data/6-6.csv",
+    "HUST data/7-1.csv",
+    "HUST data/7-2.csv",
+    "HUST data/7-3.csv",
+    "HUST data/7-5.csv",
+    "HUST data/7-6.csv",
+    "HUST data/7-7.csv",
+    "HUST data/8-1.csv",
+    "HUST data/8-2.csv",
+    "HUST data/8-3.csv",
+    "HUST data/8-5.csv",
+    "HUST data/8-6.csv",
+    "HUST data/8-7.csv",
+    "HUST data/9-1.csv",
+    "HUST data/9-2.csv",
+    "HUST data/9-3.csv",
+    "HUST data/9-5.csv",
+    "HUST data/9-6.csv",
+    "HUST data/9-7.csv"
+  ],
+  "prior_sha256": "25df103ff1a34451984db18493cc5fca0781047bf5779a79f8d80cc78b9b5599",
+  "n_subsets": 693,
+  "snapshots": [
+    70,
+    95,
+    120
+  ],
+  "candidate_names": [
+    "CatBoost_raw",
+    "CatBoost_history",
+    "HistGB_physical",
+    "Ridge_charge",
+    "PhysicsKAN",
+    "NeuralFilter",
+    "PhysicalFilter_no_recovery",
+    "PhysicalFilter",
+    "ExtraTrees_history",
+    "MLP_history",
+    "PIKAN_Medium_retrained",
+    "PIKAN_Opt_retrained",
+    "PIKAN_Opt_soft_age"
+  ],
+  "soft_opt": {
+    "snapshot": "70",
+    "filter": "mean3",
+    "cost": 1.3293659014524266,
+    "rmse_pp": 2.2116317928549414,
+    "mape_pct": 1.7445919164447856
+  },
+  "diagnostic_snapshots": {},
+  "subsets": [
+    {
+      "model_set": "CatBoost_history + HistGB_physical + ExtraTrees_history + MLP_history + PIKAN_Opt_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_history": 1,
+        "HistGB_physical": 3,
+        "ExtraTrees_history": 37,
+        "MLP_history": 50,
+        "PIKAN_Opt_retrained": 9
+      },
+      "validation_cost": 0.9057557622264972,
+      "validation_rmse": 1.5859426236480627,
+      "validation_mape": 1.230628426898273,
+      "worst_fold_ratio": 1.0451861567475307,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "CatBoost_history + HistGB_physical + ExtraTrees_history + MLP_history + PIKAN_Opt_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_history": 1,
+        "HistGB_physical": 3,
+        "ExtraTrees_history": 37,
+        "MLP_history": 50,
+        "PIKAN_Opt_retrained": 9
+      },
+      "validation_cost": 0.9057557622264972,
+      "validation_rmse": 1.5859426236480627,
+      "validation_mape": 1.230628426898273,
+      "worst_fold_ratio": 1.0451861567475307,
+      "continuous_converged": null,
+      "recipe": "best_grouped"
+    },
+    {
+      "model_set": "CatBoost_history + ExtraTrees_history + MLP_history + PIKAN_Opt_retrained + PIKAN_Opt_soft_age",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_history": 1,
+        "ExtraTrees_history": 39,
+        "MLP_history": 51,
+        "PIKAN_Opt_retrained": 8,
+        "PIKAN_Opt_soft_age": 1
+      },
+      "validation_cost": 0.9063140547002653,
+      "validation_rmse": 1.586520913603609,
+      "validation_mape": 1.2307977978510303,
+      "worst_fold_ratio": 1.0467219652148176,
+      "continuous_converged": true,
+      "recipe": "best_with_soft_opt"
+    },
+    {
+      "model_set": "CatBoost_history + HistGB_physical + ExtraTrees_history + MLP_history + PIKAN_Opt_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_history": 1,
+        "HistGB_physical": 3,
+        "ExtraTrees_history": 37,
+        "MLP_history": 50,
+        "PIKAN_Opt_retrained": 9
+      },
+      "validation_cost": 0.9057557622264972,
+      "validation_rmse": 1.5859426236480627,
+      "validation_mape": 1.230628426898273,
+      "worst_fold_ratio": 1.0451861567475307,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PIKAN_Opt_retrained",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_retrained": 100
+      },
+      "validation_cost": 1.4071971465736257,
+      "validation_rmse": 2.3420318904739394,
+      "validation_mape": 1.8709946804882114,
+      "worst_fold_ratio": 1.9506795596726239,
+      "recipe": "previous_opt"
+    },
+    {
+      "model_set": "PIKAN_Opt_soft_age",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_soft_age": 100
+      },
+      "validation_cost": 1.3293659014524268,
+      "validation_rmse": 2.211631792854942,
+      "validation_mape": 1.744591916444795,
+      "worst_fold_ratio": 1.8446639796335838,
+      "recipe": "soft_opt"
+    }
+  ]
+}

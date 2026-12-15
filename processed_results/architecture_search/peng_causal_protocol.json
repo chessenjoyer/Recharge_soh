@@ -1,0 +1,80 @@
+{
+  "peng_commit": "27306249f439c68c06bdd0f6a8f9fb23cda8aa7b",
+  "data_commit": "cc3cc5053caf38f04e0665f7f88cb109144d035e",
+  "units": [
+    "XJTU-2C",
+    "XJTU-3C",
+    "XJTU-R2.5",
+    "XJTU-R3",
+    "XJTU-RW",
+    "XJTU-satellite",
+    "TJU-1",
+    "TJU-2",
+    "TJU-3",
+    "HUST",
+    "MIT"
+  ],
+  "reader": "strict_online",
+  "source_scaler": "all training cells in the current fold",
+  "context_cap": 2048,
+  "selection_seed": 0,
+  "folds": 3,
+  "refit_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "fixed_physics_ablation": false,
+  "candidates": [
+    {
+      "name": "ridge",
+      "view": "raw",
+      "family": "linear",
+      "physics_strength": 0.0
+    },
+    {
+      "name": "spline_raw",
+      "view": "raw",
+      "family": "spline",
+      "physics_strength": 0.0
+    },
+    {
+      "name": "spline_trend",
+      "view": "trend",
+      "family": "spline",
+      "physics_strength": 0.0
+    },
+    {
+      "name": "rbf_raw",
+      "view": "raw",
+      "family": "rbf",
+      "physics_strength": 0.0
+    },
+    {
+      "name": "rbf_trend",
+      "view": "trend",
+      "family": "rbf",
+      "physics_strength": 0.0
+    },
+    {
+      "name": "pi_rbf_trend",
+      "view": "trend",
+      "family": "rbf",
+      "physics_strength": 8.0
+    },
+    {
+      "name": "histgb_trend",
+      "view": "trend",
+      "family": "histgb",
+      "physics_strength": 0.0
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2"
+  }
+}

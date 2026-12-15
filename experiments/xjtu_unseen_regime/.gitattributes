@@ -1,0 +1,4 @@
+# Downstream fit manifests verify these released files byte for byte.
+results/weights.json -text !eol whitespace=cr-at-eol
+results/matched_control_plan.json -text !eol whitespace=cr-at-eol
+results/matched_control_fits.csv -text !eol whitespace=cr-at-eol

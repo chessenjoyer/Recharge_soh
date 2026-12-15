@@ -1,0 +1,22 @@
+{
+  "task": "XJTU current-cycle SoH at completion of charge, leave one whole regime out, development batteries only",
+  "outer": "each of the six development regimes once",
+  "inner": "each of the five available regimes once, with four source regimes; inner fit contains no battery of either removed regime",
+  "inputs": "Peng source-minmax history, 81 numeric values; no regime or battery ID, no target history",
+  "nominal_Ah": 2.0,
+  "inner_seed": 42,
+  "outer_seeds": [0, 1, 2],
+  "thread_limit": 2,
+  "catboost": {"iterations": 350, "depth": 6, "learning_rate": 0.05, "l2_leaf_reg": 4.0, "border_count": 64},
+  "age_linear": "weighted least squares with intercept using retained index/200 only",
+  "mlp": {"hidden": [64, 32], "epochs": 28, "batch_size": 512, "learning_rate": 0.001, "weight_decay": 0.0001, "feature_clip": 6.0, "label_center": 0.9, "label_scale": 0.1, "physics_weight": 1.0, "physics_lag_rows": 16},
+  "training_weights": "equal regime mass, equal cell mass within regime, equal row mass within cell",
+  "net_loss": "weighted squared label error; PI adds weighted squared positive prediction increases over 16 adjacent CSV row intervals within cell; fixed epochs and matched initializations and permutations",
+  "components": ["age_linear", "catboost", "mlp", "pi_mlp"],
+  "ensembles": {"blend_control": ["catboost", "mlp"], "blend_physics": ["catboost", "mlp", "pi_mlp"]},
+  "simplex_divisions": 20,
+  "weight_selection": "inner equal-regime mean of equal-cell RMSE, step 5%; tie: fewest components then more weight on earliest listed component",
+  "primary": "RMSE in SoH percentage points averaged per battery then within each regime; median over three final seeds within regime then equal mean of six regimes",
+  "secondary": "MAPE percent, same aggregation",
+  "forbidden": "published 13 holdout battery CSVs are never opened"
+}

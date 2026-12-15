@@ -1,0 +1,20 @@
+{
+  "validation_rmse_limit": 0.49780570151526726,
+  "selected": {
+    "name": "PIKAN_Opt_small_minibatch",
+    "key": "balanced:135",
+    "policy": "center15",
+    "validation_cost": 1.2263978339334924,
+    "validation_rmse": 0.4869024643549716,
+    "validation_mape": 0.3727991220967737
+  },
+  "validation_source_sha256": "03fe7806208176ad939890b380d0d5f8233ef39574af3f953bed9b00542d09e2",
+  "subsets": [
+    {
+      "recipe": "mape_at_valid_rmse",
+      "weights_pct": {
+        "mape_at_valid_rmse": 100
+      }
+    }
+  ]
+}

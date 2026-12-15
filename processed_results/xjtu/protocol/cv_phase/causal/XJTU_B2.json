@@ -1,0 +1,97 @@
+{
+  "development_cells": [
+    "XJTU data/3C_battery-1.csv",
+    "XJTU data/3C_battery-10.csv",
+    "XJTU data/3C_battery-11.csv",
+    "XJTU data/3C_battery-12.csv",
+    "XJTU data/3C_battery-13.csv",
+    "XJTU data/3C_battery-15.csv",
+    "XJTU data/3C_battery-2.csv",
+    "XJTU data/3C_battery-3.csv",
+    "XJTU data/3C_battery-5.csv",
+    "XJTU data/3C_battery-6.csv",
+    "XJTU data/3C_battery-7.csv",
+    "XJTU data/3C_battery-9.csv"
+  ],
+  "previous_sha256": "087b901f10244d9ce1b993b6ac60abdd8f764b5e6db61519d7bcc0927492079d",
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.2184811029596467,
+      "validation_rmse": 1.3664171962804617,
+      "validation_mape": 1.1794645519208544,
+      "worst_fold_ratio": 1.544551348299459,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0297391174692905,
+      "validation_rmse": 1.201812675829415,
+      "validation_mape": 1.053191700708704,
+      "worst_fold_ratio": 1.1486955873464462,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PriorBlend + PreviousRound + PreviousOptStandalone",
+      "model_count": 3,
+      "weights_pct": {
+        "PriorBlend": 14,
+        "PreviousRound": 80,
+        "PreviousOptStandalone": 6
+      },
+      "validation_cost": 1.021871454964382,
+      "validation_rmse": 1.2002366928520714,
+      "validation_mape": 1.0401707254887276,
+      "worst_fold_ratio": 1.094602627975656,
+      "continuous_converged": true,
+      "recipe": "same_bank_without_cv"
+    },
+    {
+      "model_set": "CVMonotone",
+      "model_count": 1,
+      "weights_pct": {
+        "CVMonotone": 100
+      },
+      "validation_cost": 1.6198365938336432,
+      "validation_rmse": 1.778974018344427,
+      "validation_mape": 1.6093204619973327,
+      "worst_fold_ratio": 1.9870175925728404,
+      "recipe": "CVMonotone"
+    },
+    {
+      "model_set": "CVUnconstrained",
+      "model_count": 1,
+      "weights_pct": {
+        "CVUnconstrained": 100
+      },
+      "validation_cost": 1.6073537623121057,
+      "validation_rmse": 1.7554964681186724,
+      "validation_mape": 1.599347705671051,
+      "worst_fold_ratio": 1.9624797544217953,
+      "recipe": "CVUnconstrained"
+    },
+    {
+      "model_set": "PriorBlend + PreviousRound + PreviousOptStandalone",
+      "model_count": 3,
+      "weights_pct": {
+        "PriorBlend": 14,
+        "PreviousRound": 80,
+        "PreviousOptStandalone": 6
+      },
+      "validation_cost": 1.021871454964382,
+      "validation_rmse": 1.2002366928520714,
+      "validation_mape": 1.0401707254887276,
+      "worst_fold_ratio": 1.094602627975656,
+      "continuous_converged": true,
+      "recipe": "new_blend"
+    }
+  ]
+}

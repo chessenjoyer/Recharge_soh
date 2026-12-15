@@ -1,0 +1,66 @@
+{
+  "parent_sha256": "d2b581bc077d09d4d5b3075c2faccc8fe52f4205728245bc0f46d06ecd7011cc",
+  "calibration": {
+    "epochs": 65,
+    "max_rows_per_cell": 300,
+    "seed": 137,
+    "adjustment_limit": 0.02,
+    "shrink": 0.65
+  },
+  "subsets": [
+    {
+      "recipe": "guarded",
+      "weights_pct": {
+        "guarded": 100
+      }
+    },
+    {
+      "recipe": "previous_opt",
+      "weights_pct": {
+        "previous_opt": 100
+      }
+    },
+    {
+      "recipe": "soft_opt",
+      "weights_pct": {
+        "soft_opt": 100
+      }
+    },
+    {
+      "recipe": "median_guarded",
+      "weights_pct": {
+        "median_guarded": 100
+      }
+    },
+    {
+      "recipe": "neural_guarded",
+      "weights_pct": {
+        "neural_guarded": 100
+      }
+    },
+    {
+      "recipe": "median_previous_opt",
+      "weights_pct": {
+        "median_previous_opt": 100
+      }
+    },
+    {
+      "recipe": "neural_previous_opt",
+      "weights_pct": {
+        "neural_previous_opt": 100
+      }
+    },
+    {
+      "recipe": "median_soft_opt",
+      "weights_pct": {
+        "median_soft_opt": 100
+      }
+    },
+    {
+      "recipe": "neural_soft_opt",
+      "weights_pct": {
+        "neural_soft_opt": 100
+      }
+    }
+  ]
+}

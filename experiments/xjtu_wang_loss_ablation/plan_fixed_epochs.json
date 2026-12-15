@@ -1,0 +1,13 @@
+{
+  "timing": "Diagnostic follow-up after the adaptive stopping results were available. Freeze both budgets before training. Report both without selecting a budget.",
+  "primary_plan_lf_sha256": "226bf133c7638642cb7687371424a9758172af142fc2af06c0beb43025019b51",
+  "data": "Development only: three OOF folds of 14 query and 28 source batteries each, 42 unique query batteries and 17559 rows. Build the read list only from existing OOF identifiers; no held-out test data, predictions or scores.",
+  "variants": {"data": [0.0, 0.0], "both": [0.7, 0.2]},
+  "seed": 42,
+  "epochs": [30, 60],
+  "early_stopping": false,
+  "training": "One 60-epoch trajectory per variant and fold. Train on all 28 source batteries; store inference at epochs 30 and 60 without changing learning rate schedule or optimizer. Verify identity with primary OOF forecasts at archived best epochs as a trajectory check.",
+  "pairs": "Same fixed 512 real adjacent pairs and minibatches of 128 as primary refit. Verify source pair hashes and battery separation before every trajectory.",
+  "endpoints": "Standalone Wang and the same frozen blend: vary only the Wang contribution (0.14).",
+  "metrics": "RMSE in SoH pp and MAPE in percent, compute per battery then average equally within each fold and all 42 batteries. Report paired both minus data separately for each endpoint, metric and budget."
+}

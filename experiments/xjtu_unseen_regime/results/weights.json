@@ -1,0 +1,1175 @@
+{
+  "identity": {
+    "config": "8c8594b83a2efa36ae086dde8e03210ffcd0bd9cc42ab1bb19673914568130be",
+    "run": "94bd325e042d2b1d4fe1f739734fda836c49cd5cb845e02ea58c7de0c709c575",
+    "models": "7b55f8f4f166b61a487785fa7719b3442919a1fd58a3fd4e70392b0126ae42e5",
+    "development": {
+      "XJTU-2C": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7"
+      ],
+      "XJTU-3C": [
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9"
+      ],
+      "XJTU-R2.5": [
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7"
+      ],
+      "XJTU-R3": [
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7"
+      ],
+      "XJTU-RW": [
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7"
+      ],
+      "XJTU-satellite": [
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ]
+    },
+    "excluded": [
+      "2C_battery-4",
+      "2C_battery-8",
+      "3C_battery-14",
+      "3C_battery-4",
+      "3C_battery-8",
+      "R2.5_battery-4",
+      "R2.5_battery-8",
+      "R3_battery-4",
+      "R3_battery-8",
+      "RW_battery-4",
+      "RW_battery-8",
+      "Sim_satellite_battery-4",
+      "Sim_satellite_battery-8"
+    ],
+    "columns": [
+      "voltage mean",
+      "voltage std",
+      "voltage kurtosis",
+      "voltage skewness",
+      "CC Q",
+      "CC charge time",
+      "voltage slope",
+      "voltage entropy",
+      "current mean",
+      "current std",
+      "current kurtosis",
+      "current skewness",
+      "CV Q",
+      "CV charge time",
+      "current slope",
+      "current entropy"
+    ]
+  },
+  "inner_fits": [
+    {
+      "train": [
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 12552,
+      "physics_pairs": 12168,
+      "source_bounds_sha256": "ed03ad754ee3577a0944d30b473c78fe08212cbb1e31dee028d16278a67c153b",
+      "withheld": [
+        "XJTU-2C",
+        "XJTU-3C"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-3C",
+        "XJTU-R3",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 12029,
+      "physics_pairs": 11549,
+      "source_bounds_sha256": "c8b0ca6be9f47539a47e0a75e1db4caca515f5a7ef5d2630f4931c3b3d472dd5",
+      "withheld": [
+        "XJTU-2C",
+        "XJTU-R2.5"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 11973,
+      "physics_pairs": 11493,
+      "source_bounds_sha256": "c8b0ca6be9f47539a47e0a75e1db4caca515f5a7ef5d2630f4931c3b3d472dd5",
+      "withheld": [
+        "XJTU-2C",
+        "XJTU-R3"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 14149,
+      "physics_pairs": 13669,
+      "source_bounds_sha256": "fbd72cb909823076eb01a868a631a8b918e0997328e3f874ab3224d6d6cc4b61",
+      "withheld": [
+        "XJTU-2C",
+        "XJTU-RW"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-RW"
+      ],
+      "source_cells": [
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 10657,
+      "physics_pairs": 10177,
+      "source_bounds_sha256": "ceefe30f4349b84b1dfcd47be72e13d471fa79140813e9738f17d834767c4e55",
+      "withheld": [
+        "XJTU-2C",
+        "XJTU-satellite"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-R3",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 11460,
+      "physics_pairs": 10616,
+      "source_bounds_sha256": "ed03ad754ee3577a0944d30b473c78fe08212cbb1e31dee028d16278a67c153b",
+      "withheld": [
+        "XJTU-3C",
+        "XJTU-R2.5"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-R2.5",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 11404,
+      "physics_pairs": 10560,
+      "source_bounds_sha256": "d28988aa9c0455711df8127ddb6a9080cde54aa95b7b8c598bb2a21ec9b2f702",
+      "withheld": [
+        "XJTU-3C",
+        "XJTU-R3"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 13580,
+      "physics_pairs": 12736,
+      "source_bounds_sha256": "bde5b91c98747fc2c8872053e96211b020f8736f2ef2ed807582b4bb5a012d45",
+      "withheld": [
+        "XJTU-3C",
+        "XJTU-RW"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-RW"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 10088,
+      "physics_pairs": 9244,
+      "source_bounds_sha256": "7678b3491e420d5c3a4a72ef14049146200cc06ddc50db33b18abdaed37ae19b",
+      "withheld": [
+        "XJTU-3C",
+        "XJTU-satellite"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 10881,
+      "physics_pairs": 9941,
+      "source_bounds_sha256": "c8b0ca6be9f47539a47e0a75e1db4caca515f5a7ef5d2630f4931c3b3d472dd5",
+      "withheld": [
+        "XJTU-R2.5",
+        "XJTU-R3"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R3",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 13057,
+      "physics_pairs": 12117,
+      "source_bounds_sha256": "fbd72cb909823076eb01a868a631a8b918e0997328e3f874ab3224d6d6cc4b61",
+      "withheld": [
+        "XJTU-R2.5",
+        "XJTU-RW"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R3",
+        "XJTU-RW"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 9565,
+      "physics_pairs": 8625,
+      "source_bounds_sha256": "4b47e75e38839656135db6d3bb7a642426a189b1d4ed578f048db18d77b9f87b",
+      "withheld": [
+        "XJTU-R2.5",
+        "XJTU-satellite"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-satellite"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 13001,
+      "physics_pairs": 12061,
+      "source_bounds_sha256": "76c0ba77e510ab971c8f9458d161c6f8e53ed5705395f1ef7472423a71106982",
+      "withheld": [
+        "XJTU-R3",
+        "XJTU-RW"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-RW"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 9509,
+      "physics_pairs": 8569,
+      "source_bounds_sha256": "60d99d877ecc50ca9f0a52a054f7289654d7887fdcb4292687e8c1dff6b0f0e8",
+      "withheld": [
+        "XJTU-R3",
+        "XJTU-satellite"
+      ]
+    },
+    {
+      "train": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-R3"
+      ],
+      "source_cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7"
+      ],
+      "seed": 42,
+      "source_rows": 11685,
+      "physics_pairs": 10745,
+      "source_bounds_sha256": "5bcf9ceda332ab2dd76c977848e7380a4432c1dd25e2e69d5b0f3c1e668bf6b8",
+      "withheld": [
+        "XJTU-RW",
+        "XJTU-satellite"
+      ]
+    }
+  ],
+  "outer_folds": {
+    "XJTU-2C": {
+      "training": [
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "inner_rows": 15340,
+      "cells": [
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "ensembles": {
+        "blend_control": {
+          "weights": {
+            "catboost": 0.95,
+            "mlp": 0.05
+          },
+          "inner_macro_rmse_pp": 1.7014881354486253
+        },
+        "blend_physics": {
+          "weights": {
+            "catboost": 0.95,
+            "mlp": 0.0,
+            "pi_mlp": 0.05
+          },
+          "inner_macro_rmse_pp": 1.6991333423098074
+        }
+      }
+    },
+    "XJTU-3C": {
+      "training": [
+        "XJTU-2C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "inner_rows": 14771,
+      "cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "ensembles": {
+        "blend_control": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 2.096299526483555
+        },
+        "blend_physics": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0,
+            "pi_mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 2.096299526483555
+        }
+      }
+    },
+    "XJTU-R2.5": {
+      "training": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R3",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "inner_rows": 14248,
+      "cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "ensembles": {
+        "blend_control": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.8389356962797239
+        },
+        "blend_physics": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0,
+            "pi_mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.8389356962797239
+        }
+      }
+    },
+    "XJTU-R3": {
+      "training": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-RW",
+        "XJTU-satellite"
+      ],
+      "inner_rows": 14192,
+      "cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "ensembles": {
+        "blend_control": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.9603113182836998
+        },
+        "blend_physics": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0,
+            "pi_mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.9603113182836998
+        }
+      }
+    },
+    "XJTU-RW": {
+      "training": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-satellite"
+      ],
+      "inner_rows": 16368,
+      "cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "Sim_satellite_battery-1",
+        "Sim_satellite_battery-2",
+        "Sim_satellite_battery-3",
+        "Sim_satellite_battery-5",
+        "Sim_satellite_battery-6",
+        "Sim_satellite_battery-7"
+      ],
+      "ensembles": {
+        "blend_control": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.8932062484820225
+        },
+        "blend_physics": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0,
+            "pi_mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.8932062484820225
+        }
+      }
+    },
+    "XJTU-satellite": {
+      "training": [
+        "XJTU-2C",
+        "XJTU-3C",
+        "XJTU-R2.5",
+        "XJTU-R3",
+        "XJTU-RW"
+      ],
+      "inner_rows": 12876,
+      "cells": [
+        "2C_battery-1",
+        "2C_battery-2",
+        "2C_battery-3",
+        "2C_battery-5",
+        "2C_battery-6",
+        "2C_battery-7",
+        "3C_battery-1",
+        "3C_battery-10",
+        "3C_battery-11",
+        "3C_battery-12",
+        "3C_battery-13",
+        "3C_battery-15",
+        "3C_battery-2",
+        "3C_battery-3",
+        "3C_battery-5",
+        "3C_battery-6",
+        "3C_battery-7",
+        "3C_battery-9",
+        "R2.5_battery-1",
+        "R2.5_battery-2",
+        "R2.5_battery-3",
+        "R2.5_battery-5",
+        "R2.5_battery-6",
+        "R2.5_battery-7",
+        "R3_battery-1",
+        "R3_battery-2",
+        "R3_battery-3",
+        "R3_battery-5",
+        "R3_battery-6",
+        "R3_battery-7",
+        "RW_battery-1",
+        "RW_battery-2",
+        "RW_battery-3",
+        "RW_battery-5",
+        "RW_battery-6",
+        "RW_battery-7"
+      ],
+      "ensembles": {
+        "blend_control": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.4728619528248834
+        },
+        "blend_physics": {
+          "weights": {
+            "catboost": 1.0,
+            "mlp": 0.0,
+            "pi_mlp": 0.0
+          },
+          "inner_macro_rmse_pp": 1.4728619528248834
+        }
+      }
+    }
+  },
+  "inner_predictions_sha256": "47448c11fd647e0aac99ada4f71824851758a5bc8138b4d861207de971d4d8ce"
+}

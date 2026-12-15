@@ -1,0 +1,40 @@
+{
+  "views": [
+    "raw",
+    "srl",
+    "history"
+  ],
+  "weights": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "units": [
+    "XJTU-2C",
+    "XJTU-3C",
+    "XJTU-R2.5",
+    "XJTU-R3",
+    "XJTU-RW",
+    "XJTU-satellite",
+    "TJU-1",
+    "TJU-2",
+    "TJU-3",
+    "HUST",
+    "MIT"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "checkpoint_sha256": "311ce18d97e9533d8585eaadafe040fbdd8070533209ed8696641dadc97a7301",
+  "chunk": 256,
+  "device": "cuda",
+  "precision": "auto",
+  "fit_mode": "fit_with_cache",
+  "context_cap": 2048,
+  "peng_commit": "27306249f439c68c06bdd0f6a8f9fb23cda8aa7b",
+  "data_commit": "cc3cc5053caf38f04e0665f7f88cb109144d035e"
+}

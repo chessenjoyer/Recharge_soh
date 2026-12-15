@@ -1,0 +1,57 @@
+{
+  "HUST": {
+    "expert": "median",
+    "region": "all",
+    "share": 0.25
+  },
+  "MIT": {
+    "expert": "",
+    "region": "all",
+    "share": 0.0
+  },
+  "TJU-1": {
+    "expert": "tabpfn_raw",
+    "region": "above",
+    "share": 0.75
+  },
+  "TJU-2": {
+    "expert": "tabpfn_history",
+    "region": "above",
+    "share": 0.25
+  },
+  "TJU-3": {
+    "expert": "median",
+    "region": "all",
+    "share": 0.5
+  },
+  "XJTU-2C": {
+    "expert": "",
+    "region": "all",
+    "share": 0.0
+  },
+  "XJTU-3C": {
+    "expert": "",
+    "region": "all",
+    "share": 0.0
+  },
+  "XJTU-R2.5": {
+    "expert": "tabpfn_history",
+    "region": "above",
+    "share": 0.5
+  },
+  "XJTU-R3": {
+    "expert": "",
+    "region": "all",
+    "share": 0.0
+  },
+  "XJTU-RW": {
+    "expert": "median",
+    "region": "all",
+    "share": 0.75
+  },
+  "XJTU-satellite": {
+    "expert": "",
+    "region": "all",
+    "share": 0.0
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "HUST": {
+    "block": 32,
+    "gate": "uniform",
+    "strength": 0.5
+  },
+  "MIT": {
+    "block": 12,
+    "gate": "disagreement",
+    "strength": 1.0
+  },
+  "TJU-1": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "TJU-2": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "TJU-3": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "XJTU-2C": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "XJTU-3C": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "XJTU-R2.5": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "XJTU-R3": {
+    "block": 4,
+    "gate": "disagreement",
+    "strength": 1.0
+  },
+  "XJTU-RW": {
+    "block": 0,
+    "gate": "none",
+    "strength": 0.0
+  },
+  "XJTU-satellite": {
+    "block": 32,
+    "gate": "uniform",
+    "strength": 0.5
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "device": "cuda",
+  "epochs": 200,
+  "liu": "c8087c41e2a31831f9f6518fb03858c38e711bee",
+  "model_code": "e85c53fa93345d350c760b4c292a39ebaa01b9736b2ec78c7ef697dc9a433a46",
+  "models": [
+    "PIKAN_opt",
+    "PIKAN_medium",
+    "PINN_opt",
+    "KAN",
+    "KAN_medium",
+    "MLP",
+    "CNN",
+    "Transformer"
+  ],
+  "patience": 20,
+  "seed_validation": 0,
+  "stopping_metric": "cell_macro_rmse_pp",
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "warmup_epochs": 30
+}

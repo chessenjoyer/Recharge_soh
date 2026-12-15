@@ -1,0 +1,79 @@
+{
+  "choices": {
+    "RelativeHuber": {
+      "name": "RelativeHuber:170",
+      "policy": "shape",
+      "cost": 1.0227462676033157,
+      "rmse": 0.4891820261151476,
+      "mape": 0.3778846968670182
+    },
+    "SmoothedMAPE": {
+      "name": "SmoothedMAPE:170",
+      "policy": "shape",
+      "cost": 1.0160314446403684,
+      "rmse": 0.4870321009022624,
+      "mape": 0.37565128352404775
+    }
+  },
+  "folds": {
+    "XJTU data/2C_battery-1.csv": 2,
+    "XJTU data/2C_battery-2.csv": 3,
+    "XJTU data/2C_battery-3.csv": 1,
+    "XJTU data/2C_battery-5.csv": 2,
+    "XJTU data/2C_battery-6.csv": 3,
+    "XJTU data/2C_battery-7.csv": 1
+  },
+  "parent_sha256": "986a2a16f23095b2ff56df5fe420bca0ec74bc2c026369ef24d48ab4d6a1a210",
+  "subsets": [
+    {
+      "model_set": "tuned_pikan",
+      "model_count": 1,
+      "weights_pct": {
+        "tuned_pikan": 100
+      },
+      "validation_cost": 1.0229070769902715,
+      "validation_rmse": 0.48340631947874096,
+      "validation_mape": 0.37511969380012733,
+      "worst_fold_ratio": 1.1145353849513557,
+      "recipe": "tuned_pikan"
+    },
+    {
+      "model_set": "RelativeHuber",
+      "model_count": 1,
+      "weights_pct": {
+        "RelativeHuber": 100
+      },
+      "validation_cost": 1.0236454593865256,
+      "validation_rmse": 0.4891820261151476,
+      "validation_mape": 0.3778846968670187,
+      "worst_fold_ratio": 1.0704355622889048,
+      "recipe": "RelativeHuber"
+    },
+    {
+      "model_set": "SmoothedMAPE",
+      "model_count": 1,
+      "weights_pct": {
+        "SmoothedMAPE": 100
+      },
+      "validation_cost": 1.0228935886581572,
+      "validation_rmse": 0.4870321009022624,
+      "validation_mape": 0.37565128352404786,
+      "worst_fold_ratio": 1.0844660068044685,
+      "recipe": "SmoothedMAPE"
+    },
+    {
+      "model_set": "tuned_pikan + SmoothedMAPE",
+      "model_count": 2,
+      "weights_pct": {
+        "tuned_pikan": 41,
+        "SmoothedMAPE": 59
+      },
+      "validation_cost": 1.00585382306974,
+      "validation_rmse": 0.4814249231847302,
+      "validation_mape": 0.37112820225873955,
+      "worst_fold_ratio": 1.0356644019982193,
+      "continuous_converged": null,
+      "recipe": "validated_robust_blend"
+    }
+  ]
+}

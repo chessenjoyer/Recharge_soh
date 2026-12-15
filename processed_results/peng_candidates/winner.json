@@ -1,0 +1,150 @@
+{
+  "XJTU-2C": {
+    "candidate": "svr_first",
+    "plan": {
+      "weights": {
+        "pi_rbf_trend": 0.0836,
+        "tabpfn_history": 0.556776,
+        "tabpfn_raw": 0.11399999999999999,
+        "local_pls8": 0.19562399999999996,
+        "svr_first": 0.05
+      },
+      "span": 8
+    },
+    "oof_relative_error": 0.9758654998295782
+  },
+  "XJTU-3C": {
+    "candidate": "svr_first",
+    "plan": {
+      "weights": {
+        "histgb_l7": 0.2456784,
+        "rbf_trend": 0.04752000000000001,
+        "tabpfn_history": 0.49880160000000007,
+        "tabpfn_raw": 0.10800000000000001,
+        "svr_first": 0.1
+      },
+      "span": 1
+    },
+    "oof_relative_error": 0.9879329933906392
+  },
+  "XJTU-R2.5": {
+    "candidate": "pls_matern",
+    "plan": {
+      "weights": {
+        "spline_trend": 0.12670290834388537,
+        "tabm_history": 0.19907515462775002,
+        "transformer": 0.37422193702836465,
+        "pls_matern": 0.3
+      },
+      "span": 1
+    },
+    "oof_relative_error": 0.9732959812649993
+  },
+  "XJTU-R3": {
+    "candidate": "svr_median5",
+    "plan": {
+      "weights": {
+        "rbf_raw": 0.15423458089288658,
+        "tabm_history": 0.22992254930621406,
+        "tabpfn_history": 0.33584286980089934,
+        "svr_median5": 0.28
+      },
+      "span": 1
+    },
+    "oof_relative_error": 0.9249368080263968
+  },
+  "XJTU-RW": {
+    "candidate": "baseline",
+    "plan": {
+      "weights": {
+        "rbf_raw": 0.37584,
+        "ridge_0.1": 0.174,
+        "tabm_raw": 0.32016,
+        "tabpfn_history": 0.13
+      },
+      "span": 1
+    },
+    "oof_relative_error": 1.0
+  },
+  "XJTU-satellite": {
+    "candidate": "svr_median5",
+    "plan": {
+      "weights": {
+        "histgb_l7": 0.23369919144659046,
+        "tabm_raw": 0.25379799900171013,
+        "tabpfn_raw": 0.2725028095516995,
+        "svr_median5": 0.24
+      },
+      "span": 1
+    },
+    "oof_relative_error": 0.9762932244741453
+  },
+  "TJU-1": {
+    "candidate": "baseline",
+    "plan": {
+      "weights": {
+        "catboost_d6": 0.23496,
+        "histgb_l31": 0.11,
+        "spline_trend": 0.1068,
+        "tabpfn_history": 0.1958,
+        "tabpfn_raw": 0.35244
+      },
+      "span": 1
+    },
+    "oof_relative_error": 1.0
+  },
+  "TJU-2": {
+    "candidate": "svr_first",
+    "plan": {
+      "weights": {
+        "histgb_l7": 0.31177850950237224,
+        "pi_rbf_trend": 0.3699640789844028,
+        "tabpfn_history": 0.19825741151322496,
+        "svr_first": 0.12
+      },
+      "span": 1
+    },
+    "oof_relative_error": 0.9921663112089367
+  },
+  "TJU-3": {
+    "candidate": "svr_first",
+    "plan": {
+      "weights": {
+        "gru": 0.3177938750945383,
+        "kan": 0.13641853737199824,
+        "tabpfn_history": 0.2658954566701158,
+        "tabpfn_raw": 0.1598921308633476,
+        "svr_first": 0.12
+      },
+      "span": 1
+    },
+    "oof_relative_error": 0.9814918083159103
+  },
+  "HUST": {
+    "candidate": "baseline",
+    "plan": {
+      "weights": {
+        "spline_trend": 0.15535830913988713,
+        "tabm_history": 0.5349055422724721,
+        "tabpfn_history": 0.14727473675310213,
+        "tabpfn_raw": 0.16246141183453863
+      },
+      "span": 1
+    },
+    "oof_relative_error": 1.0
+  },
+  "MIT": {
+    "candidate": "baseline",
+    "plan": {
+      "weights": {
+        "gru": 0.022565124328,
+        "histgb_trend": 0.00054815901,
+        "spline_trend": 0.061672151361,
+        "tabpfn_history": 0.326477837381,
+        "tabpfn_raw": 0.58873672792
+      },
+      "span": 1
+    },
+    "oof_relative_error": 1.0
+  }
+}

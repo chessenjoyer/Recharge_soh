@@ -1,0 +1,109 @@
+{
+  "groups": [
+    "XJTU_B1",
+    "XJTU_B2",
+    "XJTU_B3",
+    "XJTU_B4",
+    "XJTU_B5",
+    "XJTU_B6",
+    "TJU_B1",
+    "TJU_B2",
+    "TJU_B3",
+    "MIT",
+    "HUST"
+  ],
+  "mode": "all",
+  "features": "history",
+  "seeds": [
+    42
+  ],
+  "blend": true,
+  "epochs": 18,
+  "device": "cuda",
+  "source_commit": "c8087c41e2a31831f9f6518fb03858c38e711bee",
+  "grid": [
+    {
+      "family": "ridge",
+      "width": 0,
+      "depth": 0,
+      "pde": 0.0,
+      "direction": 0.0,
+      "name": "ridge"
+    },
+    {
+      "family": "histgb",
+      "width": 0,
+      "depth": 0,
+      "pde": 0.0,
+      "direction": 0.0,
+      "name": "histgb"
+    },
+    {
+      "family": "wang",
+      "width": 32,
+      "depth": 2,
+      "pde": 0.0,
+      "direction": 0.0,
+      "name": "wang_32x2_data"
+    },
+    {
+      "family": "wang",
+      "width": 32,
+      "depth": 2,
+      "pde": 0.03,
+      "direction": 0.3,
+      "name": "wang_32x2"
+    },
+    {
+      "family": "wang",
+      "width": 60,
+      "depth": 3,
+      "pde": 0.0,
+      "direction": 0.0,
+      "name": "wang_60x3_data"
+    },
+    {
+      "family": "wang",
+      "width": 60,
+      "depth": 3,
+      "pde": 0.03,
+      "direction": 0.3,
+      "name": "wang_60x3"
+    },
+    {
+      "family": "kan",
+      "width": 16,
+      "depth": 1,
+      "pde": 0.0,
+      "direction": 0.0,
+      "name": "kan_16x1_data"
+    },
+    {
+      "family": "kan",
+      "width": 16,
+      "depth": 1,
+      "pde": 0.03,
+      "direction": 0.3,
+      "name": "kan_16x1"
+    },
+    {
+      "family": "kan",
+      "width": 24,
+      "depth": 2,
+      "pde": 0.0,
+      "direction": 0.0,
+      "name": "kan_24x2_data"
+    },
+    {
+      "family": "kan",
+      "width": 24,
+      "depth": 2,
+      "pde": 0.03,
+      "direction": 0.3,
+      "name": "kan_24x2"
+    }
+  ],
+  "tabpfn_checkpoint_sha256": null,
+  "prefix_checks": 246,
+  "online_rows_changed": 0
+}

@@ -1,0 +1,140 @@
+{
+  "label": "XJTU_B2",
+  "development_cells": [
+    "XJTU data/3C_battery-1.csv",
+    "XJTU data/3C_battery-10.csv",
+    "XJTU data/3C_battery-11.csv",
+    "XJTU data/3C_battery-12.csv",
+    "XJTU data/3C_battery-13.csv",
+    "XJTU data/3C_battery-15.csv",
+    "XJTU data/3C_battery-2.csv",
+    "XJTU data/3C_battery-3.csv",
+    "XJTU data/3C_battery-5.csv",
+    "XJTU data/3C_battery-6.csv",
+    "XJTU data/3C_battery-7.csv",
+    "XJTU data/3C_battery-9.csv"
+  ],
+  "prior_sha256": "10a15dfb6bcc349634c87bedd99f9d84c649e785454deecc596ea9ad1371af97",
+  "n_subsets": 702,
+  "snapshots": [
+    70,
+    95,
+    120
+  ],
+  "candidate_names": [
+    "CatBoost_raw",
+    "CatBoost_history",
+    "HistGB_physical",
+    "Ridge_charge",
+    "PhysicsKAN",
+    "NeuralFilter",
+    "PhysicalFilter_no_recovery",
+    "PhysicalFilter",
+    "ExtraTrees_history",
+    "MLP_history",
+    "PIKAN_Medium_retrained",
+    "PIKAN_Opt_retrained",
+    "PIKAN_Opt_soft_age"
+  ],
+  "soft_opt": {
+    "snapshot": "120",
+    "filter": "ema55",
+    "cost": 1.0220071962586137,
+    "rmse_pp": 1.3830334001117193,
+    "mape_pct": 1.1856217744049855
+  },
+  "diagnostic_snapshots": {},
+  "subsets": [
+    {
+      "model_set": "CatBoost_raw + CatBoost_history + PhysicsKAN + NeuralFilter + PIKAN_Medium_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_raw": 5,
+        "CatBoost_history": 5,
+        "PhysicsKAN": 65,
+        "NeuralFilter": 15,
+        "PIKAN_Medium_retrained": 10
+      },
+      "validation_cost": 1.0343185255810892,
+      "validation_rmse": 1.3762627272153098,
+      "validation_mape": 1.1893724323477153,
+      "worst_fold_ratio": 1.1189388186597033,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "CatBoost_raw + PhysicsKAN + NeuralFilter + PIKAN_Medium_retrained + PIKAN_Opt_soft_age",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_raw": 1,
+        "PhysicsKAN": 21,
+        "NeuralFilter": 13,
+        "PIKAN_Medium_retrained": 8,
+        "PIKAN_Opt_soft_age": 57
+      },
+      "validation_cost": 1.0093979994210471,
+      "validation_rmse": 1.3603269875556945,
+      "validation_mape": 1.1680677941764583,
+      "worst_fold_ratio": 1.06621286432134,
+      "continuous_converged": true,
+      "recipe": "best_grouped"
+    },
+    {
+      "model_set": "CatBoost_raw + PhysicsKAN + NeuralFilter + PIKAN_Medium_retrained + PIKAN_Opt_soft_age",
+      "model_count": 5,
+      "weights_pct": {
+        "CatBoost_raw": 1,
+        "PhysicsKAN": 21,
+        "NeuralFilter": 13,
+        "PIKAN_Medium_retrained": 8,
+        "PIKAN_Opt_soft_age": 57
+      },
+      "validation_cost": 1.0093979994210471,
+      "validation_rmse": 1.3603269875556945,
+      "validation_mape": 1.1680677941764583,
+      "worst_fold_ratio": 1.06621286432134,
+      "continuous_converged": true,
+      "recipe": "best_with_soft_opt"
+    },
+    {
+      "model_set": "CatBoost_raw + CatBoost_history + PhysicsKAN + NeuralFilter + PIKAN_Medium_retrained + PIKAN_Opt_soft_age",
+      "model_count": 6,
+      "weights_pct": {
+        "CatBoost_raw": 4,
+        "CatBoost_history": 4,
+        "PhysicsKAN": 54,
+        "NeuralFilter": 14,
+        "PIKAN_Medium_retrained": 10,
+        "PIKAN_Opt_soft_age": 14
+      },
+      "validation_cost": 1.0251419198997125,
+      "validation_rmse": 1.366417196280461,
+      "validation_mape": 1.1794645519208535,
+      "worst_fold_ratio": 1.0964825731974366,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PIKAN_Opt_retrained",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_retrained": 100
+      },
+      "validation_cost": 1.344961486618449,
+      "validation_rmse": 1.791601094021226,
+      "validation_mape": 1.5450920266028754,
+      "worst_fold_ratio": 1.5120420809096968,
+      "recipe": "previous_opt"
+    },
+    {
+      "model_set": "PIKAN_Opt_soft_age",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_soft_age": 100
+      },
+      "validation_cost": 1.0184545713830844,
+      "validation_rmse": 1.3830334001117195,
+      "validation_mape": 1.1856217744049855,
+      "worst_fold_ratio": 1.0922728569154203,
+      "recipe": "soft_opt"
+    }
+  ]
+}

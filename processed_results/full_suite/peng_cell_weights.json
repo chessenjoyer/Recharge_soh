@@ -1,0 +1,233 @@
+[
+  {
+    "unit": "XJTU-2C",
+    "models": {
+      "catboost_d6": 0.11660034403088372,
+      "histgb_l31": 0.022833660308074964,
+      "pi_rbf_trend": 0.15270403739412391,
+      "tabpfn_history": 0.49339607798603363,
+      "tabpfn_raw": 0.21446588028088376
+    },
+    "oof_cells": 6,
+    "oof_rows": 2219,
+    "oof_sha256": "7030aecbb3294563425608fbdbf4de80e3d92f64ef2e7c85bb29bb6ba6c0c5ee",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_history",
+        "tabpfn_raw"
+      ],
+      "correlation": 0.5033799738226075,
+      "opposite_sign_fraction": 0.21402303755326568
+    }
+  },
+  {
+    "unit": "XJTU-3C",
+    "models": {
+      "histgb_l7": 0.20386817766649445,
+      "rbf_trend": 0.04282505162016546,
+      "tabpfn_history": 0.39875706511539133,
+      "tabpfn_raw": 0.13843358170784104,
+      "wang_60x3_data": 0.2161161238901076
+    },
+    "oof_cells": 12,
+    "oof_rows": 2788,
+    "oof_sha256": "b2299ecca11ec72011d0366a4472768014f6d97368e5af1f49f902da85eb0b68",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_history",
+        "wang_60x3_data"
+      ],
+      "correlation": 0.586800309035256,
+      "opposite_sign_fraction": 0.2604036221121458
+    }
+  },
+  {
+    "unit": "XJTU-R2.5",
+    "models": {
+      "catboost_d6": 0.21939527001127854,
+      "pi_rbf_trend": 0.21703763269981569,
+      "rbf_trend": 0.14592558537421516,
+      "spline_trend": 0.1767136535181175,
+      "tabpfn_history": 0.24092785839657316
+    },
+    "oof_cells": 6,
+    "oof_rows": 3311,
+    "oof_sha256": "8282426660b94f7203d2c6c0cb52e563d88e131459536124de9b0004f46d7d72",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_history",
+        "catboost_d6"
+      ],
+      "correlation": 0.5942292071972456,
+      "opposite_sign_fraction": 0.29433884796273363
+    }
+  },
+  {
+    "unit": "XJTU-R3",
+    "models": {
+      "histgb_l7": 0.15226949343889862,
+      "rbf_raw": 0.24974296466243068,
+      "spline_trend": 0.05096980803338597,
+      "tabpfn_history": 0.4240496085526973,
+      "tabpfn_raw": 0.12296812531258726
+    },
+    "oof_cells": 6,
+    "oof_rows": 3367,
+    "oof_sha256": "97c3e1b8ca8653325feec348c5d6adc65170e566c2ab829f65bf4cbb0cc94071",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_history",
+        "rbf_raw"
+      ],
+      "correlation": 0.5188954207708155,
+      "opposite_sign_fraction": 0.1392940435614033
+    }
+  },
+  {
+    "unit": "XJTU-RW",
+    "models": {
+      "rbf_raw": 0.23340066166758025,
+      "ridge_0.1": 0.29135473738197876,
+      "spline_raw": 0.1269609796867642,
+      "tabpfn_history": 0.20805507640076681,
+      "tabpfn_raw": 0.14022854486290992
+    },
+    "oof_cells": 6,
+    "oof_rows": 1191,
+    "oof_sha256": "65aa357bdad872e5c1b2141040f17a3a7304997aa81510eab1db9585a405155b",
+    "oof_top_pair": {
+      "models": [
+        "ridge_0.1",
+        "rbf_raw"
+      ],
+      "correlation": 0.6249761162766727,
+      "opposite_sign_fraction": 0.3301325898774234
+    }
+  },
+  {
+    "unit": "XJTU-satellite",
+    "models": {
+      "catboost_d4": 0.15211606425868313,
+      "histgb_l7": 0.2869636388100625,
+      "rbf_raw": 0.09731563293354571,
+      "tabpfn_raw": 0.3771528956718792,
+      "wang_60x3_data": 0.08645176832582953
+    },
+    "oof_cells": 6,
+    "oof_rows": 4683,
+    "oof_sha256": "b10c1f4b7b54b96c11577a2fdea98fa8dd99532fa097f04ffbcd8c3428174466",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_raw",
+        "histgb_l7"
+      ],
+      "correlation": 0.7816994445375246,
+      "opposite_sign_fraction": 0.18470652308641508
+    }
+  },
+  {
+    "unit": "TJU-1",
+    "models": {
+      "catboost_d6": 0.14875921223597813,
+      "histgb_l31": 0.2420893596440291,
+      "spline_trend": 0.1541888207312937,
+      "tabpfn_history": 0.12244868691589232,
+      "tabpfn_raw": 0.3325139204728068
+    },
+    "oof_cells": 53,
+    "oof_rows": 17287,
+    "oof_sha256": "6d76f6bfb16c5faafee9bfd894bd944887a6f285f0fcefbc4d75d8b69231767f",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_raw",
+        "histgb_l31"
+      ],
+      "correlation": 0.35191812704306535,
+      "opposite_sign_fraction": 0.3112813637313762
+    }
+  },
+  {
+    "unit": "TJU-2",
+    "models": {
+      "histgb_l7": 0.24317418996706472,
+      "pi_rbf_trend": 0.3037021791790808,
+      "rbf_raw": 0.11494998482768838,
+      "spline_trend": 0.19693975222988594,
+      "tabpfn_history": 0.14123389379628018
+    },
+    "oof_cells": 44,
+    "oof_rows": 21490,
+    "oof_sha256": "9eb8e4f9878e643b3a54992b71fb2abbb3ab6446e2717d5eee6b2cdad12b4156",
+    "oof_top_pair": {
+      "models": [
+        "pi_rbf_trend",
+        "histgb_l7"
+      ],
+      "correlation": 0.22806643112899636,
+      "opposite_sign_fraction": 0.4063022727650894
+    }
+  },
+  {
+    "unit": "TJU-3",
+    "models": {
+      "kan_16x1_data": 0.15381277358511142,
+      "spline_raw": 0.15408592634293092,
+      "tabpfn_history": 0.31686483967291457,
+      "tabpfn_raw": 0.27245226594271843,
+      "wang_60x3_data": 0.10278419445632471
+    },
+    "oof_cells": 7,
+    "oof_rows": 6589,
+    "oof_sha256": "3543b94d592ec01f9ae037460d18c85b9f4ee77036b4f67f0ce07bdbe62a2d82",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_history",
+        "tabpfn_raw"
+      ],
+      "correlation": 0.851835056853971,
+      "opposite_sign_fraction": 0.11170669263827686
+    }
+  },
+  {
+    "unit": "HUST",
+    "models": {
+      "catboost_d6": 0.2486628177057256,
+      "ridge_0.1": 0.1523699661648082,
+      "spline_trend": 0.24862607704160533,
+      "tabpfn_history": 0.2277535792547477,
+      "tabpfn_raw": 0.12258755983311317
+    },
+    "oof_cells": 57,
+    "oof_rows": 108774,
+    "oof_sha256": "f6d127c29c034fa170105f16dac97d7e207d46fe934b4ee8ca2577b2480d5845",
+    "oof_top_pair": {
+      "models": [
+        "catboost_d6",
+        "spline_trend"
+      ],
+      "correlation": 0.5571780346920785,
+      "opposite_sign_fraction": 0.411355278393684
+    }
+  },
+  {
+    "unit": "MIT",
+    "models": {
+      "histgb_trend": 0.008166920841707368,
+      "ridge_10": 0.006185159476234385,
+      "spline_trend": 0.06711585585047483,
+      "tabpfn_history": 0.33185804943984715,
+      "tabpfn_raw": 0.5866740143917363
+    },
+    "oof_cells": 102,
+    "oof_rows": 70736,
+    "oof_sha256": "d6587e5eb9cc42556e8399f990cd7bf3941460a72a764b106690be2c1571897f",
+    "oof_top_pair": {
+      "models": [
+        "tabpfn_raw",
+        "tabpfn_history"
+      ],
+      "correlation": 0.6957203303298434,
+      "opposite_sign_fraction": 0.2461305784765201
+    }
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "reference_sha256": "986a2a16f23095b2ff56df5fe420bca0ec74bc2c026369ef24d48ab4d6a1a210",
+  "key": [
+    "104",
+    [
+      512,
+      0,
+      0
+    ]
+  ],
+  "subsets": [
+    {
+      "model_set": "incumbent",
+      "model_count": 1,
+      "weights_pct": {
+        "incumbent": 100
+      },
+      "validation_cost": 1.1142501355880874,
+      "validation_rmse": 0.4040684736657977,
+      "validation_mape": 0.31876450529367284,
+      "worst_fold_ratio": 1.1592577883801676,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "previous_round",
+      "model_count": 1,
+      "weights_pct": {
+        "previous_round": 100
+      },
+      "validation_cost": 1.1142501355880874,
+      "validation_rmse": 0.4040684736657977,
+      "validation_mape": 0.31876450529367284,
+      "worst_fold_ratio": 1.1592577883801676,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "best_validation",
+      "model_count": 1,
+      "weights_pct": {
+        "best_validation": 100
+      },
+      "validation_cost": 1.0000000000000007,
+      "validation_rmse": 0.37506317229220076,
+      "validation_mape": 0.28899820400702725,
+      "worst_fold_ratio": 1.0000000000000002,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "tuned_pikan",
+      "model_count": 1,
+      "weights_pct": {
+        "tuned_pikan": 100
+      },
+      "validation_cost": 1.3283573888225177,
+      "validation_rmse": 0.48340631947874096,
+      "validation_mape": 0.37511969380012733,
+      "worst_fold_ratio": 1.449786598103432,
+      "recipe": "tuned_pikan"
+    },
+    {
+      "model_set": "PIKAN_Opt_4A",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_4A": 100
+      },
+      "validation_cost": 2.5143595994652554,
+      "validation_rmse": 0.8074386056631383,
+      "validation_mape": 0.69023583942993,
+      "worst_fold_ratio": 3.0183014030962756,
+      "recipe": "shared_pikan"
+    },
+    {
+      "model_set": "best_validation",
+      "model_count": 1,
+      "weights_pct": {
+        "best_validation": 100
+      },
+      "validation_cost": 1.0000000000000007,
+      "validation_rmse": 0.37506317229220076,
+      "validation_mape": 0.28899820400702725,
+      "worst_fold_ratio": 1.0000000000000002,
+      "recipe": "validated_blend"
+    }
+  ]
+}

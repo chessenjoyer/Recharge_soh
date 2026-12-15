@@ -1,0 +1,5 @@
+* text=auto eol=lf
+processed_results/xjtu/protocol/**/*.json -text !eol whitespace=cr-at-eol
+processed_results/neural_benchmark/**/*.json -text !eol whitespace=cr-at-eol
+*.gz binary
+processed_results/full_history/compact_five/*.json -text !eol whitespace=cr-at-eol

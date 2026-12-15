@@ -1,0 +1,14 @@
+{
+  "causal/XJTU_B1/selection.json": "bf402982a99407fd57536a00d7830a3b8924e33e2f42b52a63c23c8eb68d9e88",
+  "causal/XJTU_B2/selection.json": "ba9e80de66d24e5f29a59556b0d47785e0ca041f20241e2e029c6769925698bf",
+  "causal/XJTU_B3/selection.json": "560eee1e725a1fa530c81671d4959da3b5707966e527f4b45587bbcf4cea4a39",
+  "causal/XJTU_B4/selection.json": "eea62a9bd730c4f8a23f7c3f60d8a781b25085662e80058337b7bd436019eb9c",
+  "causal/XJTU_B5/selection.json": "ae4e1cab3f1b606c6a0633451050804b1c377872de2a2559ab959dec4d8c0bb4",
+  "causal/XJTU_B6/selection.json": "eba05034b09fe867390e098f120f73354a8592b959508ae3357676ef66415eb0",
+  "retrospective/XJTU_B1/selection.json": "76fb2e041cd409dd6fd5b5cec896e9e30e8197aadbc34309ba7f3e8c46f594af",
+  "retrospective/XJTU_B2/selection.json": "7638b6fd580738f2cf7db307cc4d5a4904a6de919a0fd1b1d40a9ae8e8225740",
+  "retrospective/XJTU_B3/selection.json": "5457bfc21258f87795bc46f8f1951513c52749efa8acee7c579f4b402665862b",
+  "retrospective/XJTU_B4/selection.json": "c0c18afa819ab34e71ab4f9ac41ac53d9066dfc20dc7ede0de2a9ab04f2d7918",
+  "retrospective/XJTU_B5/selection.json": "6ee6889c1c0b282028e855e060e45ba476768c1e819222448c8a700e4b84518b",
+  "retrospective/XJTU_B6/selection.json": "8f0d8503905569f9ea6bdb70e09228ac09ec9fc7bb8f3e0967bc4c7968f1162a"
+}

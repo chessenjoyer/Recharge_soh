@@ -1,0 +1,65 @@
+{
+  "input_history": "full_record",
+  "seeds": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "weights": {
+    "Transformer ×10": 1.0,
+    "PI-Transformer ×10": 0.0
+  },
+  "models": {
+    "Transformer ×10": {
+      "config": [
+        1,
+        0,
+        0
+      ],
+      "validation": {
+        "mae": 0.5014014342166119,
+        "mape": 0.5460827028858748,
+        "rmse": 0.8038125111957987,
+        "cell_macro_rmse": 0.7184532026664042,
+        "worst_cell_rmse": 1.4319799203452837
+      }
+    },
+    "PI-Transformer ×10": {
+      "config": [
+        1,
+        0,
+        0
+      ],
+      "validation": {
+        "mae": 0.5279082851506379,
+        "mape": 0.5741364755739967,
+        "rmse": 0.8182889832046474,
+        "cell_macro_rmse": 0.7316535090423821,
+        "worst_cell_rmse": 1.4053420289742329
+      }
+    }
+  },
+  "validation_cells": [
+    "3C_battery-2",
+    "3C_battery-3",
+    "2C_battery-1",
+    "2C_battery-5",
+    "R2.5_battery-2"
+  ],
+  "test_cells": [
+    "2C_battery-4",
+    "2C_battery-8",
+    "3C_battery-4",
+    "3C_battery-8",
+    "R2.5_battery-4",
+    "R2.5_battery-8"
+  ],
+  "test_rows": 2536
+}

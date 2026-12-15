@@ -1,0 +1,46 @@
+{
+  "HUST": {
+    "curve": null,
+    "share": 0.0
+  },
+  "MIT": {
+    "curve": null,
+    "share": 0.0
+  },
+  "TJU-1": {
+    "curve": null,
+    "share": 0.0
+  },
+  "TJU-2": {
+    "curve": null,
+    "share": 0.0
+  },
+  "TJU-3": {
+    "curve": null,
+    "share": 0.0
+  },
+  "XJTU-2C": {
+    "curve": null,
+    "share": 0.0
+  },
+  "XJTU-3C": {
+    "curve": null,
+    "share": 0.0
+  },
+  "XJTU-R2.5": {
+    "curve": null,
+    "share": 0.0
+  },
+  "XJTU-R3": {
+    "curve": null,
+    "share": 0.0
+  },
+  "XJTU-RW": {
+    "curve": null,
+    "share": 0.0
+  },
+  "XJTU-satellite": {
+    "curve": null,
+    "share": 0.0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "cnn_cbam_transformer": 35,
+  "cnn_transformer": 36,
+  "gru": 41,
+  "gru_direction": 41
+}

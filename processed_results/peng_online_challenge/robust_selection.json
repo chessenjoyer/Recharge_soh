@@ -1,0 +1,51 @@
+[
+  {
+    "unit": "XJTU-2C",
+    "weights": {
+      "catboost_d6": 0.10142622438007642,
+      "pi_rbf_trend": 0.13283146022603212,
+      "tabpfn_history": 0.42918656655769605,
+      "tabpfn_raw": 0.18655574883619544,
+      "krr_local": 0.15
+    },
+    "span": 5,
+    "source_objective": 0.9967420277655041,
+    "threshold_pp": 1.5
+  },
+  {
+    "unit": "XJTU-3C",
+    "weights": {
+      "histgb_l7": 0.20386817766649445,
+      "rbf_trend": 0.04282505162016546,
+      "tabpfn_history": 0.39875706511539133,
+      "tabpfn_raw": 0.13843358170784104,
+      "wang_60x3_data": 0.2161161238901076
+    },
+    "span": 1,
+    "source_objective": 1.0
+  },
+  {
+    "unit": "TJU-3",
+    "weights": {
+      "kan_16x1_data": 0.1114317226831952,
+      "spline_raw": 0.11162961185488127,
+      "tabpfn_history": 0.22955697449242995,
+      "tabpfn_raw": 0.1973816909694936,
+      "gbdt_raw": 0.35
+    },
+    "span": 5,
+    "source_objective": 1.0
+  },
+  {
+    "unit": "MIT",
+    "weights": {
+      "histgb_trend": 0.008166920841707368,
+      "ridge_10": 0.006185159476234385,
+      "spline_trend": 0.06711585585047483,
+      "tabpfn_history": 0.33185804943984715,
+      "tabpfn_raw": 0.5866740143917363
+    },
+    "span": 1,
+    "source_objective": 1.0
+  }
+]

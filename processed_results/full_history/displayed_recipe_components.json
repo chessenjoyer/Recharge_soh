@@ -1,0 +1,157 @@
+{
+  "XJTU_B2": {
+    "run": "history_guard",
+    "recipe": "profile_0.2",
+    "weights_pct": {
+      "PhysicsKAN": 43.2,
+      "NeuralFilter": 11.2,
+      "PIKAN_Opt_soft_age": 11.2,
+      "PIKAN_Medium_retrained": 8.0,
+      "ProfileSplineRidge": 7.6,
+      "ProfileCurveNeighbor3": 6.2,
+      "ProfileCurveNeighbor1": 5.8,
+      "CatBoost_history": 3.2,
+      "CatBoost_raw": 3.2,
+      "ProfileCatBoost": 0.2,
+      "ProfileExtraTrees": 0.2
+    },
+    "adjustment": "Центрированное сглаживание основной ветки",
+    "sources": [
+      {
+        "path": "xjtu_batch_improvement/causal/XJTU_B2/selection.json",
+        "sha256": "087b901f10244d9ce1b993b6ac60abdd8f764b5e6db61519d7bcc0927492079d"
+      },
+      {
+        "path": "full_history_profiles/XJTU_B2/selection.json",
+        "sha256": "625702dce45793911b005063a105dd46d50bb4562cc49c808c025205e2c0aee5"
+      },
+      {
+        "path": "history_guard/XJTU_B2/selection.json",
+        "sha256": "c5550af88e0c48baab842bd5415d3960617fb81646ff1db5ff5aec5218c05d94"
+      }
+    ]
+  },
+  "TJU_B1": {
+    "run": "history_guard",
+    "recipe": "profile_0.15",
+    "weights_pct": {
+      "PhysicsKAN": 42.5,
+      "CatBoost_raw": 19.55,
+      "CatBoost_history": 13.6,
+      "HistGB_physical": 8.5,
+      "ProfileExtraTrees": 7.8,
+      "ProfileSplineRidge": 3.6,
+      "ProfileCatBoost": 3.3,
+      "PIKAN_Medium_retrained": 0.85,
+      "ProfileCurveNeighbor1": 0.15,
+      "ProfileCurveNeighbor3": 0.15
+    },
+    "adjustment": "Центрированное сглаживание основной ветки",
+    "sources": [
+      {
+        "path": "validation_upgrade/TJU_B1/selection.json",
+        "sha256": "23a76510c60ffa23543e2071040fe3e6a17150926f72f5e02239fcd46ca42469"
+      },
+      {
+        "path": "full_history_profiles/TJU_B1/selection.json",
+        "sha256": "ac6e81ea9d6a0d4006fb009a3e9f3887de9cd2d52eea176c253c6840a1f6c71d"
+      },
+      {
+        "path": "history_guard/TJU_B1/selection.json",
+        "sha256": "ea2a3ef10cccdbaadac8846af9bd2c2bf9b918b37eeea365bc0cd32de0c8da51"
+      }
+    ]
+  },
+  "XJTU_B4": {
+    "run": "previous_full_history",
+    "recipe": "ridge_best_validation",
+    "weights_pct": {
+      "PIKAN_Opt_small_minibatch": 35.0,
+      "MLP_history": 32.634,
+      "TransferRidge": 16.0,
+      "Offline_PolyRidge": 12.25,
+      "HistGB_physical": 1.4504,
+      "NeuralFilter": 1.4504,
+      "Author_PIKAN_medium": 0.49,
+      "CatBoost_raw": 0.3626,
+      "PhysicsKAN": 0.3626
+    },
+    "adjustment": "Ridge по остаткам",
+    "sources": [
+      {
+        "path": "xjtu_batch_improvement/retrospective/XJTU_B4/selection.json",
+        "sha256": "da852ce6ef22a1c7189e9f3a78b3ae1be8e7839b2e6e1445523df79fffef8e0b"
+      },
+      {
+        "path": "xjtu_transfer_physics/retrospective/XJTU_B4/selection.json",
+        "sha256": "6992657c8fab2dfea49ac1a6578c1510bb6e4d71d03926aeea31a80924250a43"
+      },
+      {
+        "path": "causal_blend_search/wide_blend_5_to_10/XJTU_B4/wide_recipe_lock.json",
+        "sha256": "ec9a079a63c1e349685698c8a17a5b54096d06309b1a69be307dbf221906a4b5"
+      }
+    ]
+  },
+  "XJTU_B5": {
+    "run": "previous_full_history",
+    "recipe": "sensor_profile_incumbent",
+    "weights_pct": {
+      "Offline_TrendKernel": 43.0,
+      "HistGB_physical": 19.04,
+      "NeuralFilter": 16.24,
+      "ExtraTrees_history": 10.64,
+      "CatBoost_raw": 6.16,
+      "PhysicsKAN": 3.92,
+      "Author_PIKAN_medium": 1.0
+    },
+    "adjustment": "Поправка по профилю датчиков",
+    "sources": [
+      {
+        "path": "xjtu_batch_improvement/retrospective/XJTU_B5/selection.json",
+        "sha256": "b1c6828b6c2c1d369431c96b5169f3f9446252851ed2a510a2f08b59a9477d27"
+      },
+      {
+        "path": "xjtu_transfer_physics/retrospective/XJTU_B5/selection.json",
+        "sha256": "0ec2aaadd81fbd430ab9c3b82f3e00ab041d6070943f89e557d1342f7bebff5f"
+      },
+      {
+        "path": "causal_blend_search/wide_blend_5_to_10/XJTU_B5/wide_recipe_lock.json",
+        "sha256": "20f26f1b6c1ed3a9dbc981152503813562c0b64e0284759be0dd39c8dbb84d22"
+      }
+    ]
+  },
+  "XJTU_B6": {
+    "run": "previous_full_history",
+    "recipe": "incumbent",
+    "weights_pct": {
+      "PhysicsKAN": 23,
+      "Author_PIKAN_medium": 52,
+      "Offline_HistGB_shallow": 25
+    },
+    "adjustment": null,
+    "sources": [
+      {
+        "path": "xjtu_batch_improvement/retrospective/XJTU_B6/selection.json",
+        "sha256": "c1c73086a7df310d8f387863c429e3694fd1916c0b32fef969a98a99af89b132"
+      },
+      {
+        "path": "xjtu_transfer_physics/retrospective/XJTU_B6/selection.json",
+        "sha256": "aa31f5337b03aca33c334ee7d036766562beeecea550a3a51a2f13317733c560"
+      }
+    ]
+  },
+  "XJTU_B1": {
+    "run": "previous_full_history",
+    "recipe": "SmoothedMAPE",
+    "weights_pct": {
+      "PIKAN · SmoothedMAPE": 100
+    },
+    "adjustment": null,
+    "sources": [
+      {
+        "path": "neural_benchmark/b1_robust_loss/comparison.csv",
+        "sha256": "9509793610041157c23fbda6c807d2ed8bf4f1a86f2e9613d2845ed9dbdb2997"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "base_release_commit": "c6d87595492e0169d1663d64dfe9128034d6ce0c",
+  "wang_commit": "cc3cc5053caf38f04e0665f7f88cb109144d035e",
+  "peng_commit": "27306249f439c68c06bdd0f6a8f9fb23cda8aa7b",
+  "selection_sha256_lf": "5548e0f69223694a056584717afd3f7c8ddef00a6872affecdbd6ed6285906e6",
+  "variants_alpha_beta": {"data": [0.0, 0.0], "dynamics": [0.7, 0.0], "direction": [0.0, 0.2], "both": [0.7, 0.2]},
+  "weights": {"tabpfn": 0.48, "mlp": 0.18, "wang_pinn4soh": 0.14, "filter_catboost": 0.13, "rbf_trend": 0.07},
+  "fixed_variants": {"tabpfn": "baseline", "mlp": "width64", "filter_catboost": "d9", "rbf_trend": "960centres"},
+  "input": "16 current-cycle features, source-only scaling, age last (scaled200), nominal capacity 2 Ah",
+  "data": "Peng Table 10, all six XJTU regimes, 42 development and 13 familiar diagnostic batteries, disjoint IDs",
+  "oof_folds": [0, 1, 2],
+  "oof_seed": 42,
+  "test_seeds": [0, 1, 2, 3, 4],
+  "training": "paper_models.evaluate and unmodified PINN.train_one_epoch; assign model.alpha and model.beta after construction; all forward paths identical including dropout RNG and both Adam optimizers",
+  "early_stopping": "20% of source cells per regime rounded (>=1), mean per-cell inner RMSE in pp, min improvement 0.001 pp; independent refit from identical seed for chosen epoch count",
+  "budget": {"device": "cpu", "torch_threads": 1, "pairs": 512, "batch": 128, "max_epochs": 200, "patience": 12},
+  "pairs": "paper_models.training_pairs, fixed per split and seed; real adjacent original rows within same source battery; no resampling by variant",
+  "primary": "Per-cell RMSE (SoH percentage points) and MAPE (%), OOF arithmetic mean over 42 cells, two metrics reported separately. Paired signed differences comparator minus reference for all six contrasts in each endpoint separately. For test, median per battery over matched seeds before macro averaging; also report median paired seed differences by battery for paired contrasts.",
+  "historical_aggregates": "Additionally reproduce OOF mean of six regime-pooled cycle scores and test mean of six regime macro-cell scores after within-regime seed median.",
+  "intervals": "Paired 95% percentile bootstrap mean difference, stratified by regime resampling whole batteries at original counts, 10000 replicates, seed 20261203; OOF single seed, test uses per-battery median paired difference across five seeds. Descriptive, conditional on fitted models, unadjusted for multiplicity.",
+  "selection": "None. Evaluate all four for both standalone and fixed 14% substitution. Familiar test is diagnostic only, never choose weights, epochs, or variants there."
+}

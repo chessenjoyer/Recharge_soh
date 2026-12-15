@@ -1,0 +1,334 @@
+[
+  {
+    "group": "NCM",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "4b7b787518a8fef1e76fcbca0dd501f8ef86f059be695de2fd96129f558a0a81",
+    "base_weights": {
+      "ridge": 0.04,
+      "spline": 0.96
+    },
+    "share": 0.0,
+    "weights": {
+      "ridge": 0.04,
+      "spline": 0.96
+    },
+    "val_rmse": 0.7704383972064857,
+    "val_mape": 0.6220046636225456
+  },
+  {
+    "group": "NCM",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "3d493f91867715e56b170da2457b5bef66b14eb40cbc4fe8bd7b3a049ac4ae24",
+    "base_weights": {
+      "ridge": 0.03,
+      "spline": 0.97
+    },
+    "share": 0.0,
+    "weights": {
+      "ridge": 0.03,
+      "spline": 0.97
+    },
+    "val_rmse": 0.6904456152822893,
+    "val_mape": 0.5568142740197123
+  },
+  {
+    "group": "NCA",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "e5a1e3b467a808928f6764003bd5a087c7cafad32d605e8caab848fdf1409637",
+    "base_weights": {
+      "gru": 0.3041064,
+      "rbf": 0.2807136,
+      "spline": 0.18468,
+      "MLP": 0.1805,
+      "ridge": 0.05
+    },
+    "share": 0.0,
+    "weights": {
+      "gru": 0.3041064,
+      "rbf": 0.2807136,
+      "spline": 0.18468,
+      "MLP": 0.1805,
+      "ridge": 0.05
+    },
+    "val_rmse": 0.17893726545182245,
+    "val_mape": 0.16181282012652617
+  },
+  {
+    "group": "NCA",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "4e5c7741e13af0708f24de5bb8b327bae1c12d43ab9e9d406048ef68c89b114e",
+    "base_weights": {
+      "gru": 0.32176144000000007,
+      "rbf": 0.29701056,
+      "spline": 0.18482800000000002,
+      "MLP": 0.1764,
+      "transformer": 0.02
+    },
+    "share": 0.0,
+    "weights": {
+      "gru": 0.32176144000000007,
+      "rbf": 0.29701056,
+      "spline": 0.18482800000000002,
+      "MLP": 0.1764,
+      "transformer": 0.02
+    },
+    "val_rmse": 0.16019030976033974,
+    "val_mape": 0.1469135393090269
+  },
+  {
+    "group": "NCM_NCA",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "c0d630c687a23c1e6d1fc07a6154f479de90237ef2abd3f67fce7efb0c57c99c",
+    "base_weights": {
+      "spline": 0.444744,
+      "IAW-PI-EKAN": 0.18165599999999998,
+      "transformer": 0.2436,
+      "rbf": 0.13
+    },
+    "share": 0.0,
+    "weights": {
+      "spline": 0.444744,
+      "IAW-PI-EKAN": 0.18165599999999998,
+      "transformer": 0.2436,
+      "rbf": 0.13
+    },
+    "val_rmse": 0.41870593274660367,
+    "val_mape": 0.2554857881652724
+  },
+  {
+    "group": "NCM_NCA",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "3fe1297bde44c9e541c255887a0b8a4fb9c85db7ceb675d3df0de8815501c9f9",
+    "base_weights": {
+      "spline": 0.549072,
+      "IAW-PI-EKAN": 0.21352800000000002,
+      "transformer": 0.1674,
+      "kan_pi": 0.07
+    },
+    "share": 0.0,
+    "weights": {
+      "spline": 0.549072,
+      "IAW-PI-EKAN": 0.21352800000000002,
+      "transformer": 0.1674,
+      "kan_pi": 0.07
+    },
+    "val_rmse": 0.41923093834304376,
+    "val_mape": 0.2522670312166783
+  },
+  {
+    "group": "LCO",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "f1a0f44da25087cc6473ce99024ef42c57a4d050cd800aca071a498c9ec6e975",
+    "base_weights": {
+      "MLP": 0.40704,
+      "CatBoost": 0.36096,
+      "ridge": 0.192,
+      "kan_pi": 0.04
+    },
+    "share": 0.0,
+    "weights": {
+      "MLP": 0.40704,
+      "CatBoost": 0.36096,
+      "ridge": 0.192,
+      "kan_pi": 0.04
+    },
+    "val_rmse": 0.75280362407191,
+    "val_mape": 0.60545840223588
+  },
+  {
+    "group": "LCO",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 0.5,
+    "train_sha256": "1c27a5f595b7c1bebeaa9f3dfb11103b17938c0d0769ee81d189cdb23e658443",
+    "base_weights": {
+      "CatBoost": 0.34040000000000004,
+      "MLP": 0.3996,
+      "ridge": 0.26
+    },
+    "share": 0.0,
+    "weights": {
+      "CatBoost": 0.34040000000000004,
+      "MLP": 0.3996,
+      "ridge": 0.26
+    },
+    "val_rmse": 0.6635467392022019,
+    "val_mape": 0.49233463983698506
+  },
+  {
+    "group": "NCM_LCO",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "19c7bbdd52deb66ff13cb4c65fac770abdf5da31dd495af5255aedc3e599c585",
+    "base_weights": {
+      "rbf": 0.56422184,
+      "CatBoost": 0.26551615999999995,
+      "MLP": 0.082062,
+      "ridge": 0.058199999999999995,
+      "transformer": 0.03
+    },
+    "share": 0.0,
+    "weights": {
+      "rbf": 0.56422184,
+      "CatBoost": 0.26551615999999995,
+      "MLP": 0.082062,
+      "ridge": 0.058199999999999995,
+      "transformer": 0.03
+    },
+    "val_rmse": 0.3776429758159879,
+    "val_mape": 0.3662064958699942
+  },
+  {
+    "group": "NCM_LCO",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "9bb04b8d2de89fe0c4b1dc5d74fd6dea94b7d334debe2d20dbe9ace713ca7053",
+    "base_weights": {
+      "CatBoost": 0.28180152,
+      "MLP": 0.01,
+      "PI-MLP": 0.081972,
+      "rbf": 0.54702648,
+      "ridge": 0.0792
+    },
+    "share": 0.0,
+    "weights": {
+      "CatBoost": 0.28180152,
+      "MLP": 0.01,
+      "PI-MLP": 0.081972,
+      "rbf": 0.54702648,
+      "ridge": 0.0792
+    },
+    "val_rmse": 0.34346046609386416,
+    "val_mape": 0.3432388102032169
+  },
+  {
+    "group": "LFP",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "b04db79f711740c3c28640c34e13422fbf409ba71c4e705bb842519ebaa79f08",
+    "base_weights": {
+      "spline": 1.0
+    },
+    "share": 0.0,
+    "weights": {
+      "spline": 1.0
+    },
+    "val_rmse": 0.987007809099747,
+    "val_mape": 0.9966449948026116
+  },
+  {
+    "group": "LFP",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 1.0,
+    "train_sha256": "fd98abb9889bdea944a44ff1d24f4f222df583c54b9ad01bf7c9eda85c06a2aa",
+    "base_weights": {
+      "spline": 1.0
+    },
+    "share": 0.0,
+    "weights": {
+      "spline": 1.0
+    },
+    "val_rmse": 1.0006687477564447,
+    "val_mape": 1.0071653642166414
+  },
+  {
+    "group": "NA-ion",
+    "mode": "online",
+    "trend": false,
+    "length_scale": 0.5,
+    "train_sha256": "a2d321c5ca5960910ce2c79811aea76aea822b100202b26fd4d21393c3a08a69",
+    "base_weights": {
+      "PI-MLP": 0.8850085999999999,
+      "IAW-PI-EKAN": 0.0180614,
+      "transformer": 0.04753,
+      "spline": 0.0194,
+      "MLP": 0.03
+    },
+    "share": 0.0,
+    "weights": {
+      "PI-MLP": 0.8850085999999999,
+      "IAW-PI-EKAN": 0.0180614,
+      "transformer": 0.04753,
+      "spline": 0.0194,
+      "MLP": 0.03
+    },
+    "val_rmse": 0.3422547890821878,
+    "val_mape": 0.2472793907747638
+  },
+  {
+    "group": "NA-ion",
+    "mode": "after_charge",
+    "trend": false,
+    "length_scale": 0.5,
+    "train_sha256": "e09f801bc5205f584db2458fa1ed1b92c1840493cf1a205e3d0812339e13ad46",
+    "base_weights": {
+      "MLP": 0.8526,
+      "IAW-PI-EKAN": 0.0174,
+      "spline": 0.13
+    },
+    "share": 0.0,
+    "weights": {
+      "MLP": 0.8526,
+      "IAW-PI-EKAN": 0.0174,
+      "spline": 0.13
+    },
+    "val_rmse": 0.33734436523924743,
+    "val_mape": 0.2341176569507178
+  },
+  {
+    "group": "Stanford",
+    "mode": "online",
+    "trend": true,
+    "length_scale": 1.0,
+    "train_sha256": "b0ae667257b3615290538a69a72770dcaae7f982661b5139c485a3c8b3424158",
+    "base_weights": {
+      "rbf": 0.73,
+      "lstm": 0.27
+    },
+    "share": 0.0,
+    "weights": {
+      "rbf": 0.73,
+      "lstm": 0.27
+    },
+    "val_rmse": 0.6364316137625228,
+    "val_mape": 0.507980319839581
+  },
+  {
+    "group": "Stanford",
+    "mode": "after_charge",
+    "trend": true,
+    "length_scale": 1.0,
+    "train_sha256": "33ba333004ad32f0dbc98af14244bbbe64b9859749cf5814f400cf7f1abc593f",
+    "base_weights": {
+      "rbf": 0.7372,
+      "lstm": 0.23279999999999998,
+      "ridge": 0.03
+    },
+    "share": 0.0,
+    "weights": {
+      "rbf": 0.7372,
+      "lstm": 0.23279999999999998,
+      "ridge": 0.03
+    },
+    "val_rmse": 0.6428754336016006,
+    "val_mape": 0.5177781657715099
+  }
+]

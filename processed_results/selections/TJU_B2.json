@@ -1,0 +1,171 @@
+{
+  "label": "TJU_B2",
+  "development_cells": [
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#1.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#10.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#11.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#13.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#14.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#15.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#17.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#18.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#19.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#2.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#20.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#22.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#23.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#3.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#5.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#6.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#7.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#8.csv",
+    "TJU data/Dataset_2_NCM_battery/CY25-05_1-#9.csv",
+    "TJU data/Dataset_2_NCM_battery/CY35-05_1-#2.csv",
+    "TJU data/Dataset_2_NCM_battery/CY35-05_1-#3.csv",
+    "TJU data/Dataset_2_NCM_battery/CY35-05_1-#4.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#10.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#11.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#12.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#13.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#14.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#16.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#17.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#18.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#2.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#20.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#21.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#22.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#23.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#25.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#26.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#27.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#3.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#4.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#5.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#6.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#7.csv",
+    "TJU data/Dataset_2_NCM_battery/CY45-05_1-#9.csv"
+  ],
+  "prior_sha256": "511c23ba9f0ec777c28f5283bcd5a16dfccce041ffe0951cc956030de7eaeebe",
+  "n_subsets": 755,
+  "snapshots": [
+    70,
+    95,
+    120
+  ],
+  "candidate_names": [
+    "CatBoost_raw",
+    "CatBoost_history",
+    "HistGB_physical",
+    "Ridge_charge",
+    "PhysicsKAN",
+    "NeuralFilter",
+    "PhysicalFilter_no_recovery",
+    "PhysicalFilter",
+    "ExtraTrees_history",
+    "MLP_history",
+    "PIKAN_Medium_retrained",
+    "PIKAN_Opt_retrained",
+    "PIKAN_Opt_soft_age"
+  ],
+  "soft_opt": {
+    "snapshot": "120",
+    "filter": "mean3",
+    "cost": 1.4800181138125124,
+    "rmse_pp": 0.6319627692445898,
+    "mape_pct": 0.645425495991979
+  },
+  "diagnostic_snapshots": {},
+  "subsets": [
+    {
+      "model_set": "HistGB_physical + PhysicsKAN + ExtraTrees_history + MLP_history + PIKAN_Medium_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 26,
+        "PhysicsKAN": 23,
+        "ExtraTrees_history": 12,
+        "MLP_history": 38,
+        "PIKAN_Medium_retrained": 1
+      },
+      "validation_cost": 0.8969459393862083,
+      "validation_rmse": 0.3919316389003729,
+      "validation_mape": 0.40216531516351905,
+      "worst_fold_ratio": 0.9310711746944145,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "HistGB_physical + PhysicsKAN + ExtraTrees_history + MLP_history + PIKAN_Opt_soft_age",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 28,
+        "PhysicsKAN": 22,
+        "ExtraTrees_history": 8,
+        "MLP_history": 39,
+        "PIKAN_Opt_soft_age": 3
+      },
+      "validation_cost": 0.8968021551673558,
+      "validation_rmse": 0.39270729486529626,
+      "validation_mape": 0.40222243953346265,
+      "worst_fold_ratio": 0.9298531664792304,
+      "continuous_converged": true,
+      "recipe": "best_grouped"
+    },
+    {
+      "model_set": "HistGB_physical + PhysicsKAN + ExtraTrees_history + MLP_history + PIKAN_Opt_soft_age",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 28,
+        "PhysicsKAN": 22,
+        "ExtraTrees_history": 8,
+        "MLP_history": 39,
+        "PIKAN_Opt_soft_age": 3
+      },
+      "validation_cost": 0.8968021551673558,
+      "validation_rmse": 0.39270729486529626,
+      "validation_mape": 0.40222243953346265,
+      "worst_fold_ratio": 0.9298531664792304,
+      "continuous_converged": true,
+      "recipe": "best_with_soft_opt"
+    },
+    {
+      "model_set": "HistGB_physical + PhysicsKAN + ExtraTrees_history + MLP_history + PIKAN_Medium_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 26,
+        "PhysicsKAN": 23,
+        "ExtraTrees_history": 12,
+        "MLP_history": 38,
+        "PIKAN_Medium_retrained": 1
+      },
+      "validation_cost": 0.8969459393862083,
+      "validation_rmse": 0.3919316389003729,
+      "validation_mape": 0.40216531516351905,
+      "worst_fold_ratio": 0.9310711746944145,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PIKAN_Opt_retrained",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_retrained": 100
+      },
+      "validation_cost": 1.5874286722964701,
+      "validation_rmse": 0.7074198159287606,
+      "validation_mape": 0.7031664281424508,
+      "worst_fold_ratio": 1.7261691604315337,
+      "recipe": "previous_opt"
+    },
+    {
+      "model_set": "PIKAN_Opt_soft_age",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_soft_age": 100
+      },
+      "validation_cost": 1.4800181138125157,
+      "validation_rmse": 0.6319627692445899,
+      "validation_mape": 0.6454254959919807,
+      "worst_fold_ratio": 1.7611040405029414,
+      "recipe": "soft_opt"
+    }
+  ]
+}

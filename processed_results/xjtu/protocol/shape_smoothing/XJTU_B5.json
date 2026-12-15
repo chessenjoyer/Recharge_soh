@@ -1,0 +1,114 @@
+{
+  "parent_sha256": "0ec2aaadd81fbd430ab9c3b82f3e00ab041d6070943f89e557d1342f7bebff5f",
+  "smoothing": {
+    "previous_round": [
+      512,
+      0,
+      0
+    ],
+    "best_validation": [
+      512,
+      0,
+      0
+    ],
+    "incumbent": [
+      4096,
+      0,
+      0
+    ],
+    "tuned_pikan": [
+      512,
+      0,
+      0
+    ],
+    "PreviousOptStandalone": [
+      512,
+      0,
+      0.006
+    ]
+  },
+  "development_cells": [
+    "XJTU data/RW_battery-1.csv",
+    "XJTU data/RW_battery-2.csv",
+    "XJTU data/RW_battery-3.csv",
+    "XJTU data/RW_battery-5.csv",
+    "XJTU data/RW_battery-6.csv",
+    "XJTU data/RW_battery-7.csv"
+  ],
+  "subsets": [
+    {
+      "model_set": "incumbent",
+      "model_count": 1,
+      "weights_pct": {
+        "incumbent": 100
+      },
+      "validation_cost": 1.7484519984305085,
+      "validation_rmse": 0.8802619529522385,
+      "validation_mape": 0.6366714218976532,
+      "worst_fold_ratio": 1.9606421429729148,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "previous_round",
+      "model_count": 1,
+      "weights_pct": {
+        "previous_round": 100
+      },
+      "validation_cost": 1.0662213928757884,
+      "validation_rmse": 0.5498008527492204,
+      "validation_mape": 0.4160201078838355,
+      "worst_fold_ratio": 1.0953913754074422,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "best_validation",
+      "model_count": 1,
+      "weights_pct": {
+        "best_validation": 100
+      },
+      "validation_cost": 1.0662213928757884,
+      "validation_rmse": 0.5498008527492204,
+      "validation_mape": 0.4160201078838355,
+      "worst_fold_ratio": 1.0953913754074422,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "tuned_pikan",
+      "model_count": 1,
+      "weights_pct": {
+        "tuned_pikan": 100
+      },
+      "validation_cost": 2.18070701365433,
+      "validation_rmse": 1.0971781470481425,
+      "validation_mape": 0.7996749171932398,
+      "worst_fold_ratio": 2.4507752042369155,
+      "recipe": "tuned_pikan"
+    },
+    {
+      "model_set": "Shape_tuned_pikan",
+      "model_count": 1,
+      "weights_pct": {
+        "Shape_tuned_pikan": 100
+      },
+      "validation_cost": 2.1189472688610973,
+      "validation_rmse": 1.0690971802404294,
+      "validation_mape": 0.7797897891263524,
+      "worst_fold_ratio": 2.35831479307267,
+      "recipe": "smooth_pikan"
+    },
+    {
+      "model_set": "best_validation + Shape_best_validation",
+      "model_count": 2,
+      "weights_pct": {
+        "best_validation": 16,
+        "Shape_best_validation": 84
+      },
+      "validation_cost": 0.9995700376284109,
+      "validation_rmse": 0.5170381169978356,
+      "validation_mape": 0.40078071930594916,
+      "worst_fold_ratio": 1.004541684146091,
+      "continuous_converged": null,
+      "recipe": "new_shape_blend"
+    }
+  ]
+}

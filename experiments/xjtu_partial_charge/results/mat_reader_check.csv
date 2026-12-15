@@ -1,0 +1,7 @@
+batch,battery,verified_cycles,verified_samples_per_signal
+1,2C_battery-1,390,2702101
+2,3C_battery-1,299,1873265
+3,R2.5_battery-1,592,3708331
+4,R3_battery-1,799,4974983
+5,RW_battery-1,197,1124315
+6,Sim_satellite_battery-1,949,6499501

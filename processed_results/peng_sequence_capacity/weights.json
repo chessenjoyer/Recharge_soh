@@ -1,0 +1,30 @@
+{
+  "incumbent": {
+    "catboost_d6": 0.11660034403088372,
+    "histgb_l31": 0.022833660308074964,
+    "pi_rbf_trend": 0.15270403739412391,
+    "tabpfn_history": 0.49339607798603363,
+    "tabpfn_raw": 0.21446588028088376
+  },
+  "challenger": {
+    "catboost_d6": 0.1166003440308837,
+    "histgb_l31": 0.022833660308075033,
+    "pi_rbf_trend": 0.15270403739412383,
+    "tabpfn_history": 0.49339607798603374,
+    "tabpfn_raw": 0.21446588028088373
+  },
+  "candidates": [
+    "catboost_d6",
+    "gru_48",
+    "histgb_l31",
+    "kan_48x2_data",
+    "kan_48x2_pi",
+    "kan_96x2_data",
+    "kan_96x2_pi",
+    "lstm_48",
+    "pi_rbf_trend",
+    "tabpfn_history",
+    "tabpfn_raw",
+    "transformer_48"
+  ]
+}

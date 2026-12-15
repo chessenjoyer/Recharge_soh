@@ -1,0 +1,155 @@
+{
+  "label": "XJTU_B6",
+  "track": "retrospective",
+  "development_cells": [
+    "XJTU data/Sim_satellite_battery-1.csv",
+    "XJTU data/Sim_satellite_battery-2.csv",
+    "XJTU data/Sim_satellite_battery-3.csv",
+    "XJTU data/Sim_satellite_battery-5.csv",
+    "XJTU data/Sim_satellite_battery-6.csv",
+    "XJTU data/Sim_satellite_battery-7.csv"
+  ],
+  "previous_sha256": "c1c73086a7df310d8f387863c429e3694fd1916c0b32fef969a98a99af89b132",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "TransferCatBoost",
+    "TransferRidge",
+    "SharedCurve",
+    "LocalCurve",
+    "TransferExtraTrees",
+    "SharedShapeCurve",
+    "LocalShapeCurve",
+    "TransferChangeRidge"
+  ],
+  "choices": {
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.2712333693213598,
+      "validation_rmse": 1.1911092557893528,
+      "validation_mape": 1.1044239414743766
+    },
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.4180097984016002,
+      "validation_rmse": 1.301820660991701,
+      "validation_mape": 1.2078518474609083
+    },
+    "SharedCurve": {
+      "name": "SharedCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.5174981929743032,
+      "validation_rmse": 1.4558173426605618,
+      "validation_mape": 1.3344929753379977
+    },
+    "LocalCurve": {
+      "name": "LocalCurve",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 1.5405377192842507,
+      "validation_rmse": 1.4027816334098853,
+      "validation_mape": 1.307598462513356
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.5622591862733561,
+      "validation_rmse": 1.4494585679258223,
+      "validation_mape": 1.3848022548688146
+    },
+    "SharedShapeCurve": {
+      "name": "SharedShapeCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.721343537187781,
+      "validation_rmse": 1.6701147093167632,
+      "validation_mape": 1.5202879031571381
+    },
+    "LocalShapeCurve": {
+      "name": "LocalShapeCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.7573717156948996,
+      "validation_rmse": 1.6528472484844015,
+      "validation_mape": 1.5165510461486207
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 2.1702923822702345,
+      "validation_rmse": 1.8188000607098749,
+      "validation_mape": 1.7161382024053418
+    }
+  },
+  "considered_subsets": 167,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.3596354233601773,
+      "validation_rmse": 1.2884483462645617,
+      "validation_mape": 1.192616280985233,
+      "worst_fold_ratio": 1.7578048749047288,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0393887683215517,
+      "validation_rmse": 1.028396348911621,
+      "validation_mape": 0.9464509554052914,
+      "worst_fold_ratio": 1.1969438416077582,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0393887683215517,
+      "validation_rmse": 1.028396348911621,
+      "validation_mape": 0.9464509554052914,
+      "worst_fold_ratio": 1.1969438416077582,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0393887683215517,
+      "validation_rmse": 1.028396348911621,
+      "validation_mape": 0.9464509554052914,
+      "worst_fold_ratio": 1.1969438416077582,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0393887683215517,
+      "validation_rmse": 1.028396348911621,
+      "validation_mape": 0.9464509554052914,
+      "worst_fold_ratio": 1.1969438416077582,
+      "recipe": "best_single"
+    }
+  ]
+}

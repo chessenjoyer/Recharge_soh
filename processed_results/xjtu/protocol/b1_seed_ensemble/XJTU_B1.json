@@ -1,0 +1,31 @@
+{
+  "parent_sha256": "986a2a16f23095b2ff56df5fe420bca0ec74bc2c026369ef24d48ab4d6a1a210",
+  "subsets": [
+    {
+      "recipe": "validated_opt",
+      "weights_pct": {
+        "validated_opt": 100
+      }
+    },
+    {
+      "recipe": "mean_of_three",
+      "weights_pct": {
+        "mean_of_three": 100
+      }
+    }
+  ],
+  "seeds": [
+    42,
+    113,
+    271
+  ],
+  "ensemble": "Uniform weights",
+  "configuration": {
+    "name": "PIKAN_Opt_small_minibatch",
+    "key": "balanced:135",
+    "policy": "center31",
+    "validation_cost": 1.2188350046761403,
+    "validation_rmse": 0.48340631947874096,
+    "validation_mape": 0.3751196938001273
+  }
+}

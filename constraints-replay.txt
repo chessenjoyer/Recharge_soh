@@ -1,0 +1,9 @@
+# Versions used to reproduce the published results on Python 3.12.
+numpy==2.5.3
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.7.2
+catboost==1.2.10
+torch==2.11.0
+joblib==1.6.0
+threadpoolctl==3.6.0

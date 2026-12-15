@@ -1,0 +1,38 @@
+{
+  "python": "3.12.14",
+  "libraries": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.7.2",
+    "catboost": "1.2.10",
+    "torch": "2.11.0+cu128"
+  },
+  "author_source": "c8087c41e2a31831f9f6518fb03858c38e711bee",
+  "seeds": {
+    "model": 42,
+    "pikan_pairs": 420,
+    "filter_rows": 642,
+    "filter_pairs": 842
+  },
+  "compact_preset": {
+    "device": "cpu",
+    "pikan_epochs": 12,
+    "neural_epochs": 12,
+    "filter_epochs": 12,
+    "pair_limit": 384,
+    "tree_iterations": 140,
+    "filter_batches": 2
+  },
+  "repeat_check": {
+    "model_suite": "profile",
+    "folds_filters_weights_equal": true,
+    "max_abs_metric_difference_by_group": {
+      "XJTU_B1": 8.881784197001252e-16,
+      "TJU_B2": 6.106226635438361e-16,
+      "TJU_B3": 1.1102230246251565e-16,
+      "HUST": 2.220446049250313e-16
+    }
+  },
+  "dataset_protocol": "original Table 7.1 held-out batteries; author code at the recorded commit"
+}

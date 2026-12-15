@@ -1,0 +1,54 @@
+{
+  "HUST": {
+    "params": {
+      "damage": 0.05,
+      "gain": 0.9,
+      "retention": 0.9
+    },
+    "risk": -0.00014056934250294604
+  },
+  "MIT": {
+    "params": null,
+    "risk": 0.0
+  },
+  "TJU-1": {
+    "params": null,
+    "risk": 0.0
+  },
+  "TJU-2": {
+    "params": null,
+    "risk": 0.0
+  },
+  "TJU-3": {
+    "params": null,
+    "risk": 0.0
+  },
+  "XJTU-2C": {
+    "params": {
+      "damage": 0.05,
+      "gain": 0.9,
+      "retention": 0.9
+    },
+    "risk": -0.0001494089450072211
+  },
+  "XJTU-3C": {
+    "params": null,
+    "risk": 0.0
+  },
+  "XJTU-R2.5": {
+    "params": null,
+    "risk": 0.0
+  },
+  "XJTU-R3": {
+    "params": null,
+    "risk": 0.0
+  },
+  "XJTU-RW": {
+    "params": null,
+    "risk": 0.0
+  },
+  "XJTU-satellite": {
+    "params": null,
+    "risk": 0.0
+  }
+}

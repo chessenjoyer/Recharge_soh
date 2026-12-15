@@ -1,0 +1,82 @@
+{
+  "parent_sha256": "9ac7dad0b7b66cca21b1f30176899c5c66164b2229456ac393fe103523f897e5",
+  "subsets": [
+    {
+      "recipe": "incumbent",
+      "weights_pct": {
+        "incumbent": 100
+      }
+    },
+    {
+      "recipe": "previous_round",
+      "weights_pct": {
+        "previous_round": 100
+      }
+    },
+    {
+      "recipe": "best_validation",
+      "weights_pct": {
+        "best_validation": 100
+      }
+    },
+    {
+      "recipe": "tuned_pikan",
+      "weights_pct": {
+        "tuned_pikan": 100
+      }
+    },
+    {
+      "recipe": "age_profile_incumbent",
+      "weights_pct": {
+        "age_profile_incumbent": 100
+      }
+    },
+    {
+      "recipe": "sensor_profile_incumbent",
+      "weights_pct": {
+        "sensor_profile_incumbent": 100
+      }
+    },
+    {
+      "recipe": "age_profile_previous_round",
+      "weights_pct": {
+        "age_profile_previous_round": 100
+      }
+    },
+    {
+      "recipe": "sensor_profile_previous_round",
+      "weights_pct": {
+        "sensor_profile_previous_round": 100
+      }
+    },
+    {
+      "recipe": "age_profile_best_validation",
+      "weights_pct": {
+        "age_profile_best_validation": 100
+      }
+    },
+    {
+      "recipe": "sensor_profile_best_validation",
+      "weights_pct": {
+        "sensor_profile_best_validation": 100
+      }
+    },
+    {
+      "recipe": "age_profile_tuned_pikan",
+      "weights_pct": {
+        "age_profile_tuned_pikan": 100
+      }
+    },
+    {
+      "recipe": "sensor_profile_tuned_pikan",
+      "weights_pct": {
+        "sensor_profile_tuned_pikan": 100
+      }
+    }
+  ],
+  "knots": 9,
+  "window_radius": 0.1,
+  "shrink": 0.7,
+  "correction_clip": 0.006,
+  "initial_cycles": 12
+}

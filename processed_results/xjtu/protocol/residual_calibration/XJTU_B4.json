@@ -1,0 +1,81 @@
+{
+  "parent_sha256": "6992657c8fab2dfea49ac1a6578c1510bb6e4d71d03926aeea31a80924250a43",
+  "subsets": [
+    {
+      "recipe": "incumbent",
+      "weights_pct": {
+        "incumbent": 100
+      }
+    },
+    {
+      "recipe": "previous_round",
+      "weights_pct": {
+        "previous_round": 100
+      }
+    },
+    {
+      "recipe": "best_validation",
+      "weights_pct": {
+        "best_validation": 100
+      }
+    },
+    {
+      "recipe": "tuned_pikan",
+      "weights_pct": {
+        "tuned_pikan": 100
+      }
+    },
+    {
+      "recipe": "offset_incumbent",
+      "weights_pct": {
+        "offset_incumbent": 100
+      }
+    },
+    {
+      "recipe": "ridge_incumbent",
+      "weights_pct": {
+        "ridge_incumbent": 100
+      }
+    },
+    {
+      "recipe": "offset_previous_round",
+      "weights_pct": {
+        "offset_previous_round": 100
+      }
+    },
+    {
+      "recipe": "ridge_previous_round",
+      "weights_pct": {
+        "ridge_previous_round": 100
+      }
+    },
+    {
+      "recipe": "offset_best_validation",
+      "weights_pct": {
+        "offset_best_validation": 100
+      }
+    },
+    {
+      "recipe": "ridge_best_validation",
+      "weights_pct": {
+        "ridge_best_validation": 100
+      }
+    },
+    {
+      "recipe": "offset_tuned_pikan",
+      "weights_pct": {
+        "offset_tuned_pikan": 100
+      }
+    },
+    {
+      "recipe": "ridge_tuned_pikan",
+      "weights_pct": {
+        "ridge_tuned_pikan": 100
+      }
+    }
+  ],
+  "ridge_alpha": 4,
+  "ridge_shrink": 0.7,
+  "correction_clip": 0.006,
+  "calibration": "Fixed correction learned on OOF residuals with equal cell weights"
+}

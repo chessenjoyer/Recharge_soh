@@ -1,0 +1,243 @@
+{
+  "train_cells": [
+    "3C_battery-12",
+    "2C_battery-7",
+    "3C_battery-15",
+    "R2.5_battery-7",
+    "3C_battery-10",
+    "3C_battery-6",
+    "3C_battery-14",
+    "3C_battery-7",
+    "3C_battery-11",
+    "3C_battery-13",
+    "2C_battery-2",
+    "3C_battery-9",
+    "R2.5_battery-5",
+    "3C_battery-1",
+    "3C_battery-5",
+    "2C_battery-3",
+    "R2.5_battery-6",
+    "2C_battery-6",
+    "R2.5_battery-1"
+  ],
+  "validation_cells": [
+    "3C_battery-2",
+    "3C_battery-3",
+    "2C_battery-1",
+    "2C_battery-5",
+    "R2.5_battery-2"
+  ],
+  "test_cells": [
+    "2C_battery-4",
+    "2C_battery-8",
+    "3C_battery-4",
+    "3C_battery-8",
+    "R2.5_battery-4",
+    "R2.5_battery-8"
+  ],
+  "test_rows": 2536,
+  "source_compact_sha256": "8e710766fa42c4378c101d177c70e0613735d67d5d5ce1d6a78df195493a82e0",
+  "checkpoint_sha256": {
+    "Transformer seed 43": "b2d5b7d5c745ba677d556123235d0069e0d4962ef657370b3108c717c4bb21f5",
+    "Transformer seed 44": "cd90c9339fc4fe5be70a677215d204184dc080e2fdfd4170bf8650707b379472",
+    "Transformer seed 52": "46e78ca87209c43f48c57108643c1558fb9d44eb472189e84f7c53a5adaed537"
+  },
+  "selected_new_model": "RegimeCatBoost",
+  "new_model_selection": {
+    "RegimeRidge": 0.9181966886157427,
+    "RegimeExtraTrees": 0.8968020872747252,
+    "RegimeCatBoost": 0.8021834687615673
+  },
+  "portfolio": [
+    "ProfileCurveNeighbor3 + past11",
+    "RegimeCatBoost",
+    "Transformer seed 43",
+    "Transformer seed 44",
+    "Transformer seed 52"
+  ],
+  "max_models": 5,
+  "input_history": "full_record",
+  "routing": {
+    "2C": {
+      "selected": "refit_smooth",
+      "bank": "smooth",
+      "weights": {
+        "Transformer seed 43": 0.1938544566512344,
+        "RegimeCatBoost": 0.043184527190367736,
+        "Transformer seed 44": 0.68838905968598,
+        "ProfileCurveNeighbor3 + past11": 0.07457195647241785
+      },
+      "validation": {
+        "profile_blend": {
+          "mae": 0.1497972719052808,
+          "mape": 0.16447101164768232,
+          "rmse": 0.20781994810920248,
+          "cell_macro_rmse": 0.20683065115421906,
+          "worst_cell_rmse": 0.23077691173361906
+        },
+        "smooth_record": {
+          "mae": 0.11884578740042318,
+          "mape": 0.12926332451471206,
+          "rmse": 0.15824542006142217,
+          "cell_macro_rmse": 0.15825270344013254,
+          "worst_cell_rmse": 0.16297998947714756
+        },
+        "refit_raw": {
+          "mae": 0.1228056955568752,
+          "mape": 0.13368800164071137,
+          "rmse": 0.17669768752194356,
+          "cell_macro_rmse": 0.17662313675837432,
+          "worst_cell_rmse": 0.17961293316867996
+        },
+        "refit_smooth": {
+          "mae": 0.10364858926347918,
+          "mape": 0.11310936465117752,
+          "rmse": 0.1390246756492727,
+          "cell_macro_rmse": 0.13900368319367423,
+          "worst_cell_rmse": 0.1400423423339112
+        }
+      }
+    },
+    "3C": {
+      "selected": "refit_raw",
+      "bank": "raw",
+      "weights": {
+        "ProfileCurveNeighbor3 + past11": 0.9101076551035563,
+        "Transformer seed 52": 0.08989234489644371
+      },
+      "validation": {
+        "profile_blend": {
+          "mae": 0.8866290074075572,
+          "mape": 0.9730676034596788,
+          "rmse": 1.178604103066696,
+          "cell_macro_rmse": 1.177071151942891,
+          "worst_cell_rmse": 1.229392928555825
+        },
+        "smooth_record": {
+          "mae": 1.0298210310250329,
+          "mape": 1.1296456911047197,
+          "rmse": 1.3351529724998705,
+          "cell_macro_rmse": 1.3302622395640071,
+          "worst_cell_rmse": 1.4353914647408357
+        },
+        "refit_raw": {
+          "mae": 0.8370109606741545,
+          "mape": 0.9020773183753047,
+          "rmse": 0.9539596152843826,
+          "cell_macro_rmse": 0.9537944025836099,
+          "worst_cell_rmse": 0.966028420179902
+        },
+        "refit_smooth": {
+          "mae": 0.8373412639969408,
+          "mape": 0.902352024668217,
+          "rmse": 0.9536688700438738,
+          "cell_macro_rmse": 0.9535056784958434,
+          "worst_cell_rmse": 0.9656367580132478
+        }
+      }
+    },
+    "R2.5": {
+      "selected": "refit_raw",
+      "bank": "raw",
+      "weights": {
+        "ProfileCurveNeighbor3 + past11": 0.1,
+        "Transformer seed 52": 0.4814224061896263,
+        "Transformer seed 43": 0.41857759381037374
+      },
+      "validation": {
+        "profile_blend": {
+          "mae": 0.23821411653736127,
+          "mape": 0.2603437423979942,
+          "rmse": 0.31569562130426554,
+          "cell_macro_rmse": 0.31569562130426554,
+          "worst_cell_rmse": 0.31569562130426554
+        },
+        "smooth_record": {
+          "mae": 0.4725982716729523,
+          "mape": 0.5075850685030858,
+          "rmse": 0.5401534791367613,
+          "cell_macro_rmse": 0.5401534791367613,
+          "worst_cell_rmse": 0.5401534791367613
+        },
+        "refit_raw": {
+          "mae": 0.16169792001493305,
+          "mape": 0.18049958011734035,
+          "rmse": 0.24897435305540958,
+          "cell_macro_rmse": 0.24897435305540958,
+          "worst_cell_rmse": 0.24897435305540958
+        },
+        "refit_smooth": {
+          "mae": 0.34664837771453855,
+          "mape": 0.37591008135852094,
+          "rmse": 0.44507809771841084,
+          "cell_macro_rmse": 0.44507809771841084,
+          "worst_cell_rmse": 0.44507809771841084
+        }
+      }
+    }
+  },
+  "specialist_3c": {
+    "selected": "250",
+    "validation": {
+      "none": {
+        "mae": 1.0298210310250326,
+        "mape": 1.1296456911047195,
+        "rmse": 1.3351529724998703,
+        "cell_macro_rmse": 1.3302622395640071,
+        "worst_cell_rmse": 1.4353914647408366
+      },
+      "50": {
+        "mae": 0.8688964698861829,
+        "mape": 0.9571635948290361,
+        "rmse": 1.1830172302402437,
+        "cell_macro_rmse": 1.173614669385172,
+        "worst_cell_rmse": 1.3143805827135284
+      },
+      "250": {
+        "mae": 0.8333160661296272,
+        "mape": 0.9200505549901445,
+        "rmse": 1.1647314960452155,
+        "cell_macro_rmse": 1.155448848058405,
+        "worst_cell_rmse": 1.2942391067836745
+      },
+      "1000": {
+        "mae": 0.830867943185252,
+        "mape": 0.9175525477513522,
+        "rmse": 1.169011340626184,
+        "cell_macro_rmse": 1.1611781188615609,
+        "worst_cell_rmse": 1.288296834241058
+      }
+    },
+    "train_cells": [
+      "3C_battery-1",
+      "3C_battery-10",
+      "3C_battery-11",
+      "3C_battery-12",
+      "3C_battery-13",
+      "3C_battery-14",
+      "3C_battery-15",
+      "3C_battery-5",
+      "3C_battery-6",
+      "3C_battery-7",
+      "3C_battery-9"
+    ],
+    "shrink": 0.5,
+    "residual_clip": 0.007,
+    "portfolio": [
+      "ProfileCurveNeighbor3 + past11",
+      "Transformer seed 43",
+      "Transformer seed 44",
+      "Transformer seed 52",
+      "3C residual Ridge"
+    ],
+    "smooth_weights": {
+      "Transformer seed 43": 0.5674056158826558,
+      "Transformer seed 52": 0.43259438411734424
+    },
+    "other_weights": {
+      "ProfileCurveNeighbor3 + past11": 0.2607087604306031,
+      "Transformer seed 44": 0.40374876867725135,
+      "Transformer seed 52": 0.33554247089214556
+    }
+  }
+}

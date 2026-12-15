@@ -1,0 +1,29 @@
+{
+  "adapter_sha256": "e85c53fa93345d350c760b4c292a39ebaa01b9736b2ec78c7ef697dc9a433a46",
+  "batch_size": 512,
+  "commits": {
+    "peng_srl_soh": "27306249f439c68c06bdd0f6a8f9fb23cda8aa7b",
+    "upstream_pikan": "c8087c41e2a31831f9f6518fb03858c38e711bee",
+    "wang_pinn4soh_full": "cc3cc5053caf38f04e0665f7f88cb109144d035e"
+  },
+  "context": "Peng uniform train-only sample of at most 2048 pooled cycles without replacement",
+  "device": "cpu",
+  "epochs": 200,
+  "features": "CV charge time (train-scaled) + observed cycle index / 200",
+  "fold_seed": 42,
+  "models": [
+    "PIKAN_small"
+  ],
+  "patience": 20,
+  "regimes": "pooled, no protocol indicator: official input widths 2 and 4 are fixed",
+  "stopping": "inner battery-macro RMSE; then refit the source context to the selected epoch",
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "torch_version": "2.11.0+cu128",
+  "warmup": 30
+}

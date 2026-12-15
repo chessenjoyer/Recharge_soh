@@ -1,0 +1,121 @@
+{
+  "label": "XJTU_B4",
+  "track": "causal",
+  "development_cells": [
+    "XJTU data/R3_battery-1.csv",
+    "XJTU data/R3_battery-2.csv",
+    "XJTU data/R3_battery-3.csv",
+    "XJTU data/R3_battery-5.csv",
+    "XJTU data/R3_battery-6.csv",
+    "XJTU data/R3_battery-7.csv"
+  ],
+  "previous_sha256": "d8b38491edc4117087aefe465ae03c915a304ba0fd4fe3b22410ca291599bfdf",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "TransferRidge",
+    "TransferChangeRidge",
+    "TransferCatBoost",
+    "TransferExtraTrees"
+  ],
+  "choices": {
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.3674687801325,
+      "validation_rmse": 0.8213009032284415,
+      "validation_mape": 0.70160817401045
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.4319878438096758,
+      "validation_rmse": 0.8764775322563626,
+      "validation_mape": 0.7747801887714851
+    },
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.5073115669038204,
+      "validation_rmse": 1.0271316631772969,
+      "validation_mape": 0.8264948122811469
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.7663359937747694,
+      "validation_rmse": 1.10956519328073,
+      "validation_mape": 0.9722135120953582
+    }
+  },
+  "considered_subsets": 56,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.0498169138542244,
+      "validation_rmse": 0.7355880828115431,
+      "validation_mape": 0.574579637944361,
+      "worst_fold_ratio": 1.24908456927112,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0498169138542244,
+      "validation_rmse": 0.7355880828115431,
+      "validation_mape": 0.574579637944361,
+      "worst_fold_ratio": 1.24908456927112,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound + TransferRidge",
+      "model_count": 2,
+      "weights_pct": {
+        "PreviousRound": 79,
+        "TransferRidge": 21
+      },
+      "validation_cost": 1.0164890853515571,
+      "validation_rmse": 0.7067909243189898,
+      "validation_mape": 0.5628204072819557,
+      "worst_fold_ratio": 1.1543086177645205,
+      "continuous_converged": null,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.0498169138542244,
+      "validation_rmse": 0.7355880828115431,
+      "validation_mape": 0.574579637944361,
+      "worst_fold_ratio": 1.24908456927112,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0498169138542244,
+      "validation_rmse": 0.7355880828115431,
+      "validation_mape": 0.574579637944361,
+      "worst_fold_ratio": 1.24908456927112,
+      "recipe": "best_single"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+study,group,split,model,rmse_pp,mape_pct,printed_rmse,source,table,scope
+Peng,XJTU-2C,test,GBDT history,0.830,,0.00830,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,XJTU-3C,test,TabPFN raw,0.780,,0.00780,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,XJTU-R2.5,test,GBDT raw,0.841,,0.00841,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,XJTU-R3,test,GBDT srl,1.177,,0.01177,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,XJTU-RW,test,TabPFN raw,0.607,,0.00607,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,XJTU-satellite,test,TabPFN history,0.926,,0.00926,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,TJU-1,test,TabPFN raw,0.655,,0.00655,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,TJU-2,test,TabPFN srl,0.363,,0.00363,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,TJU-3,test,GBDT raw,1.119,,0.01119,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,HUST,test,GBDT history,2.059,,0.02059,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median
+Peng,MIT,test,TabPFN history,0.178,,0.00178,https://www.mdpi.com/1996-1073/19/20/4805#energies-19-04805-t010,Table 10,Corrected strict-online Pipeline B; minimum within group; battery-macro RMSE; five-seed median

@@ -1,0 +1,28 @@
+{
+  "file_sha256": {
+    "PLAN.md": "b79b179ddb102b5c7e8eb655af9181c0d3274c7091c706bc5ca54f6d0a6978fe",
+    "extract.py": "6978f3a1e785941ac945b868876caba46bb4ddd1a0c7f30e7064afc3de44750f",
+    "prepare.py": "6404f8d542052dc0c804687515480252c1ee7234195033109c596aeb5cef1a7c",
+    "read_mat.py": "84e716f4d75ef939bc63b19d0b944393fbd69fe882417a669182b4ed3e717cd9",
+    "score.py": "b8174b18edef6fcb80e7802eef24e07158b3cf6317c38d9274960e4143818d9e"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "catboost": "1.2.10"
+  },
+  "nominal_ah": 2,
+  "fold_seed": 42,
+  "fit_rows": "common complete cycles; equal cell weights",
+  "ridge": {
+    "alpha": 10,
+    "solver": "svd"
+  },
+  "catboost": {
+    "iterations": 250,
+    "depth": 5,
+    "learning_rate": 0.06,
+    "seed": 42
+  }
+}

@@ -1,0 +1,2 @@
+recipe,weights_pct,label,dataset,group,matched_rows,full_rows,test_cells,author_rmse,author_mape,full_rmse,full_mape,locked_sha256,table_mape,table_rmse,workbook_mape,workbook_rmse,both_below_table,both_below_workbook
+mape_at_valid_rmse,"{""mape_at_valid_rmse"":100}",XJTU_B1,XJTU,2C,732,789,2,0.3628711832102294,0.3272882390731172,0.3636611435247003,0.3283052840360163,f965fd3d5eb7fbb42988f88183640f7aac89db8bc0f8f6d1fd14946c008f17b4,0.31,0.3899999999999999,0.31207513762637,0.3851551143452499,False,False

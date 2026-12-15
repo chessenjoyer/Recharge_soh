@@ -1,0 +1,33 @@
+{
+  "variants": {
+    "filter_catboost": "d9",
+    "mlp": "width64",
+    "rbf_trend": "960centres",
+    "tabpfn": "baseline",
+    "wang_pinn4soh": "baseline"
+  },
+  "weights": {
+    "filter_catboost": 0.13,
+    "mlp": 0.18,
+    "rbf_trend": 0.07,
+    "tabpfn": 0.48,
+    "wang_pinn4soh": 0.14
+  },
+  "combinations": 432,
+  "criterion": "min max(group_mean_metric / baseline_group_mean_metric)",
+  "baseline": {
+    "rmse_pp": 1.3490848932836403,
+    "mape_pct": 1.0303723096934203
+  },
+  "selected": {
+    "rmse_pp": 1.3246177851164875,
+    "mape_pct": 1.010601840071142
+  },
+  "seed": 42,
+  "folds": 3,
+  "cycles": 17559,
+  "cells": 42,
+  "n_models": 27,
+  "n_alternatives": 61,
+  "external_test_scored": false
+}

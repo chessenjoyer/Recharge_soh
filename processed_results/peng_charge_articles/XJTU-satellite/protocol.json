@@ -1,0 +1,31 @@
+{
+  "batch_size": 256,
+  "beta": 0.2,
+  "deterministic": true,
+  "device": "cuda",
+  "group": "XJTU-satellite",
+  "lr": 0.001,
+  "max_epochs": 200,
+  "models": [
+    "cnn_transformer",
+    "cnn_cbam_transformer",
+    "gru",
+    "gru_direction"
+  ],
+  "padding": "repeat first observation of this cell",
+  "pair": "previous labelled record within training cell",
+  "patience": 12,
+  "raw_features": 16,
+  "refit_epochs": "median of three best validation epochs",
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "torch_version": "2.11.0+cu128",
+  "val_seed": 0,
+  "validation": "battery-macro RMSE",
+  "window": 10
+}

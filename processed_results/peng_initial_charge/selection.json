@@ -1,0 +1,7 @@
+{
+  "epochs": {
+    "attention": 24,
+    "derivative_attention": 24
+  },
+  "selected": "derivative_attention"
+}

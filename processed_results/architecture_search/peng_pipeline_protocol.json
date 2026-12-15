@@ -1,0 +1,102 @@
+{
+  "peng_commit": "27306249f439c68c06bdd0f6a8f9fb23cda8aa7b",
+  "wang_data_commit": "cc3cc5053caf38f04e0665f7f88cb109144d035e",
+  "units": [
+    "XJTU-2C",
+    "XJTU-3C",
+    "XJTU-R2.5",
+    "XJTU-R3",
+    "XJTU-RW",
+    "XJTU-satellite",
+    "TJU-1",
+    "TJU-2",
+    "TJU-3",
+    "HUST",
+    "MIT"
+  ],
+  "reader": "strict_online",
+  "normalization": "source",
+  "context_cap": 2048,
+  "selection_seed": 0,
+  "refit_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": 10,
+  "device": "cuda",
+  "candidates": [
+    "ridge",
+    "ridge_srl",
+    "ridge_history",
+    "histgb",
+    "histgb_srl",
+    "histgb_history",
+    "wang_32x2",
+    "wang_32x2_data",
+    "kan_16x1",
+    "kan_16x1_data",
+    "catboost_raw",
+    "catboost_history"
+  ],
+  "tabpfn_sha256": null,
+  "split_audit": {
+    "XJTU-2C": {
+      "development": 6,
+      "test": 2,
+      "rows": 750
+    },
+    "XJTU-3C": {
+      "development": 12,
+      "test": 3,
+      "rows": 699
+    },
+    "XJTU-R2.5": {
+      "development": 6,
+      "test": 2,
+      "rows": 1123
+    },
+    "XJTU-R3": {
+      "development": 6,
+      "test": 2,
+      "rows": 1208
+    },
+    "XJTU-RW": {
+      "development": 6,
+      "test": 2,
+      "rows": 344
+    },
+    "XJTU-satellite": {
+      "development": 6,
+      "test": 2,
+      "rows": 1463
+    },
+    "TJU-1": {
+      "development": 53,
+      "test": 13,
+      "rows": 4610
+    },
+    "TJU-2": {
+      "development": 44,
+      "test": 11,
+      "rows": 5699
+    },
+    "TJU-3": {
+      "development": 7,
+      "test": 2,
+      "rows": 1790
+    },
+    "HUST": {
+      "development": 57,
+      "test": 20,
+      "rows": 35592
+    },
+    "MIT": {
+      "development": 102,
+      "test": 23,
+      "rows": 14841
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "batteries": {
+    "XJTU-2C": {
+      "development": {
+        "2C_battery-1": 2,
+        "2C_battery-2": 1,
+        "2C_battery-3": 0,
+        "2C_battery-5": 2,
+        "2C_battery-6": 1,
+        "2C_battery-7": 0
+      },
+      "test": [
+        "2C_battery-4",
+        "2C_battery-8"
+      ]
+    },
+    "XJTU-3C": {
+      "development": {
+        "3C_battery-1": 2,
+        "3C_battery-10": 1,
+        "3C_battery-11": 0,
+        "3C_battery-12": 2,
+        "3C_battery-13": 1,
+        "3C_battery-15": 0,
+        "3C_battery-2": 2,
+        "3C_battery-3": 1,
+        "3C_battery-5": 0,
+        "3C_battery-6": 2,
+        "3C_battery-7": 1,
+        "3C_battery-9": 0
+      },
+      "test": [
+        "3C_battery-14",
+        "3C_battery-4",
+        "3C_battery-8"
+      ]
+    },
+    "XJTU-R2.5": {
+      "development": {
+        "R2.5_battery-1": 2,
+        "R2.5_battery-2": 1,
+        "R2.5_battery-3": 0,
+        "R2.5_battery-5": 2,
+        "R2.5_battery-6": 1,
+        "R2.5_battery-7": 0
+      },
+      "test": [
+        "R2.5_battery-4",
+        "R2.5_battery-8"
+      ]
+    },
+    "XJTU-R3": {
+      "development": {
+        "R3_battery-1": 2,
+        "R3_battery-2": 1,
+        "R3_battery-3": 0,
+        "R3_battery-5": 2,
+        "R3_battery-6": 1,
+        "R3_battery-7": 0
+      },
+      "test": [
+        "R3_battery-4",
+        "R3_battery-8"
+      ]
+    },
+    "XJTU-RW": {
+      "development": {
+        "RW_battery-1": 2,
+        "RW_battery-2": 1,
+        "RW_battery-3": 0,
+        "RW_battery-5": 2,
+        "RW_battery-6": 1,
+        "RW_battery-7": 0
+      },
+      "test": [
+        "RW_battery-4",
+        "RW_battery-8"
+      ]
+    },
+    "XJTU-satellite": {
+      "development": {
+        "Sim_satellite_battery-1": 2,
+        "Sim_satellite_battery-2": 1,
+        "Sim_satellite_battery-3": 0,
+        "Sim_satellite_battery-5": 2,
+        "Sim_satellite_battery-6": 1,
+        "Sim_satellite_battery-7": 0
+      },
+      "test": [
+        "Sim_satellite_battery-4",
+        "Sim_satellite_battery-8"
+      ]
+    }
+  },
+  "crossfit": "Within each outer training pool, each original Peng fold gets its own unseen predictions.",
+  "epochs": 200,
+  "max_batches_per_epoch": 8,
+  "models": [
+    "filter_data",
+    "filter_physics",
+    "filter_recovery"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "stopping": {
+    "every": 5,
+    "holdout": "one inner source battery per regime",
+    "metric": "battery-macro RMSE",
+    "metric_delta_pp": 0.001,
+    "patience_epochs": 15
+  },
+  "validation_seed": 42
+}

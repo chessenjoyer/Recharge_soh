@@ -1,0 +1,125 @@
+{
+  "batteries": {
+    "XJTU-2C": {
+      "development": {
+        "2C_battery-1": 2,
+        "2C_battery-2": 1,
+        "2C_battery-3": 0,
+        "2C_battery-5": 2,
+        "2C_battery-6": 1,
+        "2C_battery-7": 0
+      },
+      "test": [
+        "2C_battery-4",
+        "2C_battery-8"
+      ]
+    },
+    "XJTU-3C": {
+      "development": {
+        "3C_battery-1": 2,
+        "3C_battery-10": 1,
+        "3C_battery-11": 0,
+        "3C_battery-12": 2,
+        "3C_battery-13": 1,
+        "3C_battery-15": 0,
+        "3C_battery-2": 2,
+        "3C_battery-3": 1,
+        "3C_battery-5": 0,
+        "3C_battery-6": 2,
+        "3C_battery-7": 1,
+        "3C_battery-9": 0
+      },
+      "test": [
+        "3C_battery-14",
+        "3C_battery-4",
+        "3C_battery-8"
+      ]
+    },
+    "XJTU-R2.5": {
+      "development": {
+        "R2.5_battery-1": 2,
+        "R2.5_battery-2": 1,
+        "R2.5_battery-3": 0,
+        "R2.5_battery-5": 2,
+        "R2.5_battery-6": 1,
+        "R2.5_battery-7": 0
+      },
+      "test": [
+        "R2.5_battery-4",
+        "R2.5_battery-8"
+      ]
+    },
+    "XJTU-R3": {
+      "development": {
+        "R3_battery-1": 2,
+        "R3_battery-2": 1,
+        "R3_battery-3": 0,
+        "R3_battery-5": 2,
+        "R3_battery-6": 1,
+        "R3_battery-7": 0
+      },
+      "test": [
+        "R3_battery-4",
+        "R3_battery-8"
+      ]
+    },
+    "XJTU-RW": {
+      "development": {
+        "RW_battery-1": 2,
+        "RW_battery-2": 1,
+        "RW_battery-3": 0,
+        "RW_battery-5": 2,
+        "RW_battery-6": 1,
+        "RW_battery-7": 0
+      },
+      "test": [
+        "RW_battery-4",
+        "RW_battery-8"
+      ]
+    },
+    "XJTU-satellite": {
+      "development": {
+        "Sim_satellite_battery-1": 2,
+        "Sim_satellite_battery-2": 1,
+        "Sim_satellite_battery-3": 0,
+        "Sim_satellite_battery-5": 2,
+        "Sim_satellite_battery-6": 1,
+        "Sim_satellite_battery-7": 0
+      },
+      "test": [
+        "Sim_satellite_battery-4",
+        "Sim_satellite_battery-8"
+      ]
+    }
+  },
+  "primary_metric": "test_rmse_pp",
+  "primary_model": "catboost",
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation_seed": 42,
+  "weights": {
+    "pooled_blind": {
+      "catboost": 0.9,
+      "histgb": 0.1,
+      "mlp": 0.0,
+      "ridge": 0.0
+    },
+    "pooled_tagged": {
+      "catboost": 0.7,
+      "histgb": 0.2,
+      "mlp": 0.1,
+      "ridge": 0.0
+    },
+    "separate": {
+      "catboost": 0.0,
+      "histgb": 0.9,
+      "mlp": 0.0,
+      "ridge": 0.1
+    }
+  }
+}

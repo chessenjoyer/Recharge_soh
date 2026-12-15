@@ -1,0 +1,7 @@
+cell,rows,same_to_1mAh,mean_diff_ah,max_diff_ah
+XJTU data/2C_battery-1.csv,375,375,0.0,0.0
+XJTU data/2C_battery-2.csv,392,392,0.0,0.0
+XJTU data/2C_battery-3.csv,387,387,0.0,0.0
+XJTU data/2C_battery-5.csv,393,393,0.0,0.0
+XJTU data/2C_battery-6.csv,391,391,0.0,0.0
+XJTU data/2C_battery-7.csv,393,393,0.0,0.0

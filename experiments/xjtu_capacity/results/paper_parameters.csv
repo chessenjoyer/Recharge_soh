@@ -1,0 +1,17 @@
+model,architecture,training_parameters,inference_parameters
+liu_pikan_opt,baseline,132960,75960
+liu_pikan_opt,wide,192660,135660
+liu_pikan_medium,baseline,14960,6120
+liu_pikan_medium,wide,18020,9180
+liu_pinn_opt,baseline,13602,7781
+liu_pinn_opt,wide,19632,13811
+liu_pikan_small,baseline,220,120
+liu_pikan_small,wide,280,180
+wang_pinn4soh,baseline,13662,7781
+wang_pinn4soh,wide,19692,13811
+zhao_pgkan,baseline,40033,39960
+zhao_pgkan,wide,54733,54660
+yohannes_pi_ekan,baseline,8203,3600
+yohannes_pi_ekan,wide,10003,5400
+liu_pikan_paired,baseline,132960,75960
+liu_pikan_paired,wide,192660,135660

@@ -1,0 +1,72 @@
+{
+  "baseline": "peng_online_refinement/selected",
+  "grid": [
+    {
+      "damage": 0.05,
+      "gain": 0.35,
+      "retention": 0.5
+    },
+    {
+      "damage": 0.05,
+      "gain": 0.35,
+      "retention": 0.9
+    },
+    {
+      "damage": 0.05,
+      "gain": 0.7,
+      "retention": 0.5
+    },
+    {
+      "damage": 0.05,
+      "gain": 0.7,
+      "retention": 0.9
+    },
+    {
+      "damage": 0.05,
+      "gain": 0.9,
+      "retention": 0.5
+    },
+    {
+      "damage": 0.05,
+      "gain": 0.9,
+      "retention": 0.9
+    },
+    {
+      "damage": 0.25,
+      "gain": 0.35,
+      "retention": 0.5
+    },
+    {
+      "damage": 0.25,
+      "gain": 0.35,
+      "retention": 0.9
+    },
+    {
+      "damage": 0.25,
+      "gain": 0.7,
+      "retention": 0.5
+    },
+    {
+      "damage": 0.25,
+      "gain": 0.7,
+      "retention": 0.9
+    },
+    {
+      "damage": 0.25,
+      "gain": 0.9,
+      "retention": 0.5
+    },
+    {
+      "damage": 0.25,
+      "gain": 0.9,
+      "retention": 0.9
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ]
+}

@@ -1,0 +1,13 @@
+group,split,marker,sign,inner_risk,source_cells,context_rows
+XJTU-2C,0,early_delta_CV charge time,-1,0.02702454741273184,4,1483
+XJTU-2C,1,CV charge time,-1,0.03635782325896241,4,1471
+XJTU-2C,2,CV charge time,-1,0.023749170213376997,4,1484
+XJTU-3C,0,current entropy,-1,0.04176281297944864,8,1960
+XJTU-3C,1,voltage skewness,-1,0.045196913105999596,8,1874
+XJTU-3C,2,current entropy,-1,0.05154766819929069,8,1742
+XJTU-RW,0,voltage slope,1,0.07378234797495913,4,773
+XJTU-RW,1,voltage kurtosis,-1,0.07916739889897796,4,785
+XJTU-RW,2,early_delta_voltage mean,1,0.06579257171144179,4,824
+TJU-1,0,early_delta_CV Q,-1,0.07752883335055512,35,2048
+TJU-1,1,early_delta_CV charge time,-1,0.06628708058369799,35,2048
+TJU-1,2,early_delta_CV charge time,-1,0.07600337718106616,36,2048

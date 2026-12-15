@@ -1,0 +1,188 @@
+{
+  "label": "XJTU_B2",
+  "track": "retrospective",
+  "development_cells": [
+    "XJTU data/3C_battery-1.csv",
+    "XJTU data/3C_battery-10.csv",
+    "XJTU data/3C_battery-11.csv",
+    "XJTU data/3C_battery-12.csv",
+    "XJTU data/3C_battery-13.csv",
+    "XJTU data/3C_battery-15.csv",
+    "XJTU data/3C_battery-2.csv",
+    "XJTU data/3C_battery-3.csv",
+    "XJTU data/3C_battery-5.csv",
+    "XJTU data/3C_battery-6.csv",
+    "XJTU data/3C_battery-7.csv",
+    "XJTU data/3C_battery-9.csv"
+  ],
+  "previous_sha256": "8d05de0bc4904db5a857773f631d45db231de4a66dc25bb73d0f04eea967d38d",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "LocalCurve",
+    "TransferCatBoost",
+    "LocalShapeCurve",
+    "PIKAN_Opt_small_minibatch",
+    "TransferExtraTrees",
+    "SharedCurve",
+    "SharedShapeCurve",
+    "TransferRidge",
+    "TransferChangeRidge"
+  ],
+  "choices": {
+    "LocalCurve": {
+      "name": "LocalCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.1054276015732292,
+      "validation_rmse": 0.8233320897497485,
+      "validation_mape": 0.7901143011583426
+    },
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.156751627301475,
+      "validation_rmse": 0.8550058411775604,
+      "validation_mape": 0.7973711053050577
+    },
+    "LocalShapeCurve": {
+      "name": "LocalShapeCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.180762041700008,
+      "validation_rmse": 0.8662776864327345,
+      "validation_mape": 0.8211412277655258
+    },
+    "PIKAN_Opt_small_minibatch": {
+      "name": "PIKAN_Opt_small_minibatch",
+      "key": "balanced:135",
+      "policy": "center31",
+      "validation_cost": 1.256224969867775,
+      "validation_rmse": 0.9314309237793599,
+      "validation_mape": 0.8302786307024915
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.2634164560549248,
+      "validation_rmse": 0.9204429910217811,
+      "validation_mape": 0.8663624607116505
+    },
+    "SharedCurve": {
+      "name": "SharedCurve",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 1.374067422030779,
+      "validation_rmse": 1.0155586265296146,
+      "validation_mape": 0.9922628171090573
+    },
+    "SharedShapeCurve": {
+      "name": "SharedShapeCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.4140480587987447,
+      "validation_rmse": 1.0484381622364274,
+      "validation_mape": 1.0130265717919962
+    },
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.5787719654139087,
+      "validation_rmse": 1.1237752841116742,
+      "validation_mape": 0.9480808310535259
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 2.54484874563636,
+      "validation_rmse": 1.7590815355346994,
+      "validation_mape": 1.5791098532489924
+    }
+  },
+  "considered_subsets": 203,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.2953060177003548,
+      "validation_rmse": 0.9590991365023998,
+      "validation_mape": 0.8560522899689345,
+      "worst_fold_ratio": 1.816932103956229,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.1470112815662152,
+      "validation_rmse": 0.8365598433386792,
+      "validation_mape": 0.7733242997079601,
+      "worst_fold_ratio": 1.6707919208586253,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound + LocalCurve + TransferRidge",
+      "model_count": 3,
+      "weights_pct": {
+        "PreviousRound": 43,
+        "LocalCurve": 43,
+        "TransferRidge": 14
+      },
+      "validation_cost": 0.948754681503376,
+      "validation_rmse": 0.7417676290230237,
+      "validation_mape": 0.6967478014332925,
+      "worst_fold_ratio": 1.1198633703104255,
+      "continuous_converged": true,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PreviousRound + LocalCurve + TransferRidge",
+      "model_count": 3,
+      "weights_pct": {
+        "PreviousRound": 43,
+        "LocalCurve": 43,
+        "TransferRidge": 14
+      },
+      "validation_cost": 0.948754681503376,
+      "validation_rmse": 0.7417676290230237,
+      "validation_mape": 0.6967478014332925,
+      "worst_fold_ratio": 1.1198633703104255,
+      "continuous_converged": true,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "LocalCurve",
+      "model_count": 1,
+      "weights_pct": {
+        "LocalCurve": 100
+      },
+      "validation_cost": 1.1054276015732285,
+      "validation_rmse": 0.8233320897497485,
+      "validation_mape": 0.7901143011583421,
+      "worst_fold_ratio": 1.4402921582958,
+      "recipe": "best_single"
+    },
+    {
+      "model_set": "PIKAN_Opt_small_minibatch",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_small_minibatch": 100
+      },
+      "validation_cost": 1.254832259204755,
+      "validation_rmse": 0.9314309237793599,
+      "validation_mape": 0.8302786307024925,
+      "worst_fold_ratio": 1.748983981181264,
+      "recipe": "tuned_pikan"
+    }
+  ]
+}

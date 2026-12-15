@@ -1,0 +1,73 @@
+{
+  "XJTU-3C": {
+    "original_algorithm_nested": {
+      "kind": "blend",
+      "model_count": 5,
+      "postprocessing": {
+        "holt_span": 1
+      },
+      "weights": {
+        "cnn_transformer": 0.13,
+        "histgb_l7": 0.24,
+        "rbf_trend": 0.05,
+        "tabpfn_history": 0.46,
+        "tabpfn_raw": 0.12
+      }
+    },
+    "single": "tabpfn_history",
+    "stable": {
+      "before_gate": {
+        "histgb_l7": 0.20386817766649445,
+        "rbf_trend": 0.04282505162016546,
+        "tabpfn_history": 0.39875706511539133,
+        "tabpfn_raw": 0.13843358170784104,
+        "wang_60x3_data": 0.2161161238901076
+      },
+      "fold_risk": 0.09049238538582535,
+      "postprocessing": {
+        "holt_span": 1
+      },
+      "weights": {
+        "histgb_l7": 0.20386817766649445,
+        "rbf_trend": 0.04282505162016546,
+        "tabpfn_history": 0.39875706511539133,
+        "tabpfn_raw": 0.13843358170784104,
+        "wang_60x3_data": 0.2161161238901076
+      }
+    }
+  },
+  "XJTU-satellite": {
+    "original_algorithm_nested": {
+      "kind": "incumbent",
+      "model_count": 5,
+      "postprocessing": {
+        "holt_span": 8
+      },
+      "weights": {
+        "additive_charge_gp": 0.5,
+        "histgb_l7": 0.1537494680569674,
+        "tabm_raw": 0.16697236776428298,
+        "tabpfn_raw": 0.17927816417874964
+      }
+    },
+    "single": "additive_charge_gp",
+    "stable": {
+      "before_gate": {
+        "additive_charge_gp": 0.7287147241048992,
+        "cnn_cbam_transformer": 0.005,
+        "cnn_transformer": 0.005,
+        "tabpfn_raw": 0.26128527589510075
+      },
+      "fold_risk": 0.02976521501601126,
+      "postprocessing": {
+        "holt_span": 8
+      },
+      "weights": {
+        "additive_charge_gp": 0.5,
+        "histgb_l7": 0.1537494680569674,
+        "tabm_raw": 0.16697236776428298,
+        "tabpfn_raw": 0.17927816417874964
+      }
+    }
+  }
+}

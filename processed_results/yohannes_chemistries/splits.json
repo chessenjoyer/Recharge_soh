@@ -1,0 +1,843 @@
+{
+  "NCM": {
+    "online": {
+      "train": {
+        "cells": [
+          "3C_battery-12",
+          "2C_battery-7",
+          "3C_battery-15",
+          "R2.5_battery-7",
+          "3C_battery-10",
+          "3C_battery-6",
+          "3C_battery-14",
+          "3C_battery-7",
+          "3C_battery-11",
+          "3C_battery-13",
+          "2C_battery-2",
+          "3C_battery-9",
+          "R2.5_battery-5",
+          "3C_battery-1",
+          "3C_battery-5",
+          "2C_battery-3",
+          "R2.5_battery-6",
+          "2C_battery-6",
+          "R2.5_battery-1"
+        ],
+        "rows": 6367
+      },
+      "valid": {
+        "cells": [
+          "3C_battery-2",
+          "3C_battery-3",
+          "2C_battery-1",
+          "2C_battery-5",
+          "R2.5_battery-2"
+        ],
+        "rows": 1913
+      },
+      "test": {
+        "cells": [
+          "2C_battery-4",
+          "2C_battery-8",
+          "3C_battery-4",
+          "3C_battery-8",
+          "R2.5_battery-4",
+          "R2.5_battery-8"
+        ],
+        "rows": 2570
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "3C_battery-12",
+          "2C_battery-7",
+          "3C_battery-15",
+          "R2.5_battery-7",
+          "3C_battery-10",
+          "3C_battery-6",
+          "3C_battery-14",
+          "3C_battery-7",
+          "3C_battery-11",
+          "3C_battery-13",
+          "2C_battery-2",
+          "3C_battery-9",
+          "R2.5_battery-5",
+          "3C_battery-1",
+          "3C_battery-5",
+          "2C_battery-3",
+          "R2.5_battery-6",
+          "2C_battery-6",
+          "R2.5_battery-1"
+        ],
+        "rows": 6294
+      },
+      "valid": {
+        "cells": [
+          "3C_battery-2",
+          "3C_battery-3",
+          "2C_battery-1",
+          "2C_battery-5",
+          "R2.5_battery-2"
+        ],
+        "rows": 1900
+      },
+      "test": {
+        "cells": [
+          "2C_battery-4",
+          "2C_battery-8",
+          "3C_battery-4",
+          "3C_battery-8",
+          "R2.5_battery-4",
+          "R2.5_battery-8"
+        ],
+        "rows": 2536
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "3C_battery-12",
+          "2C_battery-7",
+          "3C_battery-15",
+          "R2.5_battery-7",
+          "3C_battery-10",
+          "3C_battery-6",
+          "3C_battery-14",
+          "3C_battery-7",
+          "3C_battery-11",
+          "3C_battery-13",
+          "2C_battery-2",
+          "3C_battery-9",
+          "R2.5_battery-5",
+          "3C_battery-1",
+          "3C_battery-5",
+          "2C_battery-3",
+          "R2.5_battery-6",
+          "2C_battery-6",
+          "R2.5_battery-1"
+        ],
+        "rows": 6386
+      },
+      "valid": {
+        "cells": [
+          "3C_battery-2",
+          "3C_battery-3",
+          "2C_battery-1",
+          "2C_battery-5",
+          "R2.5_battery-2"
+        ],
+        "rows": 1918
+      },
+      "test": {
+        "cells": [
+          "2C_battery-4",
+          "2C_battery-8",
+          "3C_battery-4",
+          "3C_battery-8",
+          "R2.5_battery-4",
+          "R2.5_battery-8"
+        ],
+        "rows": 2576
+      }
+    }
+  },
+  "NCA": {
+    "online": {
+      "train": {
+        "cells": [
+          "CY45-05_1-#6",
+          "CY25-05_1-#7",
+          "CY45-05_1-#10",
+          "CY45-05_1-#20",
+          "CY45-05_1-#3",
+          "CY25-05_1-#15",
+          "CY45-05_1-#9",
+          "CY35-05_1-#2",
+          "CY45-05_1-#5",
+          "CY45-05_1-#7",
+          "CY25-05_1-#2",
+          "CY45-05_1-#2",
+          "CY45-05_1-#16",
+          "CY25-05_1-#10",
+          "CY25-05_1-#13",
+          "CY25-05_1-#3",
+          "CY45-05_1-#19",
+          "CY25-05_1-#6",
+          "CY45-05_1-#11"
+        ],
+        "rows": 6994
+      },
+      "valid": {
+        "cells": [
+          "CY25-05_1-#11",
+          "CY25-05_1-#12",
+          "CY25-05_1-#1",
+          "CY25-05_1-#5",
+          "CY45-05_1-#12"
+        ],
+        "rows": 1449
+      },
+      "test": {
+        "cells": [
+          "CY35-05_1-#1",
+          "CY25-05_1-#4",
+          "CY45-05_1-#18",
+          "CY25-05_1-#14",
+          "CY45-05_1-#8",
+          "CY45-05_1-#4"
+        ],
+        "rows": 2127
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "CY45-05_1-#6",
+          "CY25-05_1-#7",
+          "CY45-05_1-#10",
+          "CY45-05_1-#20",
+          "CY45-05_1-#3",
+          "CY25-05_1-#15",
+          "CY45-05_1-#9",
+          "CY35-05_1-#2",
+          "CY45-05_1-#5",
+          "CY45-05_1-#7",
+          "CY25-05_1-#2",
+          "CY45-05_1-#2",
+          "CY45-05_1-#16",
+          "CY25-05_1-#10",
+          "CY25-05_1-#13",
+          "CY25-05_1-#3",
+          "CY45-05_1-#19",
+          "CY25-05_1-#6",
+          "CY45-05_1-#11"
+        ],
+        "rows": 6927
+      },
+      "valid": {
+        "cells": [
+          "CY25-05_1-#11",
+          "CY25-05_1-#12",
+          "CY25-05_1-#1",
+          "CY25-05_1-#5",
+          "CY45-05_1-#12"
+        ],
+        "rows": 1444
+      },
+      "test": {
+        "cells": [
+          "CY35-05_1-#1",
+          "CY25-05_1-#4",
+          "CY45-05_1-#18",
+          "CY25-05_1-#14",
+          "CY45-05_1-#8",
+          "CY45-05_1-#4"
+        ],
+        "rows": 2123
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "CY45-05_1-#6",
+          "CY25-05_1-#7",
+          "CY45-05_1-#10",
+          "CY45-05_1-#20",
+          "CY45-05_1-#3",
+          "CY25-05_1-#15",
+          "CY45-05_1-#9",
+          "CY35-05_1-#2",
+          "CY45-05_1-#5",
+          "CY45-05_1-#7",
+          "CY25-05_1-#2",
+          "CY45-05_1-#2",
+          "CY45-05_1-#16",
+          "CY25-05_1-#10",
+          "CY25-05_1-#13",
+          "CY25-05_1-#3",
+          "CY45-05_1-#19",
+          "CY25-05_1-#6",
+          "CY45-05_1-#11"
+        ],
+        "rows": 7013
+      },
+      "valid": {
+        "cells": [
+          "CY25-05_1-#11",
+          "CY25-05_1-#12",
+          "CY25-05_1-#1",
+          "CY25-05_1-#5",
+          "CY45-05_1-#12"
+        ],
+        "rows": 1454
+      },
+      "test": {
+        "cells": [
+          "CY35-05_1-#1",
+          "CY25-05_1-#4",
+          "CY45-05_1-#18",
+          "CY25-05_1-#14",
+          "CY45-05_1-#8",
+          "CY45-05_1-#4"
+        ],
+        "rows": 2133
+      }
+    }
+  },
+  "NCM_NCA": {
+    "online": {
+      "train": {
+        "cells": [
+          "CY25-05_4-#1",
+          "CY25-05_2-#2",
+          "CY25-05_1-#3",
+          "CY25-05_4-#2",
+          "CY25-05_2-#1"
+        ],
+        "rows": 4426
+      },
+      "valid": {
+        "cells": [
+          "CY25-05_4-#3"
+        ],
+        "rows": 810
+      },
+      "test": {
+        "cells": [
+          "CY25-05_1-#1",
+          "CY25-05_1-#2"
+        ],
+        "rows": 1726
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "CY25-05_4-#1",
+          "CY25-05_2-#2",
+          "CY25-05_1-#3",
+          "CY25-05_4-#2",
+          "CY25-05_2-#1"
+        ],
+        "rows": 4430
+      },
+      "valid": {
+        "cells": [
+          "CY25-05_4-#3"
+        ],
+        "rows": 809
+      },
+      "test": {
+        "cells": [
+          "CY25-05_1-#1",
+          "CY25-05_1-#2"
+        ],
+        "rows": 1726
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "CY25-05_4-#1",
+          "CY25-05_2-#2",
+          "CY25-05_1-#3",
+          "CY25-05_4-#2",
+          "CY25-05_2-#1"
+        ],
+        "rows": 4431
+      },
+      "valid": {
+        "cells": [
+          "CY25-05_4-#3"
+        ],
+        "rows": 811
+      },
+      "test": {
+        "cells": [
+          "CY25-05_1-#1",
+          "CY25-05_1-#2"
+        ],
+        "rows": 1728
+      }
+    }
+  },
+  "LCO": {
+    "online": {
+      "train": {
+        "cells": [
+          "CALCE_CS2_34",
+          "CALCE_CS2_38",
+          "CALCE_CX2_36",
+          "CALCE_CX2_34",
+          "CALCE_CS2_36",
+          "CALCE_CX2_33"
+        ],
+        "rows": 3124
+      },
+      "valid": {
+        "cells": [
+          "CALCE_CS2_33",
+          "CALCE_CS2_35"
+        ],
+        "rows": 1007
+      },
+      "test": {
+        "cells": [
+          "CALCE_CS2_37",
+          "CALCE_CX2_37"
+        ],
+        "rows": 1156
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "CALCE_CS2_34",
+          "CALCE_CS2_38",
+          "CALCE_CX2_36",
+          "CALCE_CX2_34",
+          "CALCE_CS2_36",
+          "CALCE_CX2_33"
+        ],
+        "rows": 3091
+      },
+      "valid": {
+        "cells": [
+          "CALCE_CS2_33",
+          "CALCE_CS2_35"
+        ],
+        "rows": 1003
+      },
+      "test": {
+        "cells": [
+          "CALCE_CS2_37",
+          "CALCE_CX2_37"
+        ],
+        "rows": 1153
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "CALCE_CS2_34",
+          "CALCE_CS2_38",
+          "CALCE_CX2_36",
+          "CALCE_CX2_34",
+          "CALCE_CS2_36",
+          "CALCE_CX2_33"
+        ],
+        "rows": 3130
+      },
+      "valid": {
+        "cells": [
+          "CALCE_CS2_33",
+          "CALCE_CS2_35"
+        ],
+        "rows": 1009
+      },
+      "test": {
+        "cells": [
+          "CALCE_CS2_37",
+          "CALCE_CX2_37"
+        ],
+        "rows": 1158
+      }
+    }
+  },
+  "NCM_LCO": {
+    "online": {
+      "train": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_e",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_j",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_o",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_t",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_d",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_l",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_b"
+        ],
+        "rows": 4380
+      },
+      "valid": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_c"
+        ],
+        "rows": 667
+      },
+      "test": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_f",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_g"
+        ],
+        "rows": 1207
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_e",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_j",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_o",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_t",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_d",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_l",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_b"
+        ],
+        "rows": 4304
+      },
+      "valid": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_c"
+        ],
+        "rows": 664
+      },
+      "test": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_f",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_g"
+        ],
+        "rows": 1199
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_e",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_j",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_o",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_t",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_d",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_l",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_b"
+        ],
+        "rows": 4387
+      },
+      "valid": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_c"
+        ],
+        "rows": 668
+      },
+      "test": {
+        "cells": [
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_f",
+          "HNEI_18650_NMC_LCO_25C_0-100_0.5-1.5C_g"
+        ],
+        "rows": 1209
+      }
+    }
+  },
+  "LFP": {
+    "online": {
+      "train": {
+        "cells": [
+          "SNL_18650_LFP_35C_0-100_0.5-1C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_c",
+          "SNL_18650_LFP_25C_0-100_0.5-2C_b",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_b",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_c",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_d",
+          "SNL_18650_LFP_35C_0-100_0.5-2C_b",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_b",
+          "SNL_18650_LFP_15C_0-100_0.5-2C_b"
+        ],
+        "rows": 37468
+      },
+      "valid": {
+        "cells": [
+          "SNL_18650_LFP_25C_0-100_0.5-0.5C_a",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_d"
+        ],
+        "rows": 6844
+      },
+      "test": {
+        "cells": [
+          "SNL_18650_LFP_25C_0-100_0.5-1C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-1C_b",
+          "SNL_18650_LFP_25C_0-100_0.5-2C_a"
+        ],
+        "rows": 10628
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "SNL_18650_LFP_35C_0-100_0.5-1C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_c",
+          "SNL_18650_LFP_25C_0-100_0.5-2C_b",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_b",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_c",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_d",
+          "SNL_18650_LFP_35C_0-100_0.5-2C_b",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_b",
+          "SNL_18650_LFP_15C_0-100_0.5-2C_b"
+        ],
+        "rows": 36609
+      },
+      "valid": {
+        "cells": [
+          "SNL_18650_LFP_25C_0-100_0.5-0.5C_a",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_d"
+        ],
+        "rows": 6646
+      },
+      "test": {
+        "cells": [
+          "SNL_18650_LFP_25C_0-100_0.5-1C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-1C_b",
+          "SNL_18650_LFP_25C_0-100_0.5-2C_a"
+        ],
+        "rows": 10430
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "SNL_18650_LFP_35C_0-100_0.5-1C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_c",
+          "SNL_18650_LFP_25C_0-100_0.5-2C_b",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_b",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_c",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_d",
+          "SNL_18650_LFP_35C_0-100_0.5-2C_b",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-3C_b",
+          "SNL_18650_LFP_15C_0-100_0.5-2C_b"
+        ],
+        "rows": 37478
+      },
+      "valid": {
+        "cells": [
+          "SNL_18650_LFP_25C_0-100_0.5-0.5C_a",
+          "SNL_18650_LFP_35C_0-100_0.5-1C_d"
+        ],
+        "rows": 6846
+      },
+      "test": {
+        "cells": [
+          "SNL_18650_LFP_25C_0-100_0.5-1C_a",
+          "SNL_18650_LFP_25C_0-100_0.5-1C_b",
+          "SNL_18650_LFP_25C_0-100_0.5-2C_a"
+        ],
+        "rows": 10631
+      }
+    }
+  },
+  "NA-ion": {
+    "online": {
+      "train": {
+        "cells": [
+          "NA-ion_270040-8-4-17",
+          "NA-ion_270040-6-2-30",
+          "NA-ion_270040-7-3-21",
+          "NA-ion_270040-8-2-19",
+          "NA-ion_270040-1-2-63",
+          "NA-ion_270040-8-1-20",
+          "NA-ion_270040-5-7-33",
+          "NA-ion_270040-8-7-14",
+          "NA-ion_270040-8-6-15",
+          "NA-ion_270040-3-5-52",
+          "NA-ion_270040-4-5-44",
+          "NA-ion_270040-1-5-60",
+          "NA-ion_270040-4-1-48",
+          "NA-ion_270040-3-6-51"
+        ],
+        "rows": 3243
+      },
+      "valid": {
+        "cells": [
+          "NA-ion_270040-7-2-22",
+          "NA-ion_270040-3-8-49",
+          "NA-ion_270040-4-7-42"
+        ],
+        "rows": 661
+      },
+      "test": {
+        "cells": [
+          "NA-ion_270040-6-1-31",
+          "NA-ion_270040-6-3-29",
+          "NA-ion_270040-6-4-28",
+          "NA-ion_270040-6-7-25"
+        ],
+        "rows": 952
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "NA-ion_270040-8-4-17",
+          "NA-ion_270040-6-2-30",
+          "NA-ion_270040-7-3-21",
+          "NA-ion_270040-8-2-19",
+          "NA-ion_270040-1-2-63",
+          "NA-ion_270040-8-1-20",
+          "NA-ion_270040-5-7-33",
+          "NA-ion_270040-8-7-14",
+          "NA-ion_270040-8-6-15",
+          "NA-ion_270040-3-5-52",
+          "NA-ion_270040-4-5-44",
+          "NA-ion_270040-1-5-60",
+          "NA-ion_270040-4-1-48",
+          "NA-ion_270040-3-6-51"
+        ],
+        "rows": 3205
+      },
+      "valid": {
+        "cells": [
+          "NA-ion_270040-7-2-22",
+          "NA-ion_270040-3-8-49",
+          "NA-ion_270040-4-7-42"
+        ],
+        "rows": 645
+      },
+      "test": {
+        "cells": [
+          "NA-ion_270040-6-1-31",
+          "NA-ion_270040-6-3-29",
+          "NA-ion_270040-6-4-28",
+          "NA-ion_270040-6-7-25"
+        ],
+        "rows": 942
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "NA-ion_270040-8-4-17",
+          "NA-ion_270040-6-2-30",
+          "NA-ion_270040-7-3-21",
+          "NA-ion_270040-8-2-19",
+          "NA-ion_270040-1-2-63",
+          "NA-ion_270040-8-1-20",
+          "NA-ion_270040-5-7-33",
+          "NA-ion_270040-8-7-14",
+          "NA-ion_270040-8-6-15",
+          "NA-ion_270040-3-5-52",
+          "NA-ion_270040-4-5-44",
+          "NA-ion_270040-1-5-60",
+          "NA-ion_270040-4-1-48",
+          "NA-ion_270040-3-6-51"
+        ],
+        "rows": 3257
+      },
+      "valid": {
+        "cells": [
+          "NA-ion_270040-7-2-22",
+          "NA-ion_270040-3-8-49",
+          "NA-ion_270040-4-7-42"
+        ],
+        "rows": 664
+      },
+      "test": {
+        "cells": [
+          "NA-ion_270040-6-1-31",
+          "NA-ion_270040-6-3-29",
+          "NA-ion_270040-6-4-28",
+          "NA-ion_270040-6-7-25"
+        ],
+        "rows": 956
+      }
+    }
+  },
+  "Stanford": {
+    "online": {
+      "train": {
+        "cells": [
+          "Cell_082",
+          "Cell_079",
+          "Cell_069",
+          "Cell_088",
+          "Cell_091",
+          "Cell_081",
+          "Cell_095",
+          "Cell_070",
+          "Cell_078",
+          "Cell_060"
+        ],
+        "rows": 17980
+      },
+      "valid": {
+        "cells": [
+          "Cell_063",
+          "Cell_092"
+        ],
+        "rows": 2362
+      },
+      "test": {
+        "cells": [
+          "Cell_064",
+          "Cell_074",
+          "Cell_096"
+        ],
+        "rows": 4009
+      }
+    },
+    "offline": {
+      "train": {
+        "cells": [
+          "Cell_082",
+          "Cell_079",
+          "Cell_069",
+          "Cell_088",
+          "Cell_091",
+          "Cell_081",
+          "Cell_095",
+          "Cell_070",
+          "Cell_078",
+          "Cell_060"
+        ],
+        "rows": 17632
+      },
+      "valid": {
+        "cells": [
+          "Cell_063",
+          "Cell_092"
+        ],
+        "rows": 2306
+      },
+      "test": {
+        "cells": [
+          "Cell_064",
+          "Cell_074",
+          "Cell_096"
+        ],
+        "rows": 3894
+      }
+    },
+    "after_charge": {
+      "train": {
+        "cells": [
+          "Cell_082",
+          "Cell_079",
+          "Cell_069",
+          "Cell_088",
+          "Cell_091",
+          "Cell_081",
+          "Cell_095",
+          "Cell_070",
+          "Cell_078",
+          "Cell_060"
+        ],
+        "rows": 17990
+      },
+      "valid": {
+        "cells": [
+          "Cell_063",
+          "Cell_092"
+        ],
+        "rows": 2364
+      },
+      "test": {
+        "cells": [
+          "Cell_064",
+          "Cell_074",
+          "Cell_096"
+        ],
+        "rows": 4012
+      }
+    }
+  }
+}

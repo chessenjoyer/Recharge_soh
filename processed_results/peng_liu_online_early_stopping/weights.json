@@ -1,0 +1,118 @@
+{
+  "HUST": {
+    "incumbent_score": 1.5415841066850768,
+    "validation_score": 1.5415841066850768,
+    "weights": {
+      "spline_trend": 0.15535830913988713,
+      "tabm_history": 0.5349055422724721,
+      "tabpfn_history": 0.14727473675310213,
+      "tabpfn_raw": 0.16246141183453863
+    }
+  },
+  "MIT": {
+    "incumbent_score": 0.16154005730687873,
+    "validation_score": 0.16154005730687873,
+    "weights": {
+      "gru": 0.02256512432774063,
+      "histgb_trend": 0.0005481590095690049,
+      "spline_trend": 0.061672151361482935,
+      "tabpfn_history": 0.32647783738097813,
+      "tabpfn_raw": 0.5887367279202294
+    }
+  },
+  "TJU-1": {
+    "incumbent_score": 0.6874926952524869,
+    "validation_score": 0.6874926952524869,
+    "weights": {
+      "catboost_d6": 0.1487592122359781,
+      "histgb_l31": 0.2420893596440292,
+      "spline_trend": 0.1541888207312938,
+      "tabpfn_history": 0.12244868691589224,
+      "tabpfn_raw": 0.3325139204728067
+    }
+  },
+  "TJU-2": {
+    "incumbent_score": 0.3682830281313609,
+    "validation_score": 0.35595365380952804,
+    "weights": {
+      "KAN_medium": 0.0742045902703883,
+      "PIKAN_medium": 0.18270898419558645,
+      "histgb_l7": 0.17738704243144326,
+      "pi_rbf_trend": 0.4339894166687509,
+      "tabpfn_history": 0.13170996643383104
+    }
+  },
+  "TJU-3": {
+    "incumbent_score": 0.4798713476867251,
+    "validation_score": 0.4771825070658461,
+    "weights": {
+      "PIKAN_opt": 0.20501442607019008,
+      "gru": 0.25443236361087523,
+      "tabpfn_history": 0.25548677180924867,
+      "tabpfn_raw": 0.15125852771812057,
+      "transformer": 0.1338079107915655
+    }
+  },
+  "XJTU-2C": {
+    "incumbent_score": 0.3424003456917554,
+    "validation_score": 0.34203732700604034,
+    "weights": {
+      "KAN": 0.02797782987971616,
+      "catboost_d6": 0.10358527118179661,
+      "pi_rbf_trend": 0.1450739897598946,
+      "tabpfn_history": 0.4970418390853599,
+      "tabpfn_raw": 0.22632107009323277
+    }
+  },
+  "XJTU-3C": {
+    "incumbent_score": 1.0659012768987695,
+    "validation_score": 1.0659012768987695,
+    "weights": {
+      "histgb_l7": 0.20386817766649445,
+      "rbf_trend": 0.04282505162016546,
+      "tabpfn_history": 0.39875706511539133,
+      "tabpfn_raw": 0.13843358170784104,
+      "wang_60x3_data": 0.2161161238901076
+    }
+  },
+  "XJTU-R2.5": {
+    "incumbent_score": 0.7806335907925336,
+    "validation_score": 0.7799386075643707,
+    "weights": {
+      "spline_trend": 0.17817585291895804,
+      "tabm_history": 0.2261636857963524,
+      "tabpfn_history": 0.16929804802859857,
+      "transformer": 0.4263624132560911
+    }
+  },
+  "XJTU-R3": {
+    "incumbent_score": 0.8535587744771449,
+    "validation_score": 0.7586258367181242,
+    "weights": {
+      "Transformer": 0.17189169373965746,
+      "tabm_history": 0.29880050708604,
+      "tabpfn_history": 0.4358842504058579,
+      "tabpfn_raw": 0.09342354876844472
+    }
+  },
+  "XJTU-RW": {
+    "incumbent_score": 0.6113004562841604,
+    "validation_score": 0.5989195728516462,
+    "weights": {
+      "Transformer": 0.12133974895447036,
+      "rbf_raw": 0.24432886655948122,
+      "tabm_raw": 0.284613417990525,
+      "tabpfn_history": 0.34971796649552334
+    }
+  },
+  "XJTU-satellite": {
+    "incumbent_score": 1.4289191023658099,
+    "validation_score": 1.3970895382723376,
+    "weights": {
+      "MLP": 0.07746067293182797,
+      "lstm": 0.3423048839115188,
+      "tabm_raw": 0.3639424472476983,
+      "tabpfn_raw": 0.2162919959089549
+    }
+  }
+}

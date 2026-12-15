@@ -1,0 +1,48 @@
+{
+  "max_models": 5,
+  "folds": {
+    "XJTU data/RW_battery-1.csv": 2,
+    "XJTU data/RW_battery-2.csv": 2,
+    "XJTU data/RW_battery-3.csv": 1,
+    "XJTU data/RW_battery-5.csv": 3,
+    "XJTU data/RW_battery-6.csv": 3,
+    "XJTU data/RW_battery-7.csv": 1
+  },
+  "input_history": "full_record",
+  "selection_target": "archived_teacher_oof",
+  "calibration": "sensor_profile",
+  "smoothing": "archive profile calibration",
+  "source_locks": {
+    "full_history_profiles/XJTU_B5/selection.json": "16431af5c2bb49a41c0f3d6f5e5c3c268249053eb11cf32992688afa7725072c",
+    "xjtu_batch_improvement/retrospective/XJTU_B5/selection.json": "b1c6828b6c2c1d369431c96b5169f3f9446252851ed2a510a2f08b59a9477d27",
+    "xjtu_transfer_physics/retrospective/XJTU_B5/selection.json": "0ec2aaadd81fbd430ab9c3b82f3e00ab041d6070943f89e557d1342f7bebff5f"
+  },
+  "subsets": [
+    {
+      "validation_cost": 0.14165572236711393,
+      "worst_fold_ratio": 0.1774368762716772,
+      "weights_pct": {
+        "Offline_TrendKernel": 45,
+        "HistGB_physical": 23,
+        "NeuralFilter": 16,
+        "ExtraTrees_history": 16
+      },
+      "teacher_fit_rmse": 0.06615949716663351,
+      "teacher_fit_mape": 0.05054669699511168,
+      "validation_rmse": 0.8828273337205252,
+      "validation_mape": 0.6469280763275044,
+      "model_count": 5,
+      "recipe": "compact_distilled"
+    }
+  ],
+  "teacher_recipe": "sensor_profile_incumbent",
+  "teacher_weights_pct": {
+    "Offline_TrendKernel": 43.0,
+    "HistGB_physical": 19.04,
+    "NeuralFilter": 16.24,
+    "ExtraTrees_history": 10.64,
+    "CatBoost_raw": 6.16,
+    "PhysicsKAN": 3.92,
+    "Author_PIKAN_medium": 1.0
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "development_cells": [
+    "XJTU data/RW_battery-1.csv",
+    "XJTU data/RW_battery-2.csv",
+    "XJTU data/RW_battery-3.csv",
+    "XJTU data/RW_battery-5.csv",
+    "XJTU data/RW_battery-6.csv",
+    "XJTU data/RW_battery-7.csv"
+  ],
+  "previous_sha256": "b119db4a270d99b5e500ff01bd447ad52b5b57373b9f0ccf42c173d3aed0644b",
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.8324708612315073,
+      "validation_rmse": 0.924991671018217,
+      "validation_mape": 0.6858285868600174,
+      "worst_fold_ratio": 2.508517526129402,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000007,
+      "validation_rmse": 0.5560651405184038,
+      "validation_mape": 0.4445922063096194,
+      "worst_fold_ratio": 1.0000000000000004,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000007,
+      "validation_rmse": 0.5560651405184038,
+      "validation_mape": 0.4445922063096194,
+      "worst_fold_ratio": 1.0000000000000004,
+      "continuous_converged": null,
+      "recipe": "same_bank_without_cv"
+    },
+    {
+      "model_set": "CVMonotone",
+      "model_count": 1,
+      "weights_pct": {
+        "CVMonotone": 100
+      },
+      "validation_cost": 2.3422051064668645,
+      "validation_rmse": 1.2275539165305127,
+      "validation_mape": 0.8325831798442641,
+      "worst_fold_ratio": 2.880736941424999,
+      "recipe": "CVMonotone"
+    },
+    {
+      "model_set": "CVUnconstrained",
+      "model_count": 1,
+      "weights_pct": {
+        "CVUnconstrained": 100
+      },
+      "validation_cost": 2.406049395352686,
+      "validation_rmse": 1.2892407597541427,
+      "validation_mape": 0.8686965793560547,
+      "worst_fold_ratio": 2.7562201348562385,
+      "recipe": "CVUnconstrained"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000007,
+      "validation_rmse": 0.5560651405184038,
+      "validation_mape": 0.4445922063096194,
+      "worst_fold_ratio": 1.0000000000000004,
+      "continuous_converged": null,
+      "recipe": "new_blend"
+    }
+  ]
+}

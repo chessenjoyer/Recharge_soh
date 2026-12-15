@@ -1,0 +1,229 @@
+{
+  "liu": {
+    "XJTU_B1": {
+      "recipe": "SmoothedMAPE",
+      "published_selection_sha256": "ddbe48a1a49365eb5c7bcc8743283250c27317fda40f3a850d95541c07579f3f",
+      "weights_pct": {
+        "SmoothedMAPE": 100
+      },
+      "robust": {
+        "name": "SmoothedMAPE:170",
+        "policy": "shape",
+        "cost": 1.0160314446403684,
+        "rmse": 0.4870321009022624,
+        "mape": 0.37565128352404775
+      }
+    },
+    "XJTU_B2": {
+      "recipe": "compact_distilled",
+      "published_selection_sha256": "8762c89ff86d70478a81a70920d135e651112aa831373866d77e04717f2403ef",
+      "weights_pct": {
+        "PhysicsKAN": 50,
+        "ProfileCurveNeighbor3": 18,
+        "NeuralFilter": 12,
+        "PIKAN_Opt_soft_age": 14,
+        "PIKAN_Medium_retrained": 6
+      },
+      "smoothing": "center15 in teacher base branch",
+      "wide_filters": {
+        "PhysicsKAN": "linear5",
+        "NeuralFilter": "none"
+      },
+      "filter_training": {},
+      "profile_filters": {
+        "ProfileCurveNeighbor3": "center15"
+      },
+      "medium": {
+        "model": "PIKAN_Medium_retrained",
+        "configuration": "Author_PIKAN_medium",
+        "filter": "ema55",
+        "validation_cost": 1.2436473004375825,
+        "validation_rmse": 1.6990386196742004,
+        "validation_mape": 1.4651848155394749,
+        "worst_fold_ratio": 1.352595300967221
+      },
+      "soft_opt": {
+        "snapshot": "120",
+        "filter": "ema55",
+        "cost": 1.0220071962586137,
+        "rmse_pp": 1.3830334001117193,
+        "mape_pct": 1.1856217744049855
+      }
+    },
+    "XJTU_B3": {
+      "recipe": "Offline_TrendKernel",
+      "published_selection_sha256": "61dd700068905d8e9eb93e15f54a1c83192201f11c049ddf059b512f4b45e3aa",
+      "weights_pct": {
+        "Offline_TrendKernel": 100
+      },
+      "filters": {
+        "Offline_TrendKernel": "none"
+      }
+    },
+    "XJTU_B4": {
+      "recipe": "compact_oof",
+      "published_selection_sha256": "77f206aeefc8c831fc81977b9ffa5872ebb021d67f76df3747b99ced7d184374",
+      "weights_pct": {
+        "MLP_history": 46,
+        "ProfileSplineRidge": 19,
+        "Author_PIKAN_medium": 7,
+        "ProfileExtraTrees": 19,
+        "TransferRidge": 9
+      },
+      "smoothing": [
+        32,
+        0,
+        0
+      ],
+      "wide_filters": {
+        "MLP_history": "mean3"
+      },
+      "filter_training": {},
+      "profile_filters": {
+        "ProfileExtraTrees": "center15",
+        "ProfileSplineRidge": "center15"
+      },
+      "offline_filters": {
+        "Author_PIKAN_medium": "center25"
+      },
+      "transfer_filter": "center31"
+    },
+    "XJTU_B5": {
+      "recipe": "compact_distilled",
+      "published_selection_sha256": "0ca3eb2a8ca40d8c1a385d2717117ee031a2b0ebf4d5681dc021b1e44948155c",
+      "weights_pct": {
+        "Offline_TrendKernel": 45,
+        "HistGB_physical": 23,
+        "NeuralFilter": 16,
+        "ExtraTrees_history": 16
+      },
+      "smoothing": "archive profile calibration",
+      "wide_filters": {
+        "HistGB_physical": "ema55",
+        "NeuralFilter": "mean3",
+        "ExtraTrees_history": "none"
+      },
+      "filter_training": {},
+      "profile_filters": {},
+      "offline_filters": {
+        "Offline_TrendKernel": "mean3"
+      }
+    },
+    "XJTU_B6": {
+      "recipe": "incumbent",
+      "published_selection_sha256": "aa31f5337b03aca33c334ee7d036766562beeecea550a3a51a2f13317733c560",
+      "weights_pct": {
+        "PhysicsKAN": 23,
+        "Author_PIKAN_medium": 52,
+        "Offline_HistGB_shallow": 25
+      },
+      "smoothing": null,
+      "wide_filters": {
+        "PhysicsKAN": "mean3"
+      },
+      "filter_training": {},
+      "profile_filters": {},
+      "offline_filters": {
+        "Author_PIKAN_medium": "center25",
+        "Offline_HistGB_shallow": "center25"
+      }
+    },
+    "TJU_B1": {
+      "recipe": "compact_oof",
+      "published_selection_sha256": "03281c361250abc3a1ab3e6d21271979f6eaf76bccc13fb88a7b208cb51cae9d",
+      "weights_pct": {
+        "PhysicsKAN": 55,
+        "ProfileSplineRidge": 15,
+        "CatBoost_raw": 12,
+        "CatBoost_history": 10,
+        "HistGB_physical": 8
+      },
+      "smoothing": [
+        32,
+        0,
+        0
+      ],
+      "wide_filters": {
+        "PhysicsKAN": "linear5",
+        "CatBoost_raw": "none",
+        "CatBoost_history": "linear5",
+        "HistGB_physical": "ema55"
+      },
+      "filter_training": {
+        "batch_size": 1024,
+        "max_batches": 8
+      },
+      "profile_filters": {
+        "ProfileSplineRidge": "center15"
+      }
+    },
+    "TJU_B2": {
+      "recipe": "blend_top_2",
+      "published_selection_sha256": "1124a88ae5230d912a39c93ea34f2d140b77d0845d72e4468f43048265a9f517",
+      "weights_pct": {
+        "ProfileExtraTrees": 51,
+        "ProfileCurveNeighbor3": 49
+      },
+      "filters": {
+        "ProfileExtraTrees": "ema55",
+        "ProfileCurveNeighbor3": "ema55"
+      }
+    },
+    "TJU_B3": {
+      "recipe": "selected",
+      "published_selection_sha256": "d30ea917d6a0d3302063de4c8efebe0518b67598c38567646c7781df7b533019",
+      "weights_pct": {
+        "ProfileSplineRidge": 53,
+        "RelativeAgeSpline": 4,
+        "ProfileCurveNeighbor1": 43
+      },
+      "filters": {
+        "ProfileSplineRidge": "ema55",
+        "RelativeAgeSpline": "center15",
+        "ProfileCurveNeighbor1": "center15"
+      }
+    },
+    "MIT": {
+      "recipe": "ExtraTrees_history",
+      "published_selection_sha256": "cc7e3221804a941c32429451665cdf4f7963c5f109af9b5a26b16a499b46cc36",
+      "weights_pct": {
+        "ExtraTrees_history": 100
+      },
+      "filters": {
+        "ExtraTrees_history": "center15"
+      }
+    },
+    "HUST": {
+      "recipe": "selected",
+      "published_selection_sha256": "692ad0f3cce2df33defbf6c80f50e19ec8f42481ab3919c7a750ed530621b818",
+      "weights_pct": {
+        "ProfileCatBoost": 29,
+        "ProfileExtraTrees": 14,
+        "ProfileCurveNeighbor3": 21,
+        "ProfileCurveNeighbor1": 15,
+        "ProfileSplineRidge": 21
+      },
+      "filters": {
+        "ProfileCatBoost": "center15",
+        "ProfileExtraTrees": "center15",
+        "ProfileCurveNeighbor3": "center15",
+        "ProfileCurveNeighbor1": "center15",
+        "ProfileSplineRidge": "ema55"
+      }
+    }
+  },
+  "yohannes": {
+    "configs": {
+      "Transformer": {
+        "model": "Transformer",
+        "lr": 0.002,
+        "window": 10,
+        "physics": 0.0,
+        "epochs": 135,
+        "batch": 512
+      }
+    },
+    "device": "cuda",
+    "torch_version": "2.11.0+cu128"
+  }
+}

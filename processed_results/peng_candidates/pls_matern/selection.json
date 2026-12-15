@@ -1,0 +1,232 @@
+{
+  "XJTU-2C": {
+    "baseline": {
+      "weights": {
+        "histgb_l31": 0.03,
+        "pi_rbf_trend": 0.08536,
+        "tabpfn_history": 0.5684976,
+        "tabpfn_raw": 0.1164,
+        "local_pls8": 0.1997424
+      },
+      "span": 8
+    },
+    "selected": {
+      "weights": {
+        "histgb_l31": 0.03,
+        "pi_rbf_trend": 0.08536,
+        "tabpfn_history": 0.5684976,
+        "tabpfn_raw": 0.1164,
+        "local_pls8": 0.1997424
+      },
+      "span": 8
+    }
+  },
+  "XJTU-3C": {
+    "baseline": {
+      "weights": {
+        "histgb_l7": 0.2593272,
+        "rbf_trend": 0.05016,
+        "tabpfn_history": 0.5265128,
+        "tabpfn_raw": 0.114,
+        "wang_60x3_data": 0.05
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "histgb_l7": 0.2593272,
+        "rbf_trend": 0.05016,
+        "tabpfn_history": 0.5265128,
+        "tabpfn_raw": 0.114,
+        "wang_60x3_data": 0.05
+      },
+      "span": 1
+    }
+  },
+  "XJTU-R2.5": {
+    "baseline": {
+      "weights": {
+        "spline_trend": 0.15626240929456875,
+        "tabm_history": 0.24551893637982383,
+        "tabpfn_history": 0.13669158872565884,
+        "transformer": 0.46152706559994855
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "spline_trend": 0.12670290834388537,
+        "tabm_history": 0.19907515462775002,
+        "transformer": 0.37422193702836465,
+        "pls_matern": 0.3
+      },
+      "span": 1
+    }
+  },
+  "XJTU-R3": {
+    "baseline": {
+      "weights": {
+        "rbf_raw": 0.18955866956948417,
+        "tabm_history": 0.28258132708110584,
+        "tabpfn_history": 0.4127604018197978,
+        "tabpfn_raw": 0.1150996015296122
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "rbf_raw": 0.18955866956948417,
+        "tabm_history": 0.28258132708110584,
+        "tabpfn_history": 0.4127604018197978,
+        "tabpfn_raw": 0.1150996015296122
+      },
+      "span": 1
+    }
+  },
+  "XJTU-RW": {
+    "baseline": {
+      "weights": {
+        "rbf_raw": 0.37584,
+        "ridge_0.1": 0.174,
+        "tabm_raw": 0.32016,
+        "tabpfn_history": 0.13
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "rbf_raw": 0.37584,
+        "ridge_0.1": 0.174,
+        "tabm_raw": 0.32016,
+        "tabpfn_history": 0.13
+      },
+      "span": 1
+    }
+  },
+  "XJTU-satellite": {
+    "baseline": {
+      "weights": {
+        "histgb_l7": 0.24759166511903521,
+        "lstm": 0.1948210675197351,
+        "tabm_raw": 0.26888526566029514,
+        "tabpfn_raw": 0.28870200170093463
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "histgb_l7": 0.24759166511903521,
+        "lstm": 0.1948210675197351,
+        "tabm_raw": 0.26888526566029514,
+        "tabpfn_raw": 0.28870200170093463
+      },
+      "span": 1
+    }
+  },
+  "TJU-1": {
+    "baseline": {
+      "weights": {
+        "catboost_d6": 0.23496,
+        "histgb_l31": 0.11,
+        "spline_trend": 0.1068,
+        "tabpfn_history": 0.1958,
+        "tabpfn_raw": 0.35244
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "catboost_d6": 0.23496,
+        "histgb_l31": 0.11,
+        "spline_trend": 0.1068,
+        "tabpfn_history": 0.1958,
+        "tabpfn_raw": 0.35244
+      },
+      "span": 1
+    }
+  },
+  "TJU-2": {
+    "baseline": {
+      "weights": {
+        "histgb_l7": 0.30140966999499363,
+        "pi_rbf_trend": 0.3576601579585207,
+        "tabm_history": 0.14926622101394002,
+        "tabpfn_history": 0.19166395103254577
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "histgb_l7": 0.32949319754227974,
+        "pi_rbf_trend": 0.3909847652903347,
+        "tabpfn_history": 0.20952203716738546,
+        "pls_matern": 0.07
+      },
+      "span": 1
+    }
+  },
+  "TJU-3": {
+    "baseline": {
+      "weights": {
+        "gru": 0.3173360655316083,
+        "kan": 0.13622201467013292,
+        "tabpfn_history": 0.26551241126759817,
+        "tabpfn_raw": 0.15966179241983694,
+        "transformer": 0.12126771611082365
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "gru": 0.3173360655316083,
+        "kan": 0.13622201467013292,
+        "tabpfn_history": 0.26551241126759817,
+        "tabpfn_raw": 0.15966179241983694,
+        "transformer": 0.12126771611082365
+      },
+      "span": 1
+    }
+  },
+  "HUST": {
+    "baseline": {
+      "weights": {
+        "spline_trend": 0.15535830913988713,
+        "tabm_history": 0.5349055422724721,
+        "tabpfn_history": 0.14727473675310213,
+        "tabpfn_raw": 0.16246141183453863
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "spline_trend": 0.15535830913988713,
+        "tabm_history": 0.5349055422724721,
+        "tabpfn_history": 0.14727473675310213,
+        "tabpfn_raw": 0.16246141183453863
+      },
+      "span": 1
+    }
+  },
+  "MIT": {
+    "baseline": {
+      "weights": {
+        "gru": 0.022565124328,
+        "histgb_trend": 0.00054815901,
+        "spline_trend": 0.061672151361,
+        "tabpfn_history": 0.326477837381,
+        "tabpfn_raw": 0.58873672792
+      },
+      "span": 1
+    },
+    "selected": {
+      "weights": {
+        "gru": 0.022565124328,
+        "histgb_trend": 0.00054815901,
+        "spline_trend": 0.061672151361,
+        "tabpfn_history": 0.326477837381,
+        "tabpfn_raw": 0.58873672792
+      },
+      "span": 1
+    }
+  }
+}

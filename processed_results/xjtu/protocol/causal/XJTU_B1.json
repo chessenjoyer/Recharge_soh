@@ -1,0 +1,119 @@
+{
+  "label": "XJTU_B1",
+  "track": "causal",
+  "development_cells": [
+    "XJTU data/2C_battery-1.csv",
+    "XJTU data/2C_battery-2.csv",
+    "XJTU data/2C_battery-3.csv",
+    "XJTU data/2C_battery-5.csv",
+    "XJTU data/2C_battery-6.csv",
+    "XJTU data/2C_battery-7.csv"
+  ],
+  "previous_sha256": "f09e227830366b67bc1e504fe4a553d5edfb03458fd6a35d39dc3de10ae58b4c",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "TransferRidge",
+    "TransferCatBoost",
+    "TransferExtraTrees",
+    "TransferChangeRidge"
+  ],
+  "choices": {
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 1.6072538994636019,
+      "validation_rmse": 0.7193700460343544,
+      "validation_mape": 0.6125012350517185
+    },
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 1.7936440023434173,
+      "validation_rmse": 0.8104766888156874,
+      "validation_mape": 0.6543544841168571
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 1.9848176884676247,
+      "validation_rmse": 0.9345013016588735,
+      "validation_mape": 0.6918517067550386
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 2.739759894073507,
+      "validation_rmse": 0.9871278198013039,
+      "validation_mape": 0.9502479702571818
+    }
+  },
+  "considered_subsets": 53,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.1119317065861523,
+      "validation_rmse": 0.5187006767610047,
+      "validation_mape": 0.42433117843725743,
+      "worst_fold_ratio": 1.1786307840593746,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.001095844322868,
+      "validation_rmse": 0.479072520115197,
+      "validation_mape": 0.3874261499910116,
+      "worst_fold_ratio": 1.0054792216143387,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.001095844322868,
+      "validation_rmse": 0.479072520115197,
+      "validation_mape": 0.3874261499910116,
+      "worst_fold_ratio": 1.0054792216143387,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.001095844322868,
+      "validation_rmse": 0.479072520115197,
+      "validation_mape": 0.3874261499910116,
+      "worst_fold_ratio": 1.0054792216143387,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.001095844322868,
+      "validation_rmse": 0.479072520115197,
+      "validation_mape": 0.3874261499910116,
+      "worst_fold_ratio": 1.0054792216143387,
+      "recipe": "best_single"
+    }
+  ]
+}

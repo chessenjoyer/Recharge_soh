@@ -1,0 +1,37 @@
+{
+  "HUST": {
+    "share": 0.0,
+    "weights": {
+      "histgb": 0.45570600000000006,
+      "kan": 0.03,
+      "lstm": 0.388194,
+      "ridge": 0.1261
+    }
+  },
+  "MIT": {
+    "share": 0.0,
+    "weights": {
+      "histgb": 0.5856,
+      "kan": 0.04,
+      "lstm": 0.3744
+    }
+  },
+  "TJU": {
+    "share": 0.2,
+    "weights": {
+      "age_spline_boost": 0.2,
+      "histgb": 0.6899200000000001,
+      "kan_24x2_data": 0.016000000000000004,
+      "ridge": 0.09408000000000001
+    }
+  },
+  "XJTU": {
+    "share": 0.2,
+    "weights": {
+      "age_spline_boost": 0.2,
+      "histgb": 0.4368000000000001,
+      "kan": 0.072,
+      "kan_pi": 0.29120000000000007
+    }
+  }
+}

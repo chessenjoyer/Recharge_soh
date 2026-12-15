@@ -1,0 +1,520 @@
+{
+  "validation_command": "python -m benchmarks.peng_charge_articles --stage validation --nested-epochs --attention-only --groups XJTU-3C XJTU-satellite --sources artifacts/article_sources --reference artifacts/soh_peng_full_20261201 --output artifacts/peng_cnn_nested_2groups/models --predictions artifacts/peng_cnn_nested_2groups/curves --device cuda",
+  "test_command": "python -m benchmarks.peng_charge_articles --stage test --nested-epochs --attention-only --groups XJTU-3C XJTU-satellite --sources artifacts/article_sources --reference artifacts/soh_peng_full_20261201 --output artifacts/peng_cnn_nested_2groups/models --predictions artifacts/peng_cnn_nested_2groups/curves --device cuda",
+  "gate": "Run the blend validation and freeze both weight recipes between the two commands.",
+  "frozen_blend_sha256_canonical_json": "30a091643ef86b31bb5a1034ce59f8677178455e06ed70d3aa1e802a7ede28ab",
+  "training_seed_oof": 0,
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_epochs": 200,
+  "patience": 12,
+  "folds": "Three outer GroupKFold splits. Three GroupKFold splits within each outer source.",
+  "selection": "Median of the three inner best battery-macro RMSE epochs for each outer refit. Median of three outer refit epochs for full development refit.",
+  "labelled_rows": "Inner training and validation use only labels in the original outer training context.",
+  "groups": {
+    "XJTU-3C": {
+      "refit_epochs": {
+        "cnn_cbam_transformer": 9,
+        "cnn_transformer": 6
+      },
+      "outer_folds": [
+        {
+          "context_sha256": "30d82c1f3df2956a49e4881350d690e5337c720acc34da39edb8621d63d9db2d",
+          "epochs": {
+            "cnn_cbam_transformer": 10,
+            "cnn_transformer": 6
+          },
+          "outer_fold": 0,
+          "train_cells": [
+            "3C_battery-1",
+            "3C_battery-10",
+            "3C_battery-12",
+            "3C_battery-13",
+            "3C_battery-2",
+            "3C_battery-3",
+            "3C_battery-6",
+            "3C_battery-7"
+          ],
+          "validation_cells": [
+            "3C_battery-11",
+            "3C_battery-15",
+            "3C_battery-5",
+            "3C_battery-9"
+          ],
+          "inner_folds": [
+            {
+              "inner_fold": 0,
+              "train_cells": [
+                "3C_battery-1",
+                "3C_battery-12",
+                "3C_battery-13",
+                "3C_battery-3",
+                "3C_battery-6"
+              ],
+              "validation_cells": [
+                "3C_battery-10",
+                "3C_battery-2",
+                "3C_battery-7"
+              ],
+              "train_rows": 1241,
+              "validation_rows": 719,
+              "epochs": {
+                "cnn_transformer": 6,
+                "cnn_cbam_transformer": 10
+              }
+            },
+            {
+              "inner_fold": 1,
+              "train_cells": [
+                "3C_battery-10",
+                "3C_battery-12",
+                "3C_battery-2",
+                "3C_battery-3",
+                "3C_battery-7"
+              ],
+              "validation_cells": [
+                "3C_battery-1",
+                "3C_battery-13",
+                "3C_battery-6"
+              ],
+              "train_rows": 1174,
+              "validation_rows": 786,
+              "epochs": {
+                "cnn_transformer": 4,
+                "cnn_cbam_transformer": 7
+              }
+            },
+            {
+              "inner_fold": 2,
+              "train_cells": [
+                "3C_battery-1",
+                "3C_battery-10",
+                "3C_battery-13",
+                "3C_battery-2",
+                "3C_battery-6",
+                "3C_battery-7"
+              ],
+              "validation_cells": [
+                "3C_battery-12",
+                "3C_battery-3"
+              ],
+              "train_rows": 1505,
+              "validation_rows": 455,
+              "epochs": {
+                "cnn_transformer": 30,
+                "cnn_cbam_transformer": 31
+              }
+            }
+          ]
+        },
+        {
+          "context_sha256": "010443d3197fdd933f4a55b1eb138ffbc33eabf456fad2fa3a6aa2033197464c",
+          "epochs": {
+            "cnn_cbam_transformer": 9,
+            "cnn_transformer": 9
+          },
+          "outer_fold": 1,
+          "train_cells": [
+            "3C_battery-1",
+            "3C_battery-11",
+            "3C_battery-12",
+            "3C_battery-15",
+            "3C_battery-2",
+            "3C_battery-5",
+            "3C_battery-6",
+            "3C_battery-9"
+          ],
+          "validation_cells": [
+            "3C_battery-10",
+            "3C_battery-13",
+            "3C_battery-3",
+            "3C_battery-7"
+          ],
+          "inner_folds": [
+            {
+              "inner_fold": 0,
+              "train_cells": [
+                "3C_battery-1",
+                "3C_battery-12",
+                "3C_battery-15",
+                "3C_battery-5",
+                "3C_battery-6"
+              ],
+              "validation_cells": [
+                "3C_battery-11",
+                "3C_battery-2",
+                "3C_battery-9"
+              ],
+              "train_rows": 1208,
+              "validation_rows": 666,
+              "epochs": {
+                "cnn_transformer": 5,
+                "cnn_cbam_transformer": 7
+              }
+            },
+            {
+              "inner_fold": 1,
+              "train_cells": [
+                "3C_battery-11",
+                "3C_battery-12",
+                "3C_battery-2",
+                "3C_battery-5",
+                "3C_battery-9"
+              ],
+              "validation_cells": [
+                "3C_battery-1",
+                "3C_battery-15",
+                "3C_battery-6"
+              ],
+              "train_rows": 1134,
+              "validation_rows": 740,
+              "epochs": {
+                "cnn_transformer": 13,
+                "cnn_cbam_transformer": 18
+              }
+            },
+            {
+              "inner_fold": 2,
+              "train_cells": [
+                "3C_battery-1",
+                "3C_battery-11",
+                "3C_battery-15",
+                "3C_battery-2",
+                "3C_battery-6",
+                "3C_battery-9"
+              ],
+              "validation_cells": [
+                "3C_battery-12",
+                "3C_battery-5"
+              ],
+              "train_rows": 1406,
+              "validation_rows": 468,
+              "epochs": {
+                "cnn_transformer": 9,
+                "cnn_cbam_transformer": 9
+              }
+            }
+          ]
+        },
+        {
+          "context_sha256": "128ebdd7706ae61ea5751906dc36b389b04e63d2c51a94bb122c7c87943bab90",
+          "epochs": {
+            "cnn_cbam_transformer": 6,
+            "cnn_transformer": 5
+          },
+          "outer_fold": 2,
+          "train_cells": [
+            "3C_battery-10",
+            "3C_battery-11",
+            "3C_battery-13",
+            "3C_battery-15",
+            "3C_battery-3",
+            "3C_battery-5",
+            "3C_battery-7",
+            "3C_battery-9"
+          ],
+          "validation_cells": [
+            "3C_battery-1",
+            "3C_battery-12",
+            "3C_battery-2",
+            "3C_battery-6"
+          ],
+          "inner_folds": [
+            {
+              "inner_fold": 0,
+              "train_cells": [
+                "3C_battery-10",
+                "3C_battery-13",
+                "3C_battery-15",
+                "3C_battery-5",
+                "3C_battery-7"
+              ],
+              "validation_cells": [
+                "3C_battery-11",
+                "3C_battery-3",
+                "3C_battery-9"
+              ],
+              "train_rows": 1084,
+              "validation_rows": 658,
+              "epochs": {
+                "cnn_transformer": 5,
+                "cnn_cbam_transformer": 6
+              }
+            },
+            {
+              "inner_fold": 1,
+              "train_cells": [
+                "3C_battery-11",
+                "3C_battery-13",
+                "3C_battery-3",
+                "3C_battery-5",
+                "3C_battery-9"
+              ],
+              "validation_cells": [
+                "3C_battery-10",
+                "3C_battery-15",
+                "3C_battery-7"
+              ],
+              "train_rows": 1138,
+              "validation_rows": 604,
+              "epochs": {
+                "cnn_transformer": 16,
+                "cnn_cbam_transformer": 16
+              }
+            },
+            {
+              "inner_fold": 2,
+              "train_cells": [
+                "3C_battery-10",
+                "3C_battery-11",
+                "3C_battery-15",
+                "3C_battery-3",
+                "3C_battery-7",
+                "3C_battery-9"
+              ],
+              "validation_cells": [
+                "3C_battery-13",
+                "3C_battery-5"
+              ],
+              "train_rows": 1262,
+              "validation_rows": 480,
+              "epochs": {
+                "cnn_transformer": 2,
+                "cnn_cbam_transformer": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "XJTU-satellite": {
+      "refit_epochs": {
+        "cnn_cbam_transformer": 8,
+        "cnn_transformer": 27
+      },
+      "outer_folds": [
+        {
+          "context_sha256": "9999fee0649562f89d8f1f3c406647bed70b27099180396580f68b15ef2469a3",
+          "epochs": {
+            "cnn_cbam_transformer": 8,
+            "cnn_transformer": 7
+          },
+          "outer_fold": 0,
+          "train_cells": [
+            "Sim_satellite_battery-1",
+            "Sim_satellite_battery-2",
+            "Sim_satellite_battery-5",
+            "Sim_satellite_battery-6"
+          ],
+          "validation_cells": [
+            "Sim_satellite_battery-3",
+            "Sim_satellite_battery-7"
+          ],
+          "inner_folds": [
+            {
+              "inner_fold": 0,
+              "train_cells": [
+                "Sim_satellite_battery-2",
+                "Sim_satellite_battery-5"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-1",
+                "Sim_satellite_battery-6"
+              ],
+              "train_rows": 1130,
+              "validation_rows": 918,
+              "epochs": {
+                "cnn_transformer": 13,
+                "cnn_cbam_transformer": 16
+              }
+            },
+            {
+              "inner_fold": 1,
+              "train_cells": [
+                "Sim_satellite_battery-1",
+                "Sim_satellite_battery-2",
+                "Sim_satellite_battery-6"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-5"
+              ],
+              "train_rows": 1476,
+              "validation_rows": 572,
+              "epochs": {
+                "cnn_transformer": 7,
+                "cnn_cbam_transformer": 8
+              }
+            },
+            {
+              "inner_fold": 2,
+              "train_cells": [
+                "Sim_satellite_battery-1",
+                "Sim_satellite_battery-5",
+                "Sim_satellite_battery-6"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-2"
+              ],
+              "train_rows": 1490,
+              "validation_rows": 558,
+              "epochs": {
+                "cnn_transformer": 2,
+                "cnn_cbam_transformer": 3
+              }
+            }
+          ]
+        },
+        {
+          "context_sha256": "ef537bf59b4a89b7fb1d6cc6f0ed0ea3cdba108047ea8b571a55ba5d442ec53e",
+          "epochs": {
+            "cnn_cbam_transformer": 37,
+            "cnn_transformer": 29
+          },
+          "outer_fold": 1,
+          "train_cells": [
+            "Sim_satellite_battery-1",
+            "Sim_satellite_battery-3",
+            "Sim_satellite_battery-5",
+            "Sim_satellite_battery-7"
+          ],
+          "validation_cells": [
+            "Sim_satellite_battery-2",
+            "Sim_satellite_battery-6"
+          ],
+          "inner_folds": [
+            {
+              "inner_fold": 0,
+              "train_cells": [
+                "Sim_satellite_battery-3",
+                "Sim_satellite_battery-5"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-1",
+                "Sim_satellite_battery-7"
+              ],
+              "train_rows": 1122,
+              "validation_rows": 926,
+              "epochs": {
+                "cnn_transformer": 61,
+                "cnn_cbam_transformer": 61
+              }
+            },
+            {
+              "inner_fold": 1,
+              "train_cells": [
+                "Sim_satellite_battery-1",
+                "Sim_satellite_battery-3",
+                "Sim_satellite_battery-7"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-5"
+              ],
+              "train_rows": 1383,
+              "validation_rows": 665,
+              "epochs": {
+                "cnn_transformer": 7,
+                "cnn_cbam_transformer": 3
+              }
+            },
+            {
+              "inner_fold": 2,
+              "train_cells": [
+                "Sim_satellite_battery-1",
+                "Sim_satellite_battery-5",
+                "Sim_satellite_battery-7"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-3"
+              ],
+              "train_rows": 1591,
+              "validation_rows": 457,
+              "epochs": {
+                "cnn_transformer": 29,
+                "cnn_cbam_transformer": 37
+              }
+            }
+          ]
+        },
+        {
+          "context_sha256": "ed37a04fb3a7642533eb809f21785fb8c84c76916d697590fe1e74d2e9f2dc55",
+          "epochs": {
+            "cnn_cbam_transformer": 6,
+            "cnn_transformer": 27
+          },
+          "outer_fold": 2,
+          "train_cells": [
+            "Sim_satellite_battery-2",
+            "Sim_satellite_battery-3",
+            "Sim_satellite_battery-6",
+            "Sim_satellite_battery-7"
+          ],
+          "validation_cells": [
+            "Sim_satellite_battery-1",
+            "Sim_satellite_battery-5"
+          ],
+          "inner_folds": [
+            {
+              "inner_fold": 0,
+              "train_cells": [
+                "Sim_satellite_battery-3",
+                "Sim_satellite_battery-6"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-2",
+                "Sim_satellite_battery-7"
+              ],
+              "train_rows": 1007,
+              "validation_rows": 1041,
+              "epochs": {
+                "cnn_transformer": 4,
+                "cnn_cbam_transformer": 6
+              }
+            },
+            {
+              "inner_fold": 1,
+              "train_cells": [
+                "Sim_satellite_battery-2",
+                "Sim_satellite_battery-3",
+                "Sim_satellite_battery-7"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-6"
+              ],
+              "train_rows": 1492,
+              "validation_rows": 556,
+              "epochs": {
+                "cnn_transformer": 27,
+                "cnn_cbam_transformer": 6
+              }
+            },
+            {
+              "inner_fold": 2,
+              "train_cells": [
+                "Sim_satellite_battery-2",
+                "Sim_satellite_battery-6",
+                "Sim_satellite_battery-7"
+              ],
+              "validation_cells": [
+                "Sim_satellite_battery-3"
+              ],
+              "train_rows": 1597,
+              "validation_rows": 451,
+              "epochs": {
+                "cnn_transformer": 34,
+                "cnn_cbam_transformer": 32
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "torch_version": "2.11.0+cu128"
+}

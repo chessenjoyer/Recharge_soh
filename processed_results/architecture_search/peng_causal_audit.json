@@ -1,0 +1,9 @@
+{
+  "units": 11,
+  "test_batteries": 82,
+  "test_rows": 68119,
+  "prefix_checks_two_views": 246,
+  "heldout_seed_metrics_checked": 165,
+  "maximum_prediction_difference_between_full_runs": 0.0,
+  "maximum_metric_recalculation_error": 8.881784197001252e-16
+}

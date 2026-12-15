@@ -1,0 +1,41 @@
+{
+  "max_models": 5,
+  "folds": {
+    "XJTU data/R3_battery-1.csv": 1,
+    "XJTU data/R3_battery-2.csv": 2,
+    "XJTU data/R3_battery-3.csv": 3,
+    "XJTU data/R3_battery-5.csv": 2,
+    "XJTU data/R3_battery-6.csv": 3,
+    "XJTU data/R3_battery-7.csv": 1
+  },
+  "input_history": "full_record",
+  "selection_target": "measured_oof",
+  "calibration": null,
+  "smoothing": [
+    32,
+    0,
+    0
+  ],
+  "source_locks": {
+    "full_history_profiles/XJTU_B4/selection.json": "4f7115cf9f7e624b0875f89035895b7924e8e10ebeabccfb2cd9ee59f20f8a97",
+    "xjtu_batch_improvement/retrospective/XJTU_B4/selection.json": "da852ce6ef22a1c7189e9f3a78b3ae1be8e7839b2e6e1445523df79fffef8e0b",
+    "xjtu_transfer_physics/retrospective/XJTU_B4/selection.json": "6992657c8fab2dfea49ac1a6578c1510bb6e4d71d03926aeea31a80924250a43"
+  },
+  "subsets": [
+    {
+      "validation_cost": 0.9127101037923113,
+      "validation_rmse": 0.5264036521919999,
+      "validation_mape": 0.4657304324393094,
+      "worst_fold_ratio": 1.2765657212721564,
+      "weights_pct": {
+        "MLP_history": 46,
+        "ProfileSplineRidge": 19,
+        "Author_PIKAN_medium": 7,
+        "ProfileExtraTrees": 19,
+        "TransferRidge": 9
+      },
+      "model_count": 5,
+      "recipe": "compact_oof"
+    }
+  ]
+}

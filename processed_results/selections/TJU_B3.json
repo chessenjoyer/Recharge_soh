@@ -1,0 +1,134 @@
+{
+  "label": "TJU_B3",
+  "development_cells": [
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_1-#1.csv",
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_1-#2.csv",
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_1-#3.csv",
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_2-#1.csv",
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_2-#3.csv",
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_4-#1.csv",
+    "TJU data/Dataset_3_NCM_NCA_battery/CY25-05_4-#2.csv"
+  ],
+  "prior_sha256": "12a99e0c6b68bb7151f589faca58171f5dafd1806edad83b83a0b75931c6fa1c",
+  "n_subsets": 695,
+  "snapshots": [
+    70,
+    95,
+    120
+  ],
+  "candidate_names": [
+    "CatBoost_raw",
+    "CatBoost_history",
+    "HistGB_physical",
+    "Ridge_charge",
+    "PhysicsKAN",
+    "NeuralFilter",
+    "PhysicalFilter_no_recovery",
+    "PhysicalFilter",
+    "ExtraTrees_history",
+    "MLP_history",
+    "PIKAN_Medium_retrained",
+    "PIKAN_Opt_retrained",
+    "PIKAN_Opt_soft_age"
+  ],
+  "soft_opt": {
+    "snapshot": "120",
+    "filter": "mean3",
+    "cost": 1.6346949735408383,
+    "rmse_pp": 0.7776951302540474,
+    "mape_pct": 0.8066291200995317
+  },
+  "diagnostic_snapshots": {},
+  "subsets": [
+    {
+      "model_set": "HistGB_physical + NeuralFilter + ExtraTrees_history + PIKAN_Medium_retrained + PIKAN_Opt_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 3,
+        "NeuralFilter": 70,
+        "ExtraTrees_history": 8,
+        "PIKAN_Medium_retrained": 18,
+        "PIKAN_Opt_retrained": 1
+      },
+      "validation_cost": 0.9941826499070272,
+      "validation_rmse": 0.488845485126727,
+      "validation_mape": 0.546021566598941,
+      "worst_fold_ratio": 1.120228803941201,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "HistGB_physical + NeuralFilter + ExtraTrees_history + PIKAN_Medium_retrained + PIKAN_Opt_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 3,
+        "NeuralFilter": 70,
+        "ExtraTrees_history": 8,
+        "PIKAN_Medium_retrained": 18,
+        "PIKAN_Opt_retrained": 1
+      },
+      "validation_cost": 0.9941826499070272,
+      "validation_rmse": 0.488845485126727,
+      "validation_mape": 0.546021566598941,
+      "worst_fold_ratio": 1.120228803941201,
+      "continuous_converged": null,
+      "recipe": "best_grouped"
+    },
+    {
+      "model_set": "HistGB_physical + NeuralFilter + ExtraTrees_history + PIKAN_Medium_retrained + PIKAN_Opt_soft_age",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 2,
+        "NeuralFilter": 71,
+        "ExtraTrees_history": 7,
+        "PIKAN_Medium_retrained": 19,
+        "PIKAN_Opt_soft_age": 1
+      },
+      "validation_cost": 0.9950152935233114,
+      "validation_rmse": 0.4894266784771824,
+      "validation_mape": 0.5461417865467587,
+      "worst_fold_ratio": 1.1198614606737962,
+      "continuous_converged": true,
+      "recipe": "best_with_soft_opt"
+    },
+    {
+      "model_set": "HistGB_physical + NeuralFilter + ExtraTrees_history + PIKAN_Medium_retrained + PIKAN_Opt_retrained",
+      "model_count": 5,
+      "weights_pct": {
+        "HistGB_physical": 3,
+        "NeuralFilter": 70,
+        "ExtraTrees_history": 8,
+        "PIKAN_Medium_retrained": 18,
+        "PIKAN_Opt_retrained": 1
+      },
+      "validation_cost": 0.9941826499070272,
+      "validation_rmse": 0.488845485126727,
+      "validation_mape": 0.546021566598941,
+      "worst_fold_ratio": 1.120228803941201,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PIKAN_Opt_retrained",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_retrained": 100
+      },
+      "validation_cost": 1.3204586500026103,
+      "validation_rmse": 0.6099789871046503,
+      "validation_mape": 0.6511483677302,
+      "worst_fold_ratio": 1.8473399794591592,
+      "recipe": "previous_opt"
+    },
+    {
+      "model_set": "PIKAN_Opt_soft_age",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_soft_age": 100
+      },
+      "validation_cost": 1.6346949735408387,
+      "validation_rmse": 0.7776951302540474,
+      "validation_mape": 0.806629120099531,
+      "worst_fold_ratio": 2.111128325820954,
+      "recipe": "soft_opt"
+    }
+  ]
+}

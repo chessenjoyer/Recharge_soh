@@ -1,0 +1,7 @@
+window,rows,target_matching_runs,max_abs_forecast_diff,replay_matches
+0 %- 100% Window Selected,1190,0,,False
+20 %- 80% Window Selected,1200,0,,False
+25 %- 75% Window Selected,1202,10,0.23474007844924927,False
+30 %- 70% Window Selected,1202,10,1.1920928955078125e-07,True
+40 %- 60% Window Selected,1197,0,,False
+PS-BO Window Selected,1199,0,,False

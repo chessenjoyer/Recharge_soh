@@ -1,0 +1,225 @@
+{
+  "controls": [
+    "catboost",
+    "exposure_unconstrained",
+    "filter_catboost",
+    "filter_data",
+    "gru_no_physics",
+    "histgb",
+    "mlp",
+    "rbf_trend",
+    "ridge",
+    "tabpfn",
+    "transformer_no_physics"
+  ],
+  "deployment": {
+    "XJTU-2C": "release",
+    "XJTU-3C": "release",
+    "XJTU-R2.5": "release",
+    "XJTU-R3": "mixed",
+    "XJTU-RW": "release",
+    "XJTU-satellite": "release"
+  },
+  "groups": {
+    "XJTU-2C": {
+      "control": {
+        "mlp": 0.24,
+        "tabpfn": 0.58,
+        "transformer_no_physics": 0.18
+      },
+      "mixed": {
+        "exposure_without_recovery": 0.02,
+        "liu_pikan_small": 0.08,
+        "mlp": 0.16,
+        "pi_transformer": 0.23,
+        "tabpfn": 0.51
+      },
+      "physics": {
+        "exposure_without_recovery": 0.07,
+        "filter_recovery": 0.47,
+        "pi_rbf_trend": 0.09,
+        "pi_transformer": 0.37
+      },
+      "shared": {
+        "filter_catboost": 0.13,
+        "mlp": 0.18,
+        "rbf_trend": 0.07,
+        "tabpfn": 0.48,
+        "wang_pinn4soh": 0.14
+      },
+      "single": {
+        "tabpfn": 1.0
+      }
+    },
+    "XJTU-3C": {
+      "control": {
+        "catboost": 0.38,
+        "exposure_unconstrained": 0.06,
+        "histgb": 0.06,
+        "rbf_trend": 0.04,
+        "tabpfn": 0.46
+      },
+      "mixed": {
+        "catboost": 0.33,
+        "exposure_unconstrained": 0.03,
+        "liu_pikan_small": 0.13,
+        "rbf_trend": 0.04,
+        "tabpfn": 0.47
+      },
+      "physics": {
+        "filter_physics": 0.66,
+        "liu_pikan_small": 0.1,
+        "pi_rbf_trend": 0.09,
+        "pi_transformer": 0.15
+      },
+      "shared": {
+        "filter_catboost": 0.13,
+        "mlp": 0.18,
+        "rbf_trend": 0.07,
+        "tabpfn": 0.48,
+        "wang_pinn4soh": 0.14
+      },
+      "single": {
+        "tabpfn": 1.0
+      }
+    },
+    "XJTU-R2.5": {
+      "control": {
+        "mlp": 0.5,
+        "rbf_trend": 0.5
+      },
+      "mixed": {
+        "mlp": 0.5,
+        "rbf_trend": 0.5
+      },
+      "physics": {
+        "pi_rbf_trend": 1.0
+      },
+      "shared": {
+        "filter_catboost": 0.13,
+        "mlp": 0.18,
+        "rbf_trend": 0.07,
+        "tabpfn": 0.48,
+        "wang_pinn4soh": 0.14
+      },
+      "single": {
+        "mlp": 1.0
+      }
+    },
+    "XJTU-R3": {
+      "control": {
+        "mlp": 0.31,
+        "rbf_trend": 0.43,
+        "tabpfn": 0.26
+      },
+      "mixed": {
+        "mlp": 0.33,
+        "pi_rbf_trend": 0.48,
+        "tabpfn": 0.19
+      },
+      "physics": {
+        "exposure_without_recovery": 0.02,
+        "liu_pikan_medium": 0.14,
+        "pi_rbf_trend": 0.84
+      },
+      "shared": {
+        "filter_catboost": 0.13,
+        "mlp": 0.18,
+        "rbf_trend": 0.07,
+        "tabpfn": 0.48,
+        "wang_pinn4soh": 0.14
+      },
+      "single": {
+        "pi_rbf_trend": 1.0
+      }
+    },
+    "XJTU-RW": {
+      "control": {
+        "catboost": 0.33,
+        "tabpfn": 0.67
+      },
+      "mixed": {
+        "catboost": 0.22,
+        "exposure_without_recovery": 0.01,
+        "histgb": 0.03,
+        "tabpfn": 0.68,
+        "zhao_pgkan": 0.06
+      },
+      "physics": {
+        "exposure_without_recovery": 0.04,
+        "filter_recovery": 0.72,
+        "pi_transformer": 0.2,
+        "zhao_pgkan": 0.04
+      },
+      "shared": {
+        "filter_catboost": 0.13,
+        "mlp": 0.18,
+        "rbf_trend": 0.07,
+        "tabpfn": 0.48,
+        "wang_pinn4soh": 0.14
+      },
+      "single": {
+        "tabpfn": 1.0
+      }
+    },
+    "XJTU-satellite": {
+      "control": {
+        "mlp": 0.02,
+        "rbf_trend": 0.31,
+        "tabpfn": 0.67
+      },
+      "mixed": {
+        "liu_pikan_small": 0.02,
+        "mlp": 0.01,
+        "pi_rbf_trend": 0.37,
+        "tabpfn": 0.37,
+        "wang_pinn4soh": 0.23
+      },
+      "physics": {
+        "liu_pikan_small": 0.02,
+        "pi_rbf_trend": 0.7,
+        "wang_pinn4soh": 0.28
+      },
+      "shared": {
+        "filter_catboost": 0.13,
+        "mlp": 0.18,
+        "rbf_trend": 0.07,
+        "tabpfn": 0.48,
+        "wang_pinn4soh": 0.14
+      },
+      "single": {
+        "tabpfn": 1.0
+      }
+    }
+  },
+  "max_components": 5,
+  "percent_step": 1,
+  "physics": [
+    "exposure_damage",
+    "exposure_without_recovery",
+    "filter_physics",
+    "filter_recovery",
+    "liu_pikan_medium",
+    "liu_pikan_opt",
+    "liu_pikan_paired",
+    "liu_pikan_small",
+    "liu_pinn_opt",
+    "neural_exposure",
+    "pi_rbf_trend",
+    "pi_transformer",
+    "sc_pinn_gru",
+    "wang_pinn4soh",
+    "yohannes_pi_ekan",
+    "zhao_pgkan"
+  ],
+  "scope": "All base models pooled across six XJTU regimes. Per-regime weights except shared.",
+  "test_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "validation_seed": 42,
+  "validation_sha256": "a98b27bdb25cdabad938115826d4ee81e082486b6b1bab8c4742815cc9838e49"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "unit": "XJTU-2C",
+    "weights": {
+      "catboost_d6": 0.10142622438007642,
+      "pi_rbf_trend": 0.13283146022603212,
+      "tabpfn_history": 0.42918656655769605,
+      "tabpfn_raw": 0.18655574883619544,
+      "krr_local": 0.15
+    },
+    "span": 5,
+    "source_objective": 1.0
+  },
+  {
+    "unit": "XJTU-3C",
+    "weights": {
+      "histgb_l7": 0.20386817766649445,
+      "rbf_trend": 0.04282505162016546,
+      "tabpfn_history": 0.39875706511539133,
+      "tabpfn_raw": 0.13843358170784104,
+      "wang_60x3_data": 0.2161161238901076
+    },
+    "span": 1,
+    "source_objective": 1.0
+  }
+]

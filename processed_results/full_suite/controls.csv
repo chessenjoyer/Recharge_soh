@@ -1,0 +1,8 @@
+control,rows,max_rmse_change_pp,max_mape_change_pct,reproduced_within_1e_6,reference
+scaler,44,0.0,0.0,True,architecture_search/mode_ablation.csv
+original,110,0.0,0.0,True,architecture_search/peng_pipeline_online_by_seed.csv
+causal,55,0.0,0.0,True,architecture_search/peng_causal_by_seed.csv
+penalty,110,0.0,0.0,True,architecture_search/peng_causal_physics_by_seed.csv
+views,220,0.0,0.0,True,architecture_search/peng_tabpfn_views_by_seed.csv
+liu,11,2.7755575615628914e-16,2.220446049250313e-16,True,full_refit/liu.csv
+yohannes,20,0.0,0.0,True,full_refit/yohannes.csv

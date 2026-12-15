@@ -1,0 +1,119 @@
+{
+  "label": "XJTU_B3",
+  "track": "causal",
+  "development_cells": [
+    "XJTU data/R2.5_battery-1.csv",
+    "XJTU data/R2.5_battery-2.csv",
+    "XJTU data/R2.5_battery-3.csv",
+    "XJTU data/R2.5_battery-5.csv",
+    "XJTU data/R2.5_battery-6.csv",
+    "XJTU data/R2.5_battery-7.csv"
+  ],
+  "previous_sha256": "8966d25243085df85570cfa317a32459f0f70b0e6f97bb3c7bf1ca80fdd71863",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "TransferCatBoost",
+    "TransferExtraTrees",
+    "TransferChangeRidge",
+    "TransferRidge"
+  ],
+  "choices": {
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 1.84207664063251,
+      "validation_rmse": 1.3559292478431477,
+      "validation_mape": 1.1066994867911122
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "none",
+      "validation_cost": 2.0414915523006085,
+      "validation_rmse": 1.491478599632052,
+      "validation_mape": 1.193644197128343
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 2.07439477822802,
+      "validation_rmse": 1.4655905349181164,
+      "validation_mape": 1.1973497137454259
+    },
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 2.171807507000235,
+      "validation_rmse": 1.4958626286887098,
+      "validation_mape": 1.2797093198005995
+    }
+  },
+  "considered_subsets": 54,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.0195364482288176,
+      "validation_rmse": 0.7582496482087164,
+      "validation_mape": 0.6664182640569644,
+      "worst_fold_ratio": 1.0328381071188808,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000002,
+      "validation_rmse": 0.7471639838885913,
+      "validation_mape": 0.6557872745758084,
+      "worst_fold_ratio": 1.0000000000000004,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000002,
+      "validation_rmse": 0.7471639838885913,
+      "validation_mape": 0.6557872745758084,
+      "worst_fold_ratio": 1.0000000000000004,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000002,
+      "validation_rmse": 0.7471639838885913,
+      "validation_mape": 0.6557872745758084,
+      "worst_fold_ratio": 1.0000000000000004,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0000000000000002,
+      "validation_rmse": 0.7471639838885913,
+      "validation_mape": 0.6557872745758084,
+      "worst_fold_ratio": 1.0000000000000004,
+      "recipe": "best_single"
+    }
+  ]
+}

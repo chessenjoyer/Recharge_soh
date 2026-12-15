@@ -1,0 +1,335 @@
+{
+  "peng_roster_sha256": "20b4b217c27f259ea50616263d23807497b60005dcf3070c2d5a595f49125af1",
+  "cells": {
+    "2C_battery-1": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-1.mat",
+      "crc32": 3760458052,
+      "wang_sha256": "03c9650af431fa33f4460b40c5b405a8f66883320c5074797841712b35762906"
+    },
+    "2C_battery-2": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-2.mat",
+      "crc32": 3813448274,
+      "wang_sha256": "237763560c8d1cb1ed107fb8da709fe00039cacbd0cad86f8a3574c7d956d1ce"
+    },
+    "2C_battery-3": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-3.mat",
+      "crc32": 3698964963,
+      "wang_sha256": "445645dd74590d9f5803e728603e9cbfef8748b6d42fbf844b63ba2fbabe171a"
+    },
+    "2C_battery-4": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-4.mat",
+      "crc32": 972419708,
+      "wang_sha256": "d716a9c37172285fba15357a34f061229ae64966169af2f390e937ee914bf81d"
+    },
+    "2C_battery-5": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-5.mat",
+      "crc32": 3087356497,
+      "wang_sha256": "b68db594771f3f685570494da0831a9f7ab84a7d786fc93bdea61157197c62d3"
+    },
+    "2C_battery-6": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-6.mat",
+      "crc32": 2885492295,
+      "wang_sha256": "76d98970ce925e2a97da8a716e6c3dfffb705ec41b899c2252f4c9db0a23cd27"
+    },
+    "2C_battery-7": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-7.mat",
+      "crc32": 4174074841,
+      "wang_sha256": "dcd8385013c03ea8c37f227a569a30fc2cc9c5189311572b11ca196ca1591753"
+    },
+    "2C_battery-8": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-1/2C_battery-8.mat",
+      "crc32": 4016727836,
+      "wang_sha256": "76f37a24be04a6e23c179a1882bff2f46be29cc767010a85cfb0087bf0ab9c30"
+    },
+    "3C_battery-1": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-1.mat",
+      "crc32": 4153057615,
+      "wang_sha256": "aed8165d1996777d6bd4d5e241ff89f97631db0be305f58a65866c2bfc310a4e"
+    },
+    "3C_battery-10": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-10.mat",
+      "crc32": 1555564626,
+      "wang_sha256": "2a46cd1e38b9c80ea542d72bbf54580bb9bee7541881278965f6f9861d030eed"
+    },
+    "3C_battery-11": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-11.mat",
+      "crc32": 241200846,
+      "wang_sha256": "d2d814cfc63647c18e55ce7614504708375b6c83e3493b84fec08db3759a1e27"
+    },
+    "3C_battery-12": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-12.mat",
+      "crc32": 3156779215,
+      "wang_sha256": "81f5aaca7c1adf1b271c4f3ef8e54862840712de204fc3c7a4bc361832a06c32"
+    },
+    "3C_battery-13": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-13.mat",
+      "crc32": 1344783920,
+      "wang_sha256": "737cbcdee43866daa7a0cf552f409299bbfa5b3bf250daf58095bf22b8c275f6"
+    },
+    "3C_battery-14": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-14.mat",
+      "crc32": 470240796,
+      "wang_sha256": "4fe7d9989383d66b7092beb42cef7dced013574f5967b94002db0108ed0d8cf8"
+    },
+    "3C_battery-15": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-15.mat",
+      "crc32": 4171999607,
+      "wang_sha256": "5b92457851cc2dee3afccea4928538128c67ae62d712bf1bd1597cc096b15db9"
+    },
+    "3C_battery-2": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-2.mat",
+      "crc32": 2664376939,
+      "wang_sha256": "96aec5f9035616c3a317920a99bafc9839d6f2e3d6b3050908cd5d5abf54f852"
+    },
+    "3C_battery-3": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-3.mat",
+      "crc32": 2975697889,
+      "wang_sha256": "d639f3a418802090194594b0574bad8de00a049d88962bfec973774fd681f5b8"
+    },
+    "3C_battery-4": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-4.mat",
+      "crc32": 3991739598,
+      "wang_sha256": "edfac29debe83b2d99e8e2f7a7c84669ebf3198ecf7ee34f2176e400b5398019"
+    },
+    "3C_battery-5": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-5.mat",
+      "crc32": 241899399,
+      "wang_sha256": "74e32a4aacab3a5d9bc3b63fa09f1cf31a07cbd38fc65a9dec276c4037e5e3f5"
+    },
+    "3C_battery-6": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-6.mat",
+      "crc32": 763167371,
+      "wang_sha256": "eff95f58d0253fa58a5accddeee009794e06d7d296a0ea9e2afe53735a4f5e17"
+    },
+    "3C_battery-7": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-7.mat",
+      "crc32": 1079341711,
+      "wang_sha256": "b4a1fa74b9b40c392be1f65195a1ea71000ddebbca142bf65305bc8cabca0374"
+    },
+    "3C_battery-8": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-8.mat",
+      "crc32": 4246308106,
+      "wang_sha256": "eb073f97fdb7171bb57c615e7eade1277e8d8165d6ec89f5400c95d9ce80368f"
+    },
+    "3C_battery-9": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-2/3C_battery-9.mat",
+      "crc32": 3154334182,
+      "wang_sha256": "3224980c0c4a491af607ee60effa309ad0c2e66bd1c3ee6102c874f6d49f89ca"
+    },
+    "R2.5_battery-1": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-1.mat",
+      "crc32": 2726124171,
+      "wang_sha256": "ebc6e781e5b8778ca696869dd3317ba27727428a5d4abb538e69e4530fe3d55a"
+    },
+    "R2.5_battery-2": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-2.mat",
+      "crc32": 457401878,
+      "wang_sha256": "e2a041d3f358e929ba61e5d01c7544b6c395dfc70ed8927a0002b62f889c1efa"
+    },
+    "R2.5_battery-3": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-3.mat",
+      "crc32": 4105273909,
+      "wang_sha256": "63b738ed69bef77b464335749f9194c0223130bfa1e3c2cb161124dd65ea50e3"
+    },
+    "R2.5_battery-4": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-4.mat",
+      "crc32": 595712024,
+      "wang_sha256": "e2d735cbd7ef6e6ee9d5ad04de3f792445fb57573164cbf9bb0d1837ffb26d31"
+    },
+    "R2.5_battery-5": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-5.mat",
+      "crc32": 1227341981,
+      "wang_sha256": "1d9b174249067870ffe252b602a33d52bb54a1675cf32050b5fdf4b089f33f63"
+    },
+    "R2.5_battery-6": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-6.mat",
+      "crc32": 1408316595,
+      "wang_sha256": "ecd913a64d3cd5811b18222fc70d8cf46fb3083477d098669e24d5930406501f"
+    },
+    "R2.5_battery-7": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-7.mat",
+      "crc32": 2917286805,
+      "wang_sha256": "a1e60f906bbff87817872e4e69bc6f33ea3d59c6f7df1b50b1a05d739e1d29ac"
+    },
+    "R2.5_battery-8": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-3/R2.5_battery-8.mat",
+      "crc32": 302317141,
+      "wang_sha256": "d8251561568e2f0af7e9d98a859885f0defdd8758be3af5bd005d3f607708355"
+    },
+    "R3_battery-1": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-1.mat",
+      "crc32": 1968669701,
+      "wang_sha256": "e4d76272938f45214bd1fc242697895a62fff529d6080bfd02b8af595b64a1ac"
+    },
+    "R3_battery-2": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-2.mat",
+      "crc32": 2135809234,
+      "wang_sha256": "57d263dcbab60e23db7c1aadb46ef478eb7f93d36b792e1d95c8f653415624ef"
+    },
+    "R3_battery-3": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-3.mat",
+      "crc32": 271909081,
+      "wang_sha256": "093a34a573ddbaf4992eca68bb53850f57de06c645aed4ec03fefe83c0c92c77"
+    },
+    "R3_battery-4": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-4.mat",
+      "crc32": 1091077783,
+      "wang_sha256": "99f6783755db160086e31b38496f17b7da37495ed5cd42bdd89a6b00e001925a"
+    },
+    "R3_battery-5": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-5.mat",
+      "crc32": 1016007974,
+      "wang_sha256": "4a9f16525462f0e3907b1630b2f9d344b685ddaae8e1209e1408599a0f05e2ab"
+    },
+    "R3_battery-6": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-6.mat",
+      "crc32": 3072441824,
+      "wang_sha256": "27b04a68d17c0cf9a4aed069adc42eb81c44e410bb36af6faa084303926abd8e"
+    },
+    "R3_battery-7": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-7.mat",
+      "crc32": 3753360532,
+      "wang_sha256": "c5f602cbf9c9965e3213b0178b02b8f9e6f72ebfc0189fcc5ec4643a0f49a504"
+    },
+    "R3_battery-8": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-4/R3_battery-8.mat",
+      "crc32": 808405928,
+      "wang_sha256": "39c6f20e190627ca5c87e98d405cee4dfb40623d8792dce5f1409ef6f93e4510"
+    },
+    "RW_battery-1": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-1.mat",
+      "crc32": 1690007213,
+      "wang_sha256": "7acb1d767ca204ace29a52c9166af0e26420df729c6e66a34b3001e3698007de"
+    },
+    "RW_battery-2": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-2.mat",
+      "crc32": 2383129774,
+      "wang_sha256": "9ef7ad8692514bc6210154778aa77042dfe021366cdda9a35bd2cc1f26fc4ecb"
+    },
+    "RW_battery-3": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-3.mat",
+      "crc32": 1228877911,
+      "wang_sha256": "4c96961737f814864702715c005a0948bfb86b011f1ed952792ca9a3441c3dc6"
+    },
+    "RW_battery-4": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-4.mat",
+      "crc32": 1415107717,
+      "wang_sha256": "6d39debc943a56b8c142c2f45a07388efa0056faa9846304537c2da9bb7acab1"
+    },
+    "RW_battery-5": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-5.mat",
+      "crc32": 3938979675,
+      "wang_sha256": "2510c84e670c4f1b6756b279ea80c9ef0c70124e8d2abc87f90ddf00eaaa21bc"
+    },
+    "RW_battery-6": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-6.mat",
+      "crc32": 749945642,
+      "wang_sha256": "1ad4f85cb33a96caf7a7c99e372933475e249f11c83f8d08ccb281184d430338"
+    },
+    "RW_battery-7": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-7.mat",
+      "crc32": 2659467971,
+      "wang_sha256": "f9156de5b18cc5c8798c1f6c0a5465e5806342a004d188e3db7e732dba616678"
+    },
+    "RW_battery-8": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-5/RW_battery-8.mat",
+      "crc32": 3539280305,
+      "wang_sha256": "51f3e3c14f75a70965c8a879c64cd5428c84257f8ab457eaec13c7dca81f1e77"
+    },
+    "Sim_satellite_battery-1": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-1.mat",
+      "crc32": 2614275955,
+      "wang_sha256": "b21590bbc1e0d3ef90e81e5090b6e1170161005a6f35894bd51384ad6632fa0f"
+    },
+    "Sim_satellite_battery-2": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-2.mat",
+      "crc32": 4167922281,
+      "wang_sha256": "886f7962b46517d7e3b3eecf3e7237c207e7eeef981dc236f598440223505538"
+    },
+    "Sim_satellite_battery-3": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-3.mat",
+      "crc32": 820191380,
+      "wang_sha256": "2d20ab04b0120b6853eb3fdb8bb365b3c3399605cb8dd3603314f6201270c303"
+    },
+    "Sim_satellite_battery-4": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-4.mat",
+      "crc32": 2674540615,
+      "wang_sha256": "79bb3c3df5e86b3c6eac73794336a7accf4248e736fbba7f941103f50d5bcc11"
+    },
+    "Sim_satellite_battery-5": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-5.mat",
+      "crc32": 4017163110,
+      "wang_sha256": "88fe3dceb6395b119215b3ad61e6b83103608a35c2809637148645c3f681a63f"
+    },
+    "Sim_satellite_battery-6": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-6.mat",
+      "crc32": 2400266048,
+      "wang_sha256": "35d28e5d3fc5ae5af5d7e49d77d08e96232ab08ee5a79e0644a24f857c83f371"
+    },
+    "Sim_satellite_battery-7": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-7.mat",
+      "crc32": 3025905264,
+      "wang_sha256": "6f6bcf7254d142bebf0512844fb6242c17549878f614a889b69106f9ecf57d68"
+    },
+    "Sim_satellite_battery-8": {
+      "code_sha256": "d0516b37f5b5d666666281d7704e6ecf67d54f48f32823e00c6fa9a29518ad65",
+      "member": "Battery Dataset/Batch-6/Sim_satellite_battery-8.mat",
+      "crc32": 965382766,
+      "wang_sha256": "a7479743f58e0a51710ac5d1038d4cfd021091eb9e3b675d5ab4e3cfae7d0e31"
+    }
+  }
+}

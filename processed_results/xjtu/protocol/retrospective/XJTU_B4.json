@@ -1,0 +1,179 @@
+{
+  "label": "XJTU_B4",
+  "track": "retrospective",
+  "development_cells": [
+    "XJTU data/R3_battery-1.csv",
+    "XJTU data/R3_battery-2.csv",
+    "XJTU data/R3_battery-3.csv",
+    "XJTU data/R3_battery-5.csv",
+    "XJTU data/R3_battery-6.csv",
+    "XJTU data/R3_battery-7.csv"
+  ],
+  "previous_sha256": "da852ce6ef22a1c7189e9f3a78b3ae1be8e7839b2e6e1445523df79fffef8e0b",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "PIKAN_Opt_small_minibatch",
+    "TransferCatBoost",
+    "TransferRidge",
+    "LocalCurve",
+    "TransferChangeRidge",
+    "TransferExtraTrees",
+    "SharedCurve",
+    "LocalShapeCurve",
+    "SharedShapeCurve"
+  ],
+  "choices": {
+    "PIKAN_Opt_small_minibatch": {
+      "name": "PIKAN_Opt_small_minibatch",
+      "key": "balanced:mean",
+      "policy": "center31",
+      "validation_cost": 1.4130519648584259,
+      "validation_rmse": 0.7597865290033489,
+      "validation_mape": 0.6527347160617505
+    },
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.4764979701046113,
+      "validation_rmse": 0.7840830648871262,
+      "validation_mape": 0.6857291267123808
+    },
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.53426151242461,
+      "validation_rmse": 0.7688306892276234,
+      "validation_mape": 0.7023902445180463
+    },
+    "LocalCurve": {
+      "name": "LocalCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.5776791394728236,
+      "validation_rmse": 0.8287834013808102,
+      "validation_mape": 0.7418246258740192
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.5802585876369,
+      "validation_rmse": 0.8111081004554399,
+      "validation_mape": 0.7210710262275964
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.6295615518065958,
+      "validation_rmse": 0.8071850852601188,
+      "validation_mape": 0.7282831592513058
+    },
+    "SharedCurve": {
+      "name": "SharedCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.6732949719637624,
+      "validation_rmse": 0.8796929243890165,
+      "validation_mape": 0.7540928901586975
+    },
+    "LocalShapeCurve": {
+      "name": "LocalShapeCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 2.01661386360113,
+      "validation_rmse": 1.0584561530251604,
+      "validation_mape": 0.8929725632538891
+    },
+    "SharedShapeCurve": {
+      "name": "SharedShapeCurve",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 2.1162481799884256,
+      "validation_rmse": 1.1048337630041567,
+      "validation_mape": 0.9341828554104102
+    }
+  },
+  "considered_subsets": 203,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.2435437990015745,
+      "validation_rmse": 0.6384852752926279,
+      "validation_mape": 0.5344454780282251,
+      "worst_fold_ratio": 1.8040718232735835,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.141999916054926,
+      "validation_rmse": 0.5786464123200341,
+      "validation_mape": 0.5007674322900426,
+      "worst_fold_ratio": 1.7099995802746293,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PriorBlend + PIKAN_Opt_small_minibatch + TransferRidge",
+      "model_count": 3,
+      "weights_pct": {
+        "PriorBlend": 49,
+        "PIKAN_Opt_small_minibatch": 35,
+        "TransferRidge": 16
+      },
+      "validation_cost": 1.0408184940540632,
+      "validation_rmse": 0.5603292768196898,
+      "validation_mape": 0.4909074158043143,
+      "worst_fold_ratio": 1.2628517173774063,
+      "continuous_converged": true,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.2435437990015745,
+      "validation_rmse": 0.6384852752926279,
+      "validation_mape": 0.5344454780282251,
+      "worst_fold_ratio": 1.8040718232735835,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.141999916054926,
+      "validation_rmse": 0.5786464123200341,
+      "validation_mape": 0.5007674322900426,
+      "worst_fold_ratio": 1.7099995802746293,
+      "recipe": "best_single"
+    },
+    {
+      "model_set": "PIKAN_Opt_small_minibatch",
+      "model_count": 1,
+      "weights_pct": {
+        "PIKAN_Opt_small_minibatch": 100
+      },
+      "validation_cost": 1.4130519648584257,
+      "validation_rmse": 0.7597865290033488,
+      "validation_mape": 0.6527347160617504,
+      "worst_fold_ratio": 1.8130953741088203,
+      "recipe": "tuned_pikan"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+regime,split,end,size
+2C,development,stage_reset,2403
+2C,test,stage_reset,816
+3C,development,stage_reset,3003
+3C,test,stage_reset,739
+R2.5,development,stage_reset,3442
+R2.5,test,stage_reset,1174
+R3,development,stage_reset,4200
+R3,test,stage_reset,1478
+RW,development,stage_reset,1523
+RW,test,stage_reset,460
+satellite,development,discharge_before_start,2
+satellite,development,stage_reset,6406
+satellite,test,discharge_before_start,2
+satellite,test,stage_reset,1994

@@ -1,0 +1,6 @@
+# Preserve the exact source bytes recorded in results/run_spec.json and the raw-cache manifest.
+PLAN.md -text !eol whitespace=cr-at-eol
+extract.py -text !eol whitespace=cr-at-eol
+prepare.py -text !eol whitespace=cr-at-eol
+read_mat.py -text !eol whitespace=cr-at-eol
+score.py -text !eol whitespace=cr-at-eol

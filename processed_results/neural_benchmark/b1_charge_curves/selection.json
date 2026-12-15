@@ -1,0 +1,61 @@
+{
+  "choices": {
+    "ChargeResidualCNN": {
+      "name": "ChargeResidualCNN:100",
+      "policy": "none",
+      "cost": 1.0079248875754512,
+      "rmse": 0.17817303195245623,
+      "mape": 0.05719883048113405,
+      "worst_fold_ratio": 1.0229647249320606
+    },
+    "ChargeAttention": {
+      "name": "ChargeAttention:100",
+      "policy": "none",
+      "cost": 1.0066727034009475,
+      "rmse": 0.17796972262280908,
+      "mape": 0.05703843991198488,
+      "worst_fold_ratio": 1.021287126152178
+    }
+  },
+  "winner": "ChargeAttention",
+  "seeds": [
+    42,
+    113,
+    271
+  ],
+  "folds": {
+    "XJTU data/2C_battery-1.csv": 2,
+    "XJTU data/2C_battery-2.csv": 3,
+    "XJTU data/2C_battery-3.csv": 1,
+    "XJTU data/2C_battery-5.csv": 2,
+    "XJTU data/2C_battery-6.csv": 3,
+    "XJTU data/2C_battery-7.csv": 1
+  },
+  "subsets": [
+    {
+      "recipe": "CoulombCount",
+      "weights_pct": {
+        "CoulombCount": 100
+      }
+    },
+    {
+      "recipe": "ChargeResidualCNN",
+      "weights_pct": {
+        "ChargeResidualCNN": 100
+      }
+    },
+    {
+      "recipe": "ChargeAttention",
+      "weights_pct": {
+        "ChargeAttention": 100
+      }
+    },
+    {
+      "recipe": "selected_neural",
+      "weights_pct": {
+        "ChargeAttention": 100
+      }
+    }
+  ],
+  "alignment_sha256": "723fe5851bde95c68b674b017ad8a038b0976352147aa9c71dfdd70d56405591"
+}

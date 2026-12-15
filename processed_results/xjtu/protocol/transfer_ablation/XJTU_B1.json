@@ -1,0 +1,161 @@
+{
+  "label": "XJTU_B1",
+  "track": "retrospective",
+  "development_cells": [
+    "XJTU data/2C_battery-1.csv",
+    "XJTU data/2C_battery-2.csv",
+    "XJTU data/2C_battery-3.csv",
+    "XJTU data/2C_battery-5.csv",
+    "XJTU data/2C_battery-6.csv",
+    "XJTU data/2C_battery-7.csv"
+  ],
+  "previous_sha256": "0e1950f9120cda2bd94c8108ba8c03fa0bc972ba67c07763d7456743f1fec885",
+  "candidate_names": [
+    "PriorBlend",
+    "PreviousRound",
+    "PreviousOptStandalone",
+    "LocalCurve",
+    "TransferExtraTrees",
+    "LocalShapeCurve",
+    "TransferCatBoost",
+    "TransferRidge",
+    "SharedShapeCurve",
+    "SharedCurve",
+    "TransferChangeRidge"
+  ],
+  "choices": {
+    "LocalCurve": {
+      "name": "LocalCurve",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.2492833608577434,
+      "validation_rmse": 0.4734812137797004,
+      "validation_mape": 0.38337112702272375
+    },
+    "TransferExtraTrees": {
+      "name": "TransferExtraTrees",
+      "key": "",
+      "policy": "center7",
+      "validation_cost": 1.3355783663242016,
+      "validation_rmse": 0.5026789358933312,
+      "validation_mape": 0.4119653102020843
+    },
+    "LocalShapeCurve": {
+      "name": "LocalShapeCurve",
+      "key": "",
+      "policy": "none",
+      "validation_cost": 1.544343298630411,
+      "validation_rmse": 0.5389264072245578,
+      "validation_mape": 0.4699927608973053
+    },
+    "TransferCatBoost": {
+      "name": "TransferCatBoost",
+      "key": "",
+      "policy": "center15",
+      "validation_cost": 1.5614903613133584,
+      "validation_rmse": 0.6004124473539967,
+      "validation_mape": 0.491000401647298
+    },
+    "TransferRidge": {
+      "name": "TransferRidge",
+      "key": "",
+      "policy": "mean3",
+      "validation_cost": 1.5900257315500632,
+      "validation_rmse": 0.5888658541899637,
+      "validation_mape": 0.4889604169961444
+    },
+    "SharedShapeCurve": {
+      "name": "SharedShapeCurve",
+      "key": "",
+      "policy": "none",
+      "validation_cost": 1.946481159358555,
+      "validation_rmse": 0.7051884067924794,
+      "validation_mape": 0.5938533998797451
+    },
+    "SharedCurve": {
+      "name": "SharedCurve",
+      "key": "",
+      "policy": "center31",
+      "validation_cost": 1.9511846202517367,
+      "validation_rmse": 0.7161217344520302,
+      "validation_mape": 0.5932731387717948
+    },
+    "TransferChangeRidge": {
+      "name": "TransferChangeRidge",
+      "key": "",
+      "policy": "ema55",
+      "validation_cost": 3.084359121377797,
+      "validation_rmse": 1.009981117553831,
+      "validation_mape": 0.9686771676757885
+    }
+  },
+  "considered_subsets": 170,
+  "subsets": [
+    {
+      "model_set": "PriorBlend",
+      "model_count": 1,
+      "weights_pct": {
+        "PriorBlend": 100
+      },
+      "validation_cost": 1.0082632806910534,
+      "validation_rmse": 0.4040684736657977,
+      "validation_mape": 0.31876450529367284,
+      "worst_fold_ratio": 1.0413164034552675,
+      "recipe": "incumbent"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0082632806910534,
+      "validation_rmse": 0.4040684736657977,
+      "validation_mape": 0.31876450529367284,
+      "worst_fold_ratio": 1.0413164034552675,
+      "recipe": "previous_round"
+    },
+    {
+      "model_set": "PreviousRound + LocalShapeCurve + TransferChangeRidge",
+      "model_count": 3,
+      "weights_pct": {
+        "PreviousRound": 65,
+        "LocalShapeCurve": 25,
+        "TransferChangeRidge": 10
+      },
+      "validation_cost": 0.944335947706652,
+      "validation_rmse": 0.3750631722922009,
+      "validation_mape": 0.2889982040070271,
+      "worst_fold_ratio": 0.9888122743676386,
+      "continuous_converged": true,
+      "recipe": "best_validation"
+    },
+    {
+      "model_set": "PreviousRound + LocalShapeCurve + TransferChangeRidge",
+      "model_count": 3,
+      "weights_pct": {
+        "PreviousRound": 65,
+        "LocalShapeCurve": 25,
+        "TransferChangeRidge": 10
+      },
+      "validation_cost": 0.944335947706652,
+      "validation_rmse": 0.3750631722922009,
+      "validation_mape": 0.2889982040070271,
+      "worst_fold_ratio": 0.9888122743676386,
+      "continuous_converged": true,
+      "recipe": "guarded"
+    },
+    {
+      "model_set": "PreviousRound",
+      "model_count": 1,
+      "weights_pct": {
+        "PreviousRound": 100
+      },
+      "validation_cost": 1.0082632806910534,
+      "validation_rmse": 0.4040684736657977,
+      "validation_mape": 0.31876450529367284,
+      "worst_fold_ratio": 1.0413164034552675,
+      "recipe": "best_single"
+    }
+  ]
+}

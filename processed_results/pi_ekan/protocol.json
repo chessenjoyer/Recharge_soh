@@ -1,0 +1,119 @@
+{
+  "train_cells": [
+    "3C_battery-12",
+    "2C_battery-7",
+    "3C_battery-15",
+    "R2.5_battery-7",
+    "3C_battery-10",
+    "3C_battery-6",
+    "3C_battery-14",
+    "3C_battery-7",
+    "3C_battery-11",
+    "3C_battery-13",
+    "2C_battery-2",
+    "3C_battery-9",
+    "R2.5_battery-5",
+    "3C_battery-1",
+    "3C_battery-5",
+    "2C_battery-3",
+    "R2.5_battery-6",
+    "2C_battery-6",
+    "R2.5_battery-1"
+  ],
+  "validation_cells": [
+    "3C_battery-2",
+    "3C_battery-3",
+    "2C_battery-1",
+    "2C_battery-5",
+    "R2.5_battery-2"
+  ],
+  "test_cells": [
+    "2C_battery-4",
+    "2C_battery-8",
+    "3C_battery-4",
+    "3C_battery-8",
+    "R2.5_battery-4",
+    "R2.5_battery-8"
+  ],
+  "train_pairs": 6275,
+  "validation_rows": 1900,
+  "test_rows": 2536,
+  "validation_search_seed": 31,
+  "author_label_parity_runs": 10,
+  "features": [
+    "C_Time",
+    "V_Slope",
+    "V_Std",
+    "V_Kurt",
+    "V_Skew",
+    "V_Entropy",
+    "V_Curv",
+    "cycle_index"
+  ],
+  "objective": "current discharge capacity / 2 Ah",
+  "seeds": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "configs": {
+    "MLP": {
+      "model": "MLP",
+      "lr": 0.003,
+      "window": 1,
+      "physics": 0.0,
+      "epochs": 135,
+      "batch": 512
+    },
+    "PINN4SOH adapted": {
+      "model": "PINN4SOH",
+      "lr": 0.003,
+      "window": 1,
+      "physics": 0.01,
+      "epochs": 135,
+      "batch": 512
+    },
+    "PIKAN compact": {
+      "model": "PIKAN",
+      "lr": 0.003,
+      "window": 1,
+      "physics": 0.01,
+      "epochs": 135,
+      "batch": 768
+    },
+    "PI-EKAN retrained": {
+      "model": "PI-EKAN",
+      "lr": 0.01,
+      "window": 1,
+      "physics": 1,
+      "epochs": 135,
+      "batch": 512
+    },
+    "Transformer": {
+      "model": "Transformer",
+      "lr": 0.002,
+      "window": 10,
+      "physics": 0.0,
+      "epochs": 135,
+      "batch": 512
+    },
+    "PI-Transformer": {
+      "model": "Transformer",
+      "lr": 0.002,
+      "window": 10,
+      "physics": 1,
+      "epochs": 135,
+      "batch": 512
+    }
+  },
+  "torch_version": "2.11.0+cu128",
+  "device": "cuda",
+  "smoke": false
+}

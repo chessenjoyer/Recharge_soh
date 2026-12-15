@@ -1,0 +1,19 @@
+{
+  "development_batteries": 42,
+  "excluded_published_holdout": 13,
+  "development_rows": 17559,
+  "prefix_invariance_cells": 42,
+  "inner_fit_sets": 15,
+  "inner_directional_folds": 30,
+  "outer_fits": 18,
+  "inner_predictions_rows": 87795,
+  "outer_predictions_rows": 52677,
+  "cell_seed_model_metrics_checked": 756,
+  "split_bounds_pair_weights_blends_metrics": "passed",
+  "matched_control": {
+    "fits": 18,
+    "matched_cells": 42,
+    "matched_rows": 17559,
+    "seed": 0
+  }
+}
